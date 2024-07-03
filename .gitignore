@@ -1,0 +1,15 @@
+# Large / local media
+assets/
+*.mp3
+*.wav
+*.m4a
+*.mov
+*.mp4
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+Thumbs.db
