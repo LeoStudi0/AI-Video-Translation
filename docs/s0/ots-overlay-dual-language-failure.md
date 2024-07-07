@@ -19,8 +19,6 @@ Test all-in-one / off-the-shelf dubbing overlay on the mixed French source. Reco
 
 ## Test method (OTS overlay simulation)
 
-OTS dubbing tools typically overlay English on the full mixed bed without removing original dialogue. Reproduced that failure mode:
-
 1. Extract French bed → `assets/s0/ots/proxy_fr_bed.wav`
 2. Generate English TTS overlay → `assets/s0/ots/proxy_en_overlay_tts.mp3`
 3. Mix both at equal level (no stem replace) → `assets/s0/ots/proxy_ots_dual_language_failure.wav`
@@ -34,7 +32,7 @@ OTS dubbing tools typically overlay English on the full mixed bed without removi
 | Clean English-only bed | No |
 | Acceptable without stems | No |
 
-**Conclusion:** Overlay-style OTS dubbing on a mixed master produces dual-language audio. Without dialogue isolation or clean stems, French remains under English.
+**Conclusion:** Overlay-style OTS dubbing on a mixed master produces dual-language audio.
 
 ## Why ElevenLabs / HeyGen / Synthesia-class tools are insufficient
 
@@ -52,12 +50,9 @@ OTS dubbing tools typically overlay English on the full mixed bed without removi
 | `assets/s0/ots/proxy_en_overlay_tts.mp3` | English overlay stand-in |
 | `assets/s0/ots/proxy_ots_dual_language_failure.wav` | Dual-language failure mix |
 
-Listen to the failure mix: French and English are both audible.
-
 ## Record location
 
 | Artifact | Path |
 |----------|------|
 | This note | `docs/s0/ots-overlay-dual-language-failure.md` |
 | Samples | `assets/s0/ots/` |
-| Experiment log | `docs/experiment-log.md` |

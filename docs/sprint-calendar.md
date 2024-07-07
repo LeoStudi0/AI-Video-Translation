@@ -1,0 +1,24 @@
+# AVL sprint calendar (authoritative)
+
+| Sprint | Name | Start | End |
+|--------|------|-------|-----|
+| S0 | OTS Baseline | 1 Jul 2024 | 12 Jul 2024 |
+| S1 | Separation A | 29 Jul 2024 | 9 Aug 2024 |
+| S2 | Separation B | 26 Aug 2024 | 6 Sep 2024 |
+| S3 | ASR Diarization | 23 Sep 2024 | 4 Oct 2024 |
+| S4 | Corpus Gate | 21 Oct 2024 | 1 Nov 2024 |
+| S5 | TTS Linguistic | 18 Nov 2024 | 29 Nov 2024 |
+| S6 | Adaptive Timing | 9 Dec 2024 | 20 Dec 2024 |
+| S7 | Assembly | 13 Jan 2025 | 24 Jan 2025 |
+| S8 | Evidence Pack | 10 Feb 2025 | 21 Feb 2025 |
+| S9 | U1 Continuity | 10 Mar 2025 | 21 Mar 2025 |
+| S10 | U2 U3 Continuity | 7 Apr 2025 | 18 Apr 2025 |
+| Close-out | Close-out | 5 May 2025 | 30 Jun 2025 |
+
+## S0 card dates (within 1–12 Jul 2024)
+
+| Ticket | Date used |
+|--------|-----------|
+| AVL-1 | 2024-07-01 |
+| AVL-2 | 2024-07-05 |
+| AVL-3 | 2024-07-08 |

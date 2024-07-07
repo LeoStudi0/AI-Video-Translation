@@ -8,46 +8,33 @@
 
 ## Purpose
 
-Confirm and record source format notes for S0 evidence before OTS / separation work.  
-**This run uses the proxy file** instead of the Leo documentary master.
+Confirm and record source format notes for S0 evidence. Uses proxy file instead of Leo documentary master.
 
 ## Source file
 
 | Item | Value |
 |------|--------|
-| Original name | French Short Story for Beginners (with English Translation).mp4 |
-| Stored as | `assets/source/proxy_fr_youtube_short_story.mp4` (gitignored) |
+| Stored as | `assets/source/proxy_fr_youtube_short_story.mp4` |
 | Role | Proxy practice source for S0 |
 
-## Card target vs measured (ffprobe 2024-07-01)
+## Measured (ffprobe)
 
-| Property | Card / Leo baseline target | Measured on proxy |
-|----------|----------------------------|-------------------|
-| Container | MP3 | MP4 (isom) |
+| Property | Card / Leo target | Measured on proxy |
+|----------|-------------------|-------------------|
+| Container | MP3 | MP4 |
 | Audio codec | MP3 | AAC (LC) |
 | Channels | Mono (1) | Stereo (2) |
 | Sample rate | 16 kHz | 44100 Hz |
 | Duration | ~17 min | ~60 s |
-| Content | Combined dialogue/music/SFX | French narration (+ possible light bed); single mixed stream |
-| Stems | None | None provided |
+| Stems | None | None |
 
-## What was checked
+## Mix / stems
 
-1. **Format** — Probed with ffprobe; audio is AAC stereo 44.1 kHz inside MP4 (not MP3 mono 16 kHz).
-2. **Mix type** — Single combined audio stream; no alternate stem package.
-3. **Stem availability** — Confirmed absent for this proxy file.
-4. **Downstream constraint** — Any later English TTS/mix still starts from this mixed bed; isolation is required for clean replace (feeds U1).
-
-## Negative findings relevant to S0
-
-- Cannot assume centre-channel vocal extraction (stereo yes, but still a mixed program bed, not stems).
-- Cannot assume clean vocal stem for dubbing replace.
-- OTS overlay tools that expect stems will leave original French audible under English (feeds AVL-2).
+Single muxed audio stream; narration-forward; **no separate stems**.
 
 ## Record location
 
 | Artifact | Path |
 |----------|------|
 | This note | `docs/s0/source-audio-characterization.md` |
-| Proxy media | `assets/source/proxy_fr_youtube_short_story.mp4` |
-| Experiment log | `docs/experiment-log.md` |
+| Media | `assets/source/proxy_fr_youtube_short_story.mp4` |
