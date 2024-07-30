@@ -26,3 +26,4 @@ assets/s1/clips/ Separation clip set (gitignored)
 ## Sprint 1 (in progress — local)
 
 - [AVL-4 separation clip set](docs/s1/separation-clip-set.md) — 2024-07-29
+- [AVL-5 Demucs htdemucs vocal attenuation](docs/s1/demucs-htdemucs-vocal-attenuation.md) — 2024-07-30
