@@ -12,3 +12,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024
 | 2024-07-29 | S1 | AVL-4 | Build representative separation clip set (proxy) | Complete: C1–C4 cut from 1 min proxy. WAV+MP4 in assets/s1/clips/. |
 | 2024-07-30 | S1 | AVL-5 | Test Demucs v4 htdemucs vocal attenuation (proxy) | Complete: htdemucs on C1–C4. Speech attenuated in no_vocals (~2% RMS) but bed unusable. Samples in assets/s1/demucs/htdemucs/. |
 | 2024-07-31 | S1 | AVL-6 | Test UVR/MDX-Net vocal isolation configs (proxy) | Complete: Inst_HQ_3 + Kim_Vocal_2 on C1–C4. Both rejected — bed destroyed or residual speech. Samples in assets/s1/uvr_mdx/. |
+| 2024-08-01 | S1 | AVL-7 | Python/FFmpeg separation orchestration and A/B exports | Complete: scripts/separation_orchestrate.py — clip prep, -23 LUFS loudnorm, A/B exports in assets/s1/ab_exports/. |
