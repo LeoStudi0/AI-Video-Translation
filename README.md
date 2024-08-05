@@ -29,3 +29,4 @@ assets/s1/clips/ Separation clip set (gitignored)
 - [AVL-5 Demucs htdemucs vocal attenuation](docs/s1/demucs-htdemucs-vocal-attenuation.md) — 2024-07-30
 - [AVL-6 UVR/MDX-Net vocal isolation](docs/s1/uvr-mdx-vocal-isolation.md) — 2024-07-31
 - [AVL-7 separation orchestration + A/B exports](docs/s1/separation-orchestration-ab.md) — 2024-08-01
+- [AVL-8 separation failure-mode library](docs/s1/separation-failure-mode-library.md) — 2024-08-05

@@ -1,0 +1,39 @@
+{
+  "ticket": "AVL-8",
+  "sprint": "S1",
+  "date_recorded": "2024-08-05",
+  "scope": "proxy_practice",
+  "failure_mode_codes": {
+    "FM-RF": "Residual French / residual speech in bed",
+    "FM-MP": "Metallic / phase artifacts",
+    "FM-ML": "Music loss",
+    "FM-SX": "SFX damage",
+    "FM-EB": "Empty / unusable bed",
+    "FM-BL": "Bleed / incomplete isolation"
+  },
+  "rejected_settings": [
+    {
+      "id": "demucs_htdemucs_novocals_bed",
+      "ticket": "AVL-5",
+      "reason": "Strong speech attenuation but empty/unusable bed (FM-EB/FM-ML/FM-SX high)"
+    },
+    {
+      "id": "uvr_mdx_inst_hq_3_instrumental",
+      "ticket": "AVL-6",
+      "reason": "Instrumental near silence; bed destroyed (FM-EB/FM-ML high)"
+    },
+    {
+      "id": "uvr_kim_vocal_2_instrumental",
+      "ticket": "AVL-6",
+      "reason": "Incomplete isolation; residual speech / bleed (FM-RF/FM-BL high)"
+    }
+  ],
+  "u1_status_after_s1": "Open",
+  "product_fallback": "English alternate track over original French mix",
+  "s2_planning_notes": [
+    "Test reconstruction alternatives; re-score FM codes on C1-C4",
+    "Do not close U1 based on S1 Demucs/UVR/MDX results",
+    "Reuse AVL-7 A/B orchestration for fair listening"
+  ],
+  "ab_exports_glob": "assets/s1/ab_exports/*__orig_vs_bed.wav"
+}
