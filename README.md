@@ -12,9 +12,11 @@ Leo Studio experimental pipeline: French → English alternate-track dubbing (pr
 ```text
 docs/s0/        Sprint 0 evidence notes
 docs/s1/        Sprint 1 separation notes
+docs/s2/        Sprint 2 reconstruction notes
 assets/source/  Proxy media (gitignored)
 assets/s0/ots/  OTS overlay samples (gitignored)
 assets/s1/clips/ Separation clip set (gitignored)
+assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ```
 
 ## Sprint 0 (complete — local)
@@ -23,10 +25,14 @@ assets/s1/clips/ Separation clip set (gitignored)
 - [AVL-2 OTS overlay dual-language failure](docs/s0/ots-overlay-dual-language-failure.md) — 2024-07-05
 - [AVL-3 U1–U3 uncertainty statements](docs/s0/u1-u3-uncertainty-statements.md) — 2024-07-08 (pending Olivier acceptance)
 
-## Sprint 1 (in progress — local)
+## Sprint 1 (complete — local)
 
 - [AVL-4 separation clip set](docs/s1/separation-clip-set.md) — 2024-07-29
 - [AVL-5 Demucs htdemucs vocal attenuation](docs/s1/demucs-htdemucs-vocal-attenuation.md) — 2024-07-30
 - [AVL-6 UVR/MDX-Net vocal isolation](docs/s1/uvr-mdx-vocal-isolation.md) — 2024-07-31
 - [AVL-7 separation orchestration + A/B exports](docs/s1/separation-orchestration-ab.md) — 2024-08-01
 - [AVL-8 separation failure-mode library](docs/s1/separation-failure-mode-library.md) — 2024-08-05
+
+## Sprint 2 (in progress — local)
+
+- [AVL-9 centre-channel EQ gate recombine](docs/s2/centre-channel-eq-gate-recombine.md) — 2024-08-26

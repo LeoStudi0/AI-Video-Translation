@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -14,3 +14,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024
 | 2024-07-31 | S1 | AVL-6 | Test UVR/MDX-Net vocal isolation configs (proxy) | Complete: Inst_HQ_3 + Kim_Vocal_2 on C1–C4. Both rejected — bed destroyed or residual speech. Samples in assets/s1/uvr_mdx/. |
 | 2024-08-01 | S1 | AVL-7 | Python/FFmpeg separation orchestration and A/B exports | Complete: scripts/separation_orchestrate.py — clip prep, -23 LUFS loudnorm, A/B exports in assets/s1/ab_exports/. |
 | 2024-08-05 | S1 | AVL-8 | Log S1 separation failure-mode library | Complete: FM-RF/MP/ML/SX/EB/BL catalog; Demucs+UVR rejected settings; S2 reconstruction planning notes. |
+| 2024-08-26 | S2 | AVL-9 | Test centre-channel subtraction EQ gating recombination | Complete: FFmpeg mid/side on C1–C4. Side≈0 (dual-mono); centre-sub empty; EQ/gate leave residual speech. assets/s2/recon/. |
