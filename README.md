@@ -36,3 +36,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 2 (in progress — local)
 
 - [AVL-9 centre-channel EQ gate recombine](docs/s2/centre-channel-eq-gate-recombine.md) — 2024-08-26
+- [AVL-10 bed damage vs residual French](docs/s2/bed-damage-vs-residual-french.md) — 2024-08-28 (Emmanuel)
