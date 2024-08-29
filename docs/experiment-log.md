@@ -2,10 +2,11 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
 | 2024-07-01 | S0 | AVL-1 | Characterize source audio (proxy MP4) | Complete: ffprobe — AAC stereo 44.1 kHz ~60s; no stems. Not Leo mono 16 kHz master. |
 | 2024-07-05 | S0 | AVL-2 | Document OTS overlay dual-language failure (proxy) | Complete: EN TTS overlaid on FR bed; both audible. Samples in assets/s0/ots/. |
 | 2024-07-08 | S0 | AVL-3 | Draft U1-U3 uncertainty statements | Draft complete: U1 Open; U2/U3 Partial; character gen out of scope. Awaiting Olivier acceptance. |
+| 2024-07-29 | S1 | AVL-4 | Build representative separation clip set (proxy) | Complete: C1–C4 cut from 1 min proxy. WAV+MP4 in assets/s1/clips/. |

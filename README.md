@@ -11,8 +11,10 @@ Leo Studio experimental pipeline: French → English alternate-track dubbing (pr
 
 ```text
 docs/s0/        Sprint 0 evidence notes
+docs/s1/        Sprint 1 separation notes
 assets/source/  Proxy media (gitignored)
 assets/s0/ots/  OTS overlay samples (gitignored)
+assets/s1/clips/ Separation clip set (gitignored)
 ```
 
 ## Sprint 0 (complete — local)
@@ -20,3 +22,7 @@ assets/s0/ots/  OTS overlay samples (gitignored)
 - [AVL-1 source characterization](docs/s0/source-audio-characterization.md) — 2024-07-01
 - [AVL-2 OTS overlay dual-language failure](docs/s0/ots-overlay-dual-language-failure.md) — 2024-07-05
 - [AVL-3 U1–U3 uncertainty statements](docs/s0/u1-u3-uncertainty-statements.md) — 2024-07-08 (pending Olivier acceptance)
+
+## Sprint 1 (in progress — local)
+
+- [AVL-4 separation clip set](docs/s1/separation-clip-set.md) — 2024-07-29
