@@ -1,0 +1,34 @@
+{
+  "ticket": "AVL-11",
+  "sprint": "S2",
+  "date_recorded": "2024-09-01",
+  "owner": "Daphne Messier",
+  "purpose": "S1+S2 separation/reconstruction iteration index for Separation pack evidence gate",
+  "scope": "proxy_practice",
+  "clip_set": ["C1", "C2", "C3", "C4"],
+  "iterations": [
+    {"id": "I01", "ticket": "AVL-4", "date": "2024-07-29", "method": "clip_prep", "decision": "keep"},
+    {"id": "I02", "ticket": "AVL-5", "date": "2024-07-30", "method": "demucs_htdemucs_two_stems_vocals", "decision": "reject"},
+    {"id": "I03", "ticket": "AVL-6", "date": "2024-07-31", "method": "uvr_mdx_inst_hq_3", "decision": "reject"},
+    {"id": "I04", "ticket": "AVL-6", "date": "2024-07-31", "method": "uvr_kim_vocal_2", "decision": "reject"},
+    {"id": "I05", "ticket": "AVL-7", "date": "2024-08-01", "method": "ffmpeg_orchestration_ab", "decision": "keep_tooling"},
+    {"id": "I06", "ticket": "AVL-8", "date": "2024-08-05", "method": "failure_mode_library", "decision": "keep_catalog"},
+    {"id": "I07", "ticket": "AVL-9", "date": "2024-08-26", "method": "ffmpeg_centre_eq_gate_recombine", "decision": "reject"},
+    {"id": "I08", "ticket": "AVL-10", "date": "2024-08-28", "method": "bed_damage_vs_residual_french_ab", "decision": "tradeoff_confirmed"},
+    {"id": "I09", "ticket": "AVL-12", "date": "2024-09-03", "method": "u1_alternate_track_decision", "decision": "accept_architecture_u1_open"}
+  ],
+  "rejected_config_ids": [
+    "demucs_htdemucs_novocals_bed",
+    "uvr_mdx_inst_hq_3_instrumental",
+    "uvr_kim_vocal_2_instrumental",
+    "ffmpeg_centre_sub_side_only",
+    "ffmpeg_recombined_eq",
+    "ffmpeg_recombined_gate",
+    "ffmpeg_recombined_eq_gate"
+  ],
+  "gate_outcome": {
+    "automatic_separation_accepted": false,
+    "deliverable_architecture": "english_alternate_track_over_original_french_mix",
+    "u1_status": "Open"
+  }
+}
