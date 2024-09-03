@@ -16,3 +16,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-08-05 | S1 | AVL-8 | Log S1 separation failure-mode library | Complete: FM-RF/MP/ML/SX/EB/BL catalog; Demucs+UVR rejected settings; S2 reconstruction planning notes. |
 | 2024-08-26 | S2 | AVL-9 | Test centre-channel subtraction EQ gating recombination | Complete: FFmpeg mid/side on C1–C4. Side≈0 (dual-mono); centre-sub empty; EQ/gate leave residual speech. assets/s2/recon/. |
 | 2024-08-28 | S2 | AVL-10 | Compare bed damage vs residual French intelligibility | Complete: A/B + spectra; tradeoff documented — low residual only with empty bed. Owner: Emmanuel. assets/s2/avl10_ab/. |
+| 2024-09-03 | S2 | AVL-12 | U1 decision record alternate-track delivery path | Accepted by Olivier: no acceptable auto dialogue removal without bed damage; lock EN alternate track; U1 remains Open. |

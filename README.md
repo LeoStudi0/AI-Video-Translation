@@ -37,3 +37,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 
 - [AVL-9 centre-channel EQ gate recombine](docs/s2/centre-channel-eq-gate-recombine.md) — 2024-08-26
 - [AVL-10 bed damage vs residual French](docs/s2/bed-damage-vs-residual-french.md) — 2024-08-28 (Emmanuel)
+- [AVL-12 U1 decision alternate-track](docs/s2/u1-decision-alternate-track.md) — 2024-09-03 (Olivier)
