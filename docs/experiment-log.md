@@ -18,3 +18,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-08-28 | S2 | AVL-10 | Compare bed damage vs residual French intelligibility | Complete: A/B + spectra; tradeoff documented — low residual only with empty bed. Owner: Emmanuel. assets/s2/avl10_ab/. |
 | 2024-09-01 | S2 | AVL-11 | Consolidate structured separation iteration log | Complete: S1+S2 iteration index I01–I09 + rejected configs; Separation pack gate checklist. Owner: Daphne. |
 | 2024-09-03 | S2 | AVL-12 | U1 decision record alternate-track delivery path | Accepted by Olivier: no acceptable auto dialogue removal without bed damage; lock EN alternate track; U1 remains Open. |
+| 2024-09-05 | S2 | AVL-13 | Evidence Gate Separation pack index | Complete: exports E1–E10, rejected register R1–R6, decision paths indexed. Owner: Daphne. Gate Pass. |

@@ -1,0 +1,38 @@
+{
+  "ticket": "AVL-13",
+  "sprint": "S2",
+  "date_recorded": "2024-09-05",
+  "owner": "Daphne Messier",
+  "gate": "Separation pack evidence gate",
+  "result": "pass",
+  "exports": [
+    {"id": "E1", "path": "assets/source/proxy_fr_youtube_short_story.mp4"},
+    {"id": "E2", "path": "assets/s1/clips/"},
+    {"id": "E3", "path": "assets/s1/demucs/htdemucs/"},
+    {"id": "E4", "path": "assets/s1/uvr_mdx/"},
+    {"id": "E5", "path": "assets/s1/ab_exports/"},
+    {"id": "E6", "path": "assets/s1/orchestration_manifest.json"},
+    {"id": "E7", "path": "assets/s2/recon/"},
+    {"id": "E8", "path": "assets/s2/recon_manifest.json"},
+    {"id": "E9", "path": "assets/s2/avl10_ab/"},
+    {"id": "E10", "path": "assets/s2/avl10_metrics.json"}
+  ],
+  "rejected_register": [
+    {"id": "R1", "ticket": "AVL-2", "config": "ots_overlay"},
+    {"id": "R2", "ticket": "AVL-5", "config": "demucs_htdemucs_novocals_bed"},
+    {"id": "R3", "ticket": "AVL-6", "config": "uvr_mdx_inst_hq_3_instrumental"},
+    {"id": "R4", "ticket": "AVL-6", "config": "uvr_kim_vocal_2_instrumental"},
+    {"id": "R5", "ticket": "AVL-9", "config": "ffmpeg_centre_sub_side_only"},
+    {"id": "R6", "ticket": "AVL-9", "config": "ffmpeg_recombined_eq_gate_family"}
+  ],
+  "decision_paths": {
+    "u1_alternate_track": "docs/s2/u1-decision-alternate-track.md",
+    "iteration_log": "docs/s2/separation-iteration-log.md",
+    "failure_mode_library": "docs/s1/separation-failure-mode-library.md",
+    "tradeoff_review": "docs/s2/bed-damage-vs-residual-french.md",
+    "this_gate": "docs/s2/separation-pack-evidence-gate.md"
+  },
+  "u1_status": "Open",
+  "deliverable_architecture": "english_alternate_track_over_original_french_mix",
+  "successful_separation_claimed": false
+}
