@@ -1,0 +1,4 @@
+# Separation experiment dependencies (S1–S2 tooling)
+demucs>=4.0.0
+audio-separator[cpu]>=0.44.0
+torch>=2.0.0

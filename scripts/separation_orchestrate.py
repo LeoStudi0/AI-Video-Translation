@@ -44,11 +44,29 @@ SAMPLE_RATE = 44100
 CHANNELS = 1
 
 
+def _winget_ffmpeg_bin() -> Path | None:
+    """Fallback for Windows Winget Gyan.FFmpeg installs when PATH is stale."""
+    base = Path.home() / "AppData/Local/Microsoft/WinGet/Packages"
+    if not base.exists():
+        return None
+    matches = sorted(base.glob("Gyan.FFmpeg*/**/bin/ffmpeg.exe"))
+    return matches[-1].parent if matches else None
+
+
 def which_ffmpeg() -> tuple[str, str]:
     ffmpeg = shutil.which("ffmpeg") or ""
     ffprobe = shutil.which("ffprobe") or ""
     if not ffmpeg or not ffprobe:
-        raise SystemExit("ffmpeg/ffprobe not found on PATH.")
+        winget_bin = _winget_ffmpeg_bin()
+        if winget_bin:
+            cand_ff = winget_bin / "ffmpeg.exe"
+            cand_probe = winget_bin / "ffprobe.exe"
+            if cand_ff.exists() and cand_probe.exists():
+                return str(cand_ff), str(cand_probe)
+        raise SystemExit(
+            "ffmpeg/ffprobe not found. Install FFmpeg or add it to PATH "
+            "(Winget: Gyan.FFmpeg)."
+        )
     return ffmpeg, ffprobe
 
 
@@ -148,49 +166,34 @@ def normalize_wav(ffmpeg: str, src: Path, dst: Path) -> None:
 
 
 def concat_ab(ffmpeg: str, a: Path, b: Path, out: Path, gap_ms: int = 400) -> None:
-    """Sequential A/B: original then bed, with short silence gap, loudness-matched."""
+    """Sequential A/B: original then bed, with short silence gap, loudness-matched.
+
+    Uses filter_complex concat (Windows-safe; avoids concat demuxer path quoting bugs).
+    """
     out.parent.mkdir(parents=True, exist_ok=True)
-    # Normalize each, then concat with silence
     tmp = out.parent / "_tmp"
     tmp.mkdir(exist_ok=True)
     a_n = tmp / f"{out.stem}__a.wav"
     b_n = tmp / f"{out.stem}__b.wav"
-    silence = tmp / f"{out.stem}__gap.wav"
     normalize_wav(ffmpeg, a, a_n)
     normalize_wav(ffmpeg, b, b_n)
+    gap_s = gap_ms / 1000.0
+    # Normalize each input, insert silence, concat — no demuxer list file.
     run(
         [
             ffmpeg,
             "-y",
-            "-f",
-            "lavfi",
             "-i",
-            f"anullsrc=r={SAMPLE_RATE}:cl=mono",
-            "-t",
-            str(gap_ms / 1000.0),
-            "-acodec",
-            "pcm_s16le",
-            str(silence),
-        ]
-    )
-    # concat demuxer
-    listfile = tmp / f"{out.stem}__list.txt"
-    listfile.write_text(
-        f"file '{a_n.resolve().as_posix()}'\n"
-        f"file '{silence.resolve().as_posix()}'\n"
-        f"file '{b_n.resolve().as_posix()}'\n",
-        encoding="utf-8",
-    )
-    run(
-        [
-            ffmpeg,
-            "-y",
-            "-f",
-            "concat",
-            "-safe",
-            "0",
+            str(a_n),
             "-i",
-            str(listfile),
+            str(b_n),
+            "-filter_complex",
+            (
+                f"aevalsrc=0:d={gap_s}:s={SAMPLE_RATE}:c=mono[gap];"
+                f"[0:a][gap][1:a]concat=n=3:v=0:a=1[out]"
+            ),
+            "-map",
+            "[out]",
             "-acodec",
             "pcm_s16le",
             str(out),

@@ -40,3 +40,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-11 separation iteration log](docs/s2/separation-iteration-log.md) — 2024-09-01 (Daphne)
 - [AVL-12 U1 decision alternate-track](docs/s2/u1-decision-alternate-track.md) — 2024-09-03 (Olivier)
 - [AVL-13 Separation pack evidence gate](docs/s2/separation-pack-evidence-gate.md) — 2024-09-05 (Daphne)
+
+## Sprint 3 (in progress — local)
+
+- [AVL-14 S1-S2 separation bug triage](docs/s3/s1-s2-separation-bug-triage.md) — 2024-09-23 (Emil)

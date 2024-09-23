@@ -37,14 +37,23 @@ SLUGS = [
 
 def ffmpeg() -> str:
     exe = shutil.which("ffmpeg")
-    if not exe:
-        raise SystemExit("ffmpeg not on PATH")
-    return exe
+    if exe:
+        return exe
+    base = Path.home() / "AppData/Local/Microsoft/WinGet/Packages"
+    matches = sorted(base.glob("Gyan.FFmpeg*/**/bin/ffmpeg.exe")) if base.exists() else []
+    if matches:
+        return str(matches[-1])
+    raise SystemExit("ffmpeg not on PATH (and no Winget Gyan.FFmpeg found)")
 
 
 def run(cmd: list[str]) -> None:
     print("+", " ".join(cmd))
-    subprocess.check_call(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        subprocess.check_call(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    except subprocess.CalledProcessError as e:
+        err = (e.stderr or b"").decode("utf-8", errors="replace")
+        print(err[-2000:] if err else "(no stderr)", file=sys.stderr)
+        raise
 
 
 def extract_stereo(mp4: Path, wav: Path) -> None:
