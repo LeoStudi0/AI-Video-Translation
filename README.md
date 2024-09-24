@@ -44,3 +44,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 3 (in progress — local)
 
 - [AVL-14 S1-S2 separation bug triage](docs/s3/s1-s2-separation-bug-triage.md) — 2024-09-23 (Emil)
+- [AVL-15 primary ASR/diarize (free local substitute)](docs/s3/gpt4o-transcribe-diarize-primary-pass.md) — 2024-09-24 (Emil)

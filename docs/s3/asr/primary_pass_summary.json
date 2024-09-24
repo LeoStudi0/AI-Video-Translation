@@ -1,0 +1,786 @@
+{
+  "ticket": "AVL-15",
+  "sprint": "S3",
+  "date_recorded": "2024-09-24",
+  "owner": "Emil Karachun",
+  "run_id": "primary_pass_v1",
+  "status": "complete_free_local_substitute",
+  "openai_primary": {
+    "model": "gpt-4o-transcribe-diarize",
+    "status": "blocked_no_paid_api_key",
+    "note": "Card text names OpenAI; this archive is the free practice substitute."
+  },
+  "model": "faster-whisper/small",
+  "diarization": "librosa_mfcc_mean_std + AgglomerativeClustering(cosine)",
+  "settings": {
+    "language": "fr",
+    "beam_size": 5,
+    "vad_filter": true,
+    "device": "cpu",
+    "compute_type": "int8",
+    "prepared_format": "mono PCM s16le 16 kHz"
+  },
+  "source": {
+    "path": "assets/source/proxy_fr_youtube_short_story.mp4",
+    "role": "proxy_practice",
+    "sha256": "efbeb1699fcac233065c673a5090e830e0e4cd345af42b4468749647848c03cd",
+    "duration_s_prepared": 60.024,
+    "prepared_wav": "assets/s3/asr/whisper_local_diarize/primary_pass_v1/source_mono_16k.wav",
+    "prepared_wav_sha256": "c21f69de36c8709a4ccfec5071d2d0ade620fdb2f6ef2e85e354812b2a518677"
+  },
+  "results": {
+    "segment_count": 7,
+    "leo_target_segment_count": 254,
+    "meets_leo_target": false,
+    "speakers": [
+      "SPEAKER_00"
+    ],
+    "speaker_count": 1,
+    "full_text_chars": 574,
+    "asr_info": {
+      "language": "fr",
+      "language_probability": 1.0,
+      "duration": 60.024
+    }
+  },
+  "archived_at_utc": "2026-07-23T14:48:51.520056+00:00",
+  "notes": "Proxy ~60s will not reach ~254 segments (Leo ~17 min documentary figure). Re-run on Leo master when available. Unsafe for direct TTS without human review.",
+  "segment_preview": [
+    {
+      "id": 1,
+      "start": 4.22,
+      "end": 13.88,
+      "text": "Bonjour. Ça va ? Je m'appelle Luca et j'ai 25 ans. Ce matin, comme tous les matins, je",
+      "avg_logprob": -0.247,
+      "no_speech_prob": 0.0465,
+      "words": [
+        {
+          "start": 4.22,
+          "end": 4.96,
+          "word": " Bonjour.",
+          "probability": 0.1661
+        },
+        {
+          "start": 5.92,
+          "end": 6.24,
+          "word": " Ça",
+          "probability": 0.92
+        },
+        {
+          "start": 6.24,
+          "end": 6.46,
+          "word": " va",
+          "probability": 0.9986
+        },
+        {
+          "start": 6.46,
+          "end": 7.54,
+          "word": " ?",
+          "probability": 0.8071
+        },
+        {
+          "start": 7.54,
+          "end": 7.76,
+          "word": " Je",
+          "probability": 0.9715
+        },
+        {
+          "start": 7.76,
+          "end": 7.92,
+          "word": " m",
+          "probability": 0.999
+        },
+        {
+          "start": 7.92,
+          "end": 8.14,
+          "word": "'appelle",
+          "probability": 0.9945
+        },
+        {
+          "start": 8.14,
+          "end": 8.56,
+          "word": " Luca",
+          "probability": 0.3705
+        },
+        {
+          "start": 8.56,
+          "end": 9.22,
+          "word": " et",
+          "probability": 0.9167
+        },
+        {
+          "start": 9.22,
+          "end": 9.38,
+          "word": " j",
+          "probability": 0.9918
+        },
+        {
+          "start": 9.38,
+          "end": 9.46,
+          "word": "'ai",
+          "probability": 0.9992
+        },
+        {
+          "start": 9.46,
+          "end": 9.82,
+          "word": " 25",
+          "probability": 0.8831
+        },
+        {
+          "start": 9.82,
+          "end": 10.42,
+          "word": " ans.",
+          "probability": 0.9991
+        },
+        {
+          "start": 11.0,
+          "end": 11.18,
+          "word": " Ce",
+          "probability": 0.9867
+        },
+        {
+          "start": 11.18,
+          "end": 11.56,
+          "word": " matin,",
+          "probability": 0.9974
+        },
+        {
+          "start": 11.9,
+          "end": 12.1,
+          "word": " comme",
+          "probability": 0.9977
+        },
+        {
+          "start": 12.1,
+          "end": 12.46,
+          "word": " tous",
+          "probability": 0.9942
+        },
+        {
+          "start": 12.46,
+          "end": 12.62,
+          "word": " les",
+          "probability": 0.9993
+        },
+        {
+          "start": 12.62,
+          "end": 13.12,
+          "word": " matins,",
+          "probability": 0.9733
+        },
+        {
+          "start": 13.62,
+          "end": 13.88,
+          "word": " je",
+          "probability": 0.9939
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 2,
+      "start": 13.88,
+      "end": 20.64,
+      "text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+      "avg_logprob": -0.247,
+      "no_speech_prob": 0.0465,
+      "words": [
+        {
+          "start": 13.88,
+          "end": 14.32,
+          "word": " regarde",
+          "probability": 0.9947
+        },
+        {
+          "start": 14.32,
+          "end": 14.56,
+          "word": " mon",
+          "probability": 0.9956
+        },
+        {
+          "start": 14.56,
+          "end": 15.14,
+          "word": " téléphone.",
+          "probability": 0.9937
+        },
+        {
+          "start": 16.12,
+          "end": 16.36,
+          "word": " Mais",
+          "probability": 0.9884
+        },
+        {
+          "start": 16.36,
+          "end": 16.62,
+          "word": " quelque",
+          "probability": 0.9932
+        },
+        {
+          "start": 16.62,
+          "end": 17.1,
+          "word": " chose",
+          "probability": 0.9981
+        },
+        {
+          "start": 17.1,
+          "end": 17.38,
+          "word": " est",
+          "probability": 0.9971
+        },
+        {
+          "start": 17.38,
+          "end": 18.02,
+          "word": " différent.",
+          "probability": 0.997
+        },
+        {
+          "start": 18.78,
+          "end": 18.98,
+          "word": " Mon",
+          "probability": 0.9857
+        },
+        {
+          "start": 18.98,
+          "end": 19.36,
+          "word": " compte",
+          "probability": 0.9939
+        },
+        {
+          "start": 19.36,
+          "end": 20.1,
+          "word": " bancaire",
+          "probability": 0.9896
+        },
+        {
+          "start": 20.1,
+          "end": 20.64,
+          "word": " affiche",
+          "probability": 0.9876
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 3,
+      "start": 20.64,
+      "end": 30.36,
+      "text": "1050 euros au lieu de mes 50 euros habituelles. 1000 euros sont apparus pendant la nuit. D'abord,",
+      "avg_logprob": -0.1802,
+      "no_speech_prob": 0.2487,
+      "words": [
+        {
+          "start": 20.64,
+          "end": 21.72,
+          "word": " 1050",
+          "probability": 0.5017
+        },
+        {
+          "start": 21.72,
+          "end": 22.34,
+          "word": " euros",
+          "probability": 0.5035
+        },
+        {
+          "start": 22.34,
+          "end": 22.78,
+          "word": " au",
+          "probability": 0.9297
+        },
+        {
+          "start": 22.78,
+          "end": 22.98,
+          "word": " lieu",
+          "probability": 0.999
+        },
+        {
+          "start": 22.98,
+          "end": 23.16,
+          "word": " de",
+          "probability": 0.9979
+        },
+        {
+          "start": 23.16,
+          "end": 23.34,
+          "word": " mes",
+          "probability": 0.9973
+        },
+        {
+          "start": 23.34,
+          "end": 23.76,
+          "word": " 50",
+          "probability": 0.9797
+        },
+        {
+          "start": 23.76,
+          "end": 24.28,
+          "word": " euros",
+          "probability": 0.9825
+        },
+        {
+          "start": 24.28,
+          "end": 25.38,
+          "word": " habituelles.",
+          "probability": 0.8415
+        },
+        {
+          "start": 25.94,
+          "end": 26.4,
+          "word": " 1000",
+          "probability": 0.8576
+        },
+        {
+          "start": 26.4,
+          "end": 26.82,
+          "word": " euros",
+          "probability": 0.9509
+        },
+        {
+          "start": 26.82,
+          "end": 27.12,
+          "word": " sont",
+          "probability": 0.9962
+        },
+        {
+          "start": 27.12,
+          "end": 27.66,
+          "word": " apparus",
+          "probability": 0.8255
+        },
+        {
+          "start": 27.66,
+          "end": 28.08,
+          "word": " pendant",
+          "probability": 0.9926
+        },
+        {
+          "start": 28.08,
+          "end": 28.32,
+          "word": " la",
+          "probability": 0.9988
+        },
+        {
+          "start": 28.32,
+          "end": 28.6,
+          "word": " nuit.",
+          "probability": 0.9992
+        },
+        {
+          "start": 29.82,
+          "end": 30.04,
+          "word": " D",
+          "probability": 0.9377
+        },
+        {
+          "start": 30.04,
+          "end": 30.36,
+          "word": "'abord,",
+          "probability": 0.9991
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 4,
+      "start": 30.52,
+      "end": 38.56,
+      "text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+      "avg_logprob": -0.1802,
+      "no_speech_prob": 0.2487,
+      "words": [
+        {
+          "start": 30.52,
+          "end": 30.62,
+          "word": " je",
+          "probability": 0.9957
+        },
+        {
+          "start": 30.62,
+          "end": 31.34,
+          "word": " panique.",
+          "probability": 0.9742
+        },
+        {
+          "start": 32.48,
+          "end": 32.84,
+          "word": " Peut",
+          "probability": 0.9453
+        },
+        {
+          "start": 32.84,
+          "end": 33.04,
+          "word": "-être",
+          "probability": 0.9896
+        },
+        {
+          "start": 33.04,
+          "end": 33.3,
+          "word": " que",
+          "probability": 0.9972
+        },
+        {
+          "start": 33.3,
+          "end": 33.44,
+          "word": " c",
+          "probability": 0.9978
+        },
+        {
+          "start": 33.44,
+          "end": 33.5,
+          "word": "'est",
+          "probability": 0.9994
+        },
+        {
+          "start": 33.5,
+          "end": 33.72,
+          "word": " une",
+          "probability": 0.9992
+        },
+        {
+          "start": 33.72,
+          "end": 34.32,
+          "word": " erreur",
+          "probability": 0.9988
+        },
+        {
+          "start": 34.32,
+          "end": 35.3,
+          "word": " ?",
+          "probability": 0.3232
+        },
+        {
+          "start": 35.3,
+          "end": 35.68,
+          "word": " Je",
+          "probability": 0.9861
+        },
+        {
+          "start": 35.68,
+          "end": 36.0,
+          "word": " cours",
+          "probability": 0.9784
+        },
+        {
+          "start": 36.0,
+          "end": 36.12,
+          "word": " à",
+          "probability": 0.9985
+        },
+        {
+          "start": 36.12,
+          "end": 36.24,
+          "word": " la",
+          "probability": 0.9983
+        },
+        {
+          "start": 36.24,
+          "end": 36.64,
+          "word": " banque",
+          "probability": 0.9578
+        },
+        {
+          "start": 36.64,
+          "end": 36.84,
+          "word": " pour",
+          "probability": 0.998
+        },
+        {
+          "start": 36.84,
+          "end": 37.28,
+          "word": " parler",
+          "probability": 0.9985
+        },
+        {
+          "start": 37.28,
+          "end": 37.6,
+          "word": " avec",
+          "probability": 0.999
+        },
+        {
+          "start": 37.6,
+          "end": 37.88,
+          "word": " un",
+          "probability": 0.9994
+        },
+        {
+          "start": 37.88,
+          "end": 38.56,
+          "word": " employé.",
+          "probability": 0.9855
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 5,
+      "start": 39.66,
+      "end": 49.26,
+      "text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur",
+      "avg_logprob": -0.1802,
+      "no_speech_prob": 0.2487,
+      "words": [
+        {
+          "start": 39.66,
+          "end": 40.3,
+          "word": " Excusez",
+          "probability": 0.7564
+        },
+        {
+          "start": 40.3,
+          "end": 40.52,
+          "word": "-moi,",
+          "probability": 0.9937
+        },
+        {
+          "start": 40.68,
+          "end": 41.0,
+          "word": " monsieur,",
+          "probability": 0.7131
+        },
+        {
+          "start": 41.96,
+          "end": 42.16,
+          "word": " je",
+          "probability": 0.9951
+        },
+        {
+          "start": 42.16,
+          "end": 42.42,
+          "word": " dis",
+          "probability": 0.9551
+        },
+        {
+          "start": 42.42,
+          "end": 42.62,
+          "word": " aux",
+          "probability": 0.6632
+        },
+        {
+          "start": 42.62,
+          "end": 43.22,
+          "word": " banquiers.",
+          "probability": 0.9629
+        },
+        {
+          "start": 44.62,
+          "end": 44.92,
+          "word": " Il",
+          "probability": 0.9888
+        },
+        {
+          "start": 44.92,
+          "end": 45.08,
+          "word": " y",
+          "probability": 0.9907
+        },
+        {
+          "start": 45.08,
+          "end": 45.12,
+          "word": " a",
+          "probability": 0.9952
+        },
+        {
+          "start": 45.12,
+          "end": 45.24,
+          "word": " un",
+          "probability": 0.9982
+        },
+        {
+          "start": 45.24,
+          "end": 45.7,
+          "word": " problème",
+          "probability": 0.9986
+        },
+        {
+          "start": 45.7,
+          "end": 46.08,
+          "word": " avec",
+          "probability": 0.9986
+        },
+        {
+          "start": 46.08,
+          "end": 46.38,
+          "word": " mon",
+          "probability": 0.998
+        },
+        {
+          "start": 46.38,
+          "end": 46.92,
+          "word": " compte.",
+          "probability": 0.9942
+        },
+        {
+          "start": 47.94,
+          "end": 48.4,
+          "word": " Il",
+          "probability": 0.9278
+        },
+        {
+          "start": 48.4,
+          "end": 48.96,
+          "word": " vérifie",
+          "probability": 0.9959
+        },
+        {
+          "start": 48.96,
+          "end": 49.26,
+          "word": " sur",
+          "probability": 0.9979
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 6,
+      "start": 49.26,
+      "end": 57.34,
+      "text": "son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+      "avg_logprob": -0.2369,
+      "no_speech_prob": 0.1986,
+      "words": [
+        {
+          "start": 49.26,
+          "end": 49.5,
+          "word": " son",
+          "probability": 0.3414
+        },
+        {
+          "start": 49.5,
+          "end": 50.46,
+          "word": " ordinateur.",
+          "probability": 0.9958
+        },
+        {
+          "start": 51.02,
+          "end": 51.36,
+          "word": " Non,",
+          "probability": 0.4676
+        },
+        {
+          "start": 51.54,
+          "end": 51.8,
+          "word": " monsieur,",
+          "probability": 0.6624
+        },
+        {
+          "start": 52.16,
+          "end": 52.22,
+          "word": " tout",
+          "probability": 0.9964
+        },
+        {
+          "start": 52.22,
+          "end": 52.46,
+          "word": " est",
+          "probability": 0.9994
+        },
+        {
+          "start": 52.46,
+          "end": 52.92,
+          "word": " correct.",
+          "probability": 0.9968
+        },
+        {
+          "start": 53.84,
+          "end": 54.0,
+          "word": " Vous",
+          "probability": 0.9874
+        },
+        {
+          "start": 54.0,
+          "end": 54.32,
+          "word": " avez",
+          "probability": 0.9972
+        },
+        {
+          "start": 54.32,
+          "end": 54.86,
+          "word": " reçu",
+          "probability": 0.9938
+        },
+        {
+          "start": 54.86,
+          "end": 55.04,
+          "word": " un",
+          "probability": 0.99
+        },
+        {
+          "start": 55.04,
+          "end": 55.5,
+          "word": " virement",
+          "probability": 0.7911
+        },
+        {
+          "start": 55.5,
+          "end": 55.72,
+          "word": " de",
+          "probability": 0.9951
+        },
+        {
+          "start": 55.72,
+          "end": 55.98,
+          "word": " 1000",
+          "probability": 0.4486
+        },
+        {
+          "start": 55.98,
+          "end": 56.32,
+          "word": " euros.",
+          "probability": 0.722
+        },
+        {
+          "start": 57.06,
+          "end": 57.34,
+          "word": " Un",
+          "probability": 0.9879
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    },
+    {
+      "id": 7,
+      "start": 57.34,
+      "end": 59.74,
+      "text": "virement ? De qui ?",
+      "avg_logprob": -0.2369,
+      "no_speech_prob": 0.1986,
+      "words": [
+        {
+          "start": 57.34,
+          "end": 57.96,
+          "word": " virement",
+          "probability": 0.9837
+        },
+        {
+          "start": 57.96,
+          "end": 58.58,
+          "word": " ?",
+          "probability": 0.4417
+        },
+        {
+          "start": 58.58,
+          "end": 58.96,
+          "word": " De",
+          "probability": 0.9314
+        },
+        {
+          "start": 58.96,
+          "end": 59.24,
+          "word": " qui",
+          "probability": 0.9738
+        },
+        {
+          "start": 59.24,
+          "end": 59.74,
+          "word": " ?",
+          "probability": 0.9717
+        }
+      ],
+      "speaker": "SPEAKER_00"
+    }
+  ],
+  "archive_paths": {
+    "raw_diarized": "assets/s3/asr/whisper_local_diarize/primary_pass_v1/raw_diarized.json",
+    "segments": "assets/s3/asr/whisper_local_diarize/primary_pass_v1/segments.json",
+    "metadata": "assets/s3/asr/whisper_local_diarize/primary_pass_v1/run_metadata.json"
+  }
+}
