@@ -1,0 +1,195 @@
+{
+  "ticket": "AVL-16",
+  "sprint": "S3",
+  "date_recorded": "2024-09-26",
+  "owner": "Emil Karachun",
+  "run_id": "comparison_v1",
+  "settings": {
+    "primary_model": "faster-whisper/small",
+    "comparison_model": "faster-whisper/large-v3",
+    "language": "fr",
+    "beam_size": 5,
+    "device": "cpu",
+    "compute_type": "int8",
+    "vad_filter": true,
+    "clips": "S1 C1–C4 representative set"
+  },
+  "summary": {
+    "clip_count": 4,
+    "mean_sequence_ratio_small_vs_large_v3": 0.8174,
+    "mean_sequence_ratio_primary_window_vs_large_v3": 0.6481,
+    "per_clip_sequence_ratio_small_vs_large_v3": {
+      "C1": 0.3231,
+      "C2": 0.9812,
+      "C3": 0.9966,
+      "C4": 0.9685
+    },
+    "per_clip_segment_counts": {
+      "C1": {
+        "small": 4,
+        "large_v3": 1,
+        "primary_window": 1
+      },
+      "C2": {
+        "small": 2,
+        "large_v3": 2,
+        "primary_window": 3
+      },
+      "C3": {
+        "small": 2,
+        "large_v3": 5,
+        "primary_window": 3
+      },
+      "C4": {
+        "small": 3,
+        "large_v3": 4,
+        "primary_window": 3
+      }
+    }
+  },
+  "working_assumptions_need_validation": [
+    {
+      "id": "WA-01",
+      "assumption": "faster-whisper/large-v3 is a fair stand-in for card text 'Whisper large-v3' on this CPU host.",
+      "status": "working",
+      "validate_how": "Spot-check vs openai-whisper large-v3 or GPU float16 run on one clip."
+    },
+    {
+      "id": "WA-02",
+      "assumption": "Proxy French learner narration approximates Québécois documentary ASR error classes.",
+      "status": "needs_validation",
+      "validate_how": "Re-run C1–C4 cut from Leo master; compare error taxonomy."
+    },
+    {
+      "id": "WA-03",
+      "assumption": "Clip category labels (overlap / SFX / music) remain meaningful for ASR stress.",
+      "status": "needs_validation",
+      "validate_how": "Confirm categories against real documentary stems when available."
+    },
+    {
+      "id": "WA-04",
+      "assumption": "Token Jaccard / sequence ratio are sufficient interim difference metrics before WER vs human ref.",
+      "status": "needs_validation",
+      "validate_how": "Build validated FR reference (S4) and compute WER/CER."
+    },
+    {
+      "id": "WA-05",
+      "assumption": "Primary AVL-15 full-file segmentation windowed into clips is comparable to clip-native ASR.",
+      "status": "working_with_caveat",
+      "validate_how": "Prefer small-vs-large_v3 on identical clip WAVs as the primary A/B; treat window map as secondary."
+    },
+    {
+      "id": "WA-06",
+      "assumption": "Neither small nor large-v3 output is safe for direct TTS without human corpus review.",
+      "status": "working",
+      "validate_how": "S4 corpus gate / linguistic review before TTS."
+    }
+  ],
+  "archived_at_utc": "2026-07-23T15:24:28.744195+00:00",
+  "clips": [
+    {
+      "id": "C1",
+      "slug": "01_isolated_speech",
+      "category": "isolated_speech",
+      "sequence_ratio_small_vs_large_v3": 0.3231,
+      "token_jaccard_small_vs_large_v3": 0.0,
+      "segment_counts": {
+        "small": 4,
+        "large_v3": 1,
+        "primary_window": 1
+      },
+      "tokens_only_in_small": [
+        "25",
+        "ans",
+        "bonjour",
+        "cadeau",
+        "ce",
+        "et",
+        "inattendu",
+        "j'ai",
+        "je",
+        "lucas",
+        "m'appelle",
+        "matin",
+        "quand",
+        "un",
+        "va",
+        "ça"
+      ],
+      "tokens_only_in_large_v3": [
+        "débutants",
+        "française",
+        "histoire",
+        "les",
+        "petite",
+        "pour",
+        "une"
+      ],
+      "text_small": "Un cadeau inattendu. Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, quand...",
+      "text_large_v3": "Une petite histoire française pour les débutants."
+    },
+    {
+      "id": "C2",
+      "slug": "02_speech_over_music",
+      "category": "speech_over_music",
+      "sequence_ratio_small_vs_large_v3": 0.9812,
+      "token_jaccard_small_vs_large_v3": 0.96,
+      "segment_counts": {
+        "small": 2,
+        "large_v3": 2,
+        "primary_window": 3
+      },
+      "tokens_only_in_small": [
+        "comme"
+      ],
+      "tokens_only_in_large_v3": [],
+      "text_small": "comme tous les matins, je regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituels. 1000 euros",
+      "text_large_v3": "tous les matins je regarde mon téléphone mais quelque chose est différent mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituels 1000 euros"
+    },
+    {
+      "id": "C3",
+      "slug": "03_overlapping_dialogue",
+      "category": "overlapping_dialogue",
+      "sequence_ratio_small_vs_large_v3": 0.9966,
+      "token_jaccard_small_vs_large_v3": 0.9167,
+      "segment_counts": {
+        "small": 2,
+        "large_v3": 5,
+        "primary_window": 3
+      },
+      "tokens_only_in_small": [
+        "apparus"
+      ],
+      "tokens_only_in_large_v3": [
+        "apparues"
+      ],
+      "text_small": "sont apparus pendant la nuit. D'abord, je panique. Peut-être que c'est une erreur. Je cours à la banque pour parler avec un employé. Excusez-moi, monsieur.",
+      "text_large_v3": "sont apparues pendant la nuit. D'abord, je panique. Peut-être que c'est une erreur. Je cours à la banque pour parler avec un employé. Excusez-moi, monsieur."
+    },
+    {
+      "id": "C4",
+      "slug": "04_high_sfx",
+      "category": "high_sfx",
+      "sequence_ratio_small_vs_large_v3": 0.9685,
+      "token_jaccard_small_vs_large_v3": 0.8125,
+      "segment_counts": {
+        "small": 3,
+        "large_v3": 4,
+        "primary_window": 3
+      },
+      "tokens_only_in_small": [
+        "aux",
+        "banquiers",
+        "mille"
+      ],
+      "tokens_only_in_large_v3": [
+        "1000",
+        "au",
+        "banquier"
+      ],
+      "text_small": "je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur son ordinateur. Non monsieur, tout est correct. Vous avez reçu un virement de mille euros. Un virement ? De qui ?",
+      "text_large_v3": "Je dis au banquier « Il y a un problème avec mon compte. » Il vérifie sur son ordinateur « Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. » « Un virement ? De qui ? »"
+    }
+  ],
+  "archive_path": "assets/s3/asr/whisper_large_v3_comparison/comparison_v1/comparison_report.json"
+}

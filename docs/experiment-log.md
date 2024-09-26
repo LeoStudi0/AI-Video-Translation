@@ -21,3 +21,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-09-05 | S2 | AVL-13 | Evidence Gate Separation pack index | Complete: exports E1–E10, rejected register R1–R6, decision paths indexed. Owner: Daphne. Gate Pass. |
 | 2024-09-23 | S3 | AVL-14 | Triage and fix bugs from S1-S2 separation work | Complete: Windows A/B concat + FFmpeg discovery fixed; path check + requirements added; Bugs listed for YouTrack. Owner: Emil. |
 | 2024-09-24 | S3 | AVL-15 | Primary ASR/diarize pass (free local substitute) | Complete on proxy: faster-whisper/small + MFCC diarize → 7 segments / SPEAKER_00. OpenAI gpt-4o-transcribe-diarize blocked (no paid key). Owner: Emil. |
+| 2024-09-26 | S3 | AVL-16 | Whisper large-v3 comparison on C1–C4 | Complete: small vs large-v3 mean seq 0.82; C1 large-v3 title hallucination; WA-01–06 logged. Owner: Emil. |
