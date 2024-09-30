@@ -1,0 +1,142 @@
+{
+  "ticket": "AVL-17",
+  "sprint": "S3",
+  "date_recorded": "2024-09-30",
+  "owner": "Marie-Philippe Poulin Samson",
+  "gitea_user": "marie-philippe-leo-studio",
+  "status": "complete_taxonomy_proxy_grounded",
+  "source_evidence": [
+    "AVL-15 primary ASR (faster-whisper/small + MFCC diarize)",
+    "AVL-16 Whisper large-v3 comparison on C1–C4"
+  ],
+  "scope_note": "Taxonomy targets Québécois documentary ASR risk (U2). Proxy practice media is standard FR learner narration — joual/multi-speaker classes need Leo master validation.",
+  "error_classes": [
+    {
+      "id": "EC-JV",
+      "name": "joual_regional_vocabulary",
+      "card_label": "joual vocabulary",
+      "severity": "high_on_leo",
+      "proxy_status": "not_observed",
+      "tts_risk": "wrong_translation_seed"
+    },
+    {
+      "id": "EC-CE",
+      "name": "contractions_elisions_clitics",
+      "card_label": "contractions/elisions",
+      "severity": "medium_high",
+      "proxy_status": "observed",
+      "tts_risk": "broken_phrasing_gender_number"
+    },
+    {
+      "id": "EC-RS",
+      "name": "rapid_speech",
+      "card_label": "rapid speech",
+      "severity": "medium",
+      "proxy_status": "partially_observed",
+      "tts_risk": "missing_content_timing_mismatch"
+    },
+    {
+      "id": "EC-OV",
+      "name": "overlaps",
+      "card_label": "overlaps",
+      "severity": "high_on_leo",
+      "proxy_status": "category_placeholder_only",
+      "tts_risk": "garbled_text_impossible_timing"
+    },
+    {
+      "id": "EC-SM",
+      "name": "speech_over_music",
+      "card_label": "speech-over-music",
+      "severity": "high_in_mixed_audio",
+      "proxy_status": "weak_proxy_category",
+      "tts_risk": "asr_errors_plus_residual_fr_bed"
+    },
+    {
+      "id": "EC-SP",
+      "name": "speaker_merge_misassign",
+      "card_label": "speaker merge/misassign",
+      "severity": "critical",
+      "proxy_status": "single_speaker_only_no_stress_test",
+      "tts_risk": "wrong_voice_mapping"
+    },
+    {
+      "id": "EC-TD",
+      "name": "timing_drift_boundary_error",
+      "card_label": "timing drift",
+      "severity": "high",
+      "proxy_status": "observed",
+      "tts_risk": "block_fit_overflow_gaps"
+    },
+    {
+      "id": "EC-HA",
+      "name": "hallucination_meta_insertion",
+      "card_label": "cross-cutting (from comparison)",
+      "severity": "critical_when_present",
+      "proxy_status": "observed_avl16_c1",
+      "tts_risk": "fabricated_english_block"
+    },
+    {
+      "id": "EC-OR",
+      "name": "orthography_numeral_punctuation",
+      "card_label": "surface form",
+      "severity": "low_medium",
+      "proxy_status": "observed",
+      "tts_risk": "number_reading_pause_behavior"
+    }
+  ],
+  "unsafe_for_direct_tts": {
+    "rule": "TTS only from approved S4 corpus version (corrected FR + speaker IDs + timecodes).",
+    "reasons": [
+      "wrong_words_become_wrong_english",
+      "wrong_speaker_maps_wrong_voice",
+      "wrong_timing_breaks_block_fit",
+      "hallucinations_publish_fiction",
+      "mix_context_and_open_u1_dual_language_risk",
+      "no_linguistic_signoff",
+      "a04_placeholder_rates_not_measured"
+    ]
+  },
+  "observed_instances": [
+    {
+      "id": "OBS-01",
+      "class": "EC-HA",
+      "ref": "AVL-16 C1 large-v3"
+    },
+    {
+      "id": "OBS-02",
+      "class": "EC-CE",
+      "ref": "AVL-16 C3 apparus/apparues"
+    },
+    {
+      "id": "OBS-03",
+      "class": "EC-OR",
+      "ref": "AVL-16 C4 mille/1000"
+    },
+    {
+      "id": "OBS-04",
+      "class": "EC-CE",
+      "ref": "AVL-15 Luca/Lucas"
+    },
+    {
+      "id": "OBS-05",
+      "class": "EC-TD",
+      "ref": "AVL-16 primary-window vs clip-native"
+    },
+    {
+      "id": "OBS-06",
+      "class": "EC-SP",
+      "ref": "AVL-15 SPEAKER_00 only"
+    },
+    {
+      "id": "OBS-07",
+      "class": "EC-JV",
+      "ref": "not_observed_on_proxy"
+    },
+    {
+      "id": "OBS-08",
+      "class": "EC-OV",
+      "ref": "C3 placeholder_category"
+    }
+  ],
+  "a04_note": "Any published ASR correction-rate percentages remain working placeholders until recalculated on the validated corpus."
+}
