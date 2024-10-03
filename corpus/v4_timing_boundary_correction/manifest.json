@@ -1,0 +1,12 @@
+{
+  "version": "v4_timing_boundary_correction",
+  "promoted_from": "v3_speaker_split_correction",
+  "date_recorded": null,
+  "purpose": "timing/boundary correction",
+  "source_media": null,
+  "source_sha256": null,
+  "asr_model_or_tool": "human_timing_pass",
+  "segment_count": null,
+  "status": "planned",
+  "notes": "S4 gate candidate when drift review complete."
+}

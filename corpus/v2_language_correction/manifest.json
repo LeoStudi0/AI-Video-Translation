@@ -1,0 +1,12 @@
+{
+  "version": "v2_language_correction",
+  "promoted_from": "v1_raw_asr",
+  "date_recorded": null,
+  "purpose": "language correction",
+  "source_media": null,
+  "source_sha256": null,
+  "asr_model_or_tool": "human_language_pass",
+  "segment_count": null,
+  "status": "planned",
+  "notes": "Marie-Philippe language pass over v1."
+}

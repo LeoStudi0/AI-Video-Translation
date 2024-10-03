@@ -1,0 +1,6 @@
+{
+  "version": "v3_speaker_split_correction",
+  "status": "planned",
+  "columns": ["block_id", "speaker", "notes"],
+  "rows": []
+}

@@ -1,0 +1,12 @@
+{
+  "version": "v3_speaker_split_correction",
+  "promoted_from": "v2_language_correction",
+  "date_recorded": null,
+  "purpose": "speaker/split correction",
+  "source_media": null,
+  "source_sha256": null,
+  "asr_model_or_tool": "human_speaker_pass",
+  "segment_count": null,
+  "status": "planned",
+  "notes": "Populate speaker_table.json before promoting to v4."
+}

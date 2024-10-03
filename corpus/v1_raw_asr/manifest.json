@@ -1,0 +1,12 @@
+{
+  "version": "v1_raw_asr",
+  "promoted_from": null,
+  "date_recorded": null,
+  "purpose": "raw ASR",
+  "source_media": null,
+  "source_sha256": null,
+  "asr_model_or_tool": null,
+  "segment_count": null,
+  "status": "planned",
+  "notes": "Seed from AVL-15 archive when S4 starts."
+}

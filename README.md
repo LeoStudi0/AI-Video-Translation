@@ -48,3 +48,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-16 Whisper large-v3 clip comparison](docs/s3/whisper-large-v3-comparison.md) — 2024-09-26 (Emil)
 - [AVL-17 Québécois ASR error taxonomy](docs/s3/quebecois-asr-error-taxonomy.md) — 2024-09-30 (Marie-Philippe)
 - [AVL-18 ASR/SRT parse drift review exports](docs/s3/asr-srt-parse-drift-exports.md) — 2024-10-02 (Emil)
+
+## Sprint 4 (prep — local)
+
+- [AVL-19 corpus iteration plan v1–v4](docs/s4/corpus-iteration-plan.md) — 2024-10-03 (Marie-Philippe)

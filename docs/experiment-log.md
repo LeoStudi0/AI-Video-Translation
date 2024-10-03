@@ -24,3 +24,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-09-26 | S3 | AVL-16 | Whisper large-v3 comparison on C1–C4 | Complete: small vs large-v3 mean seq 0.82; C1 large-v3 title hallucination; WA-01–06 logged. Owner: Emil. |
 | 2024-09-30 | S3 | AVL-17 | Build Québécois ASR error taxonomy | Complete: EC-JV/CE/RS/OV/SM/SP/TD (+HA/OR); unsafe-for-TTS rationale; proxy OBS-01–08. Owner: Marie-Philippe. |
 | 2024-10-02 | S3 | AVL-18 | ASR/SRT parse drift and review export scripts | Complete: asr_srt_tools + export_asr_review CLI; CSV/XLSX drift demo (350 ms warn). Owner: Emil. |
+| 2024-10-03 | S3 | AVL-19 | Define corpus iteration plan versions 1–4 | Complete: v1 raw ASR → v4 timing; `corpus/` tree + manifests for S4. Owner: Marie-Philippe. |
