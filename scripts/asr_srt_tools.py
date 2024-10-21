@@ -94,13 +94,15 @@ def _coerce_seconds(value: Any) -> float:
 def parse_asr_json(path: Path) -> list[Segment]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(data, dict):
-        if "segments" in data:
+        if "segments" in data and isinstance(data["segments"], list):
             raw_segs = data["segments"]
+        elif "segment_preview" in data and isinstance(data["segment_preview"], list):
+            # AVL-15 docs summary uses segment_preview (not full segments)
+            raw_segs = data["segment_preview"]
         elif "clips" in data:
-            # AVL-16 summary style — flatten large_v3 texts is not segment-level;
-            # not supported here.
             raise ValueError(
-                f"{path}: dict has no 'segments' array (comparison summaries need per-clip JSON)."
+                f"{path}: comparison summary has 'clips' but no segment list; "
+                "use per-clip JSON under assets/s3/asr/whisper_large_v3_comparison/."
             )
         else:
             raise ValueError(f"{path}: expected list or object with 'segments'")
@@ -110,14 +112,21 @@ def parse_asr_json(path: Path) -> list[Segment]:
         raise ValueError(f"{path}: unsupported JSON root type")
 
     out: list[Segment] = []
+    seen_ids: set[str] = set()
     for i, item in enumerate(raw_segs, start=1):
         if not isinstance(item, dict):
             continue
         start = _coerce_seconds(item.get("start", item.get("start_s")))
         end = _coerce_seconds(item.get("end", item.get("end_s")))
+        if end < start:
+            start, end = end, start
         text = str(item.get("text") or "").strip()
         speaker = item.get("speaker")
         seg_id = normalize_block_id(item.get("id", item.get("block_id")), i)
+        if seg_id in seen_ids:
+            # Keep unique IDs so align_by_id cannot silently drop rows
+            seg_id = f"{seg_id}_{i:04d}"
+        seen_ids.add(seg_id)
         out.append(
             Segment(
                 id=seg_id,
@@ -136,6 +145,7 @@ def parse_srt(path: Path) -> list[Segment]:
     text = path.read_text(encoding="utf-8-sig")
     chunks = re.split(r"\n\s*\n", text.strip(), flags=re.MULTILINE)
     out: list[Segment] = []
+    seen_ids: set[str] = set()
     for i, chunk in enumerate(chunks, start=1):
         lines = [ln.rstrip() for ln in chunk.splitlines() if ln.strip() != ""]
         if len(lines) < 2:
@@ -154,6 +164,8 @@ def parse_srt(path: Path) -> list[Segment]:
         right = right.split(" ", 1)[0]
         start = srt_to_seconds(left)
         end = srt_to_seconds(right)
+        if end < start:
+            start, end = end, start
         body_text = " ".join(b.strip() for b in body).strip()
         # Optional speaker prefix: [SPEAKER_00] text
         speaker = None
@@ -161,9 +173,13 @@ def parse_srt(path: Path) -> list[Segment]:
         if sp:
             speaker = sp.group("sp").strip()
             body_text = sp.group("txt").strip()
+        seg_id = normalize_block_id(raw_id, i)
+        if seg_id in seen_ids:
+            seg_id = f"{seg_id}_{i:04d}"
+        seen_ids.add(seg_id)
         out.append(
             Segment(
-                id=normalize_block_id(raw_id, i),
+                id=seg_id,
                 index=i,
                 start_s=round(start, 3),
                 end_s=round(end, 3),
@@ -192,7 +208,6 @@ def align_by_id(
 ) -> list[tuple[Segment | None, Segment | None]]:
     ref_map = {s.id: s for s in reference}
     hyp_map = {s.id: s for s in hypothesis}
-    ids = sorted(set(ref_map) | set(hyp_map), key=lambda x: (ref_map.get(x) or hyp_map.get(x) or Segment(x, 0, 0, 0, "")).index)
     # Stable: use ref order then leftover hyp
     ordered: list[str] = []
     seen: set[str] = set()

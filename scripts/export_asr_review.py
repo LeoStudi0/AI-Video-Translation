@@ -50,10 +50,11 @@ def write_csv(rows: list[dict], path: Path) -> None:
 
     path.parent.mkdir(parents=True, exist_ok=True)
     if not rows:
-        path.write_text("", encoding="utf-8")
+        path.write_text("", encoding="utf-8-sig")
         return
     fieldnames = list(rows[0].keys())
-    with path.open("w", encoding="utf-8", newline="") as f:
+    # utf-8-sig so Excel on Windows opens French accents correctly
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)
         w.writeheader()
         w.writerows(rows)
@@ -99,8 +100,8 @@ def cmd_asr_to_srt(args: argparse.Namespace) -> int:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(segments_to_srt(segs, include_speaker=not args.no_speaker), encoding="utf-8")
-    # Also dump normalized JSON table
-    norm_path = out.with_suffix(".normalized.json")
+    # Also dump normalized JSON table beside the SRT
+    norm_path = out.with_name(out.stem + ".normalized.json")
     norm_path.write_text(
         json.dumps([s.to_row() for s in segs], ensure_ascii=False, indent=2),
         encoding="utf-8",

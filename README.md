@@ -41,14 +41,15 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-12 U1 decision alternate-track](docs/s2/u1-decision-alternate-track.md) — 2024-09-03 (Olivier)
 - [AVL-13 Separation pack evidence gate](docs/s2/separation-pack-evidence-gate.md) — 2024-09-05 (Daphne)
 
-## Sprint 3 (in progress — local)
+## Sprint 3 (complete — local)
 
 - [AVL-14 S1-S2 separation bug triage](docs/s3/s1-s2-separation-bug-triage.md) — 2024-09-23 (Emil)
 - [AVL-15 primary ASR/diarize (free local substitute)](docs/s3/gpt4o-transcribe-diarize-primary-pass.md) — 2024-09-24 (Emil)
 - [AVL-16 Whisper large-v3 clip comparison](docs/s3/whisper-large-v3-comparison.md) — 2024-09-26 (Emil)
 - [AVL-17 Québécois ASR error taxonomy](docs/s3/quebecois-asr-error-taxonomy.md) — 2024-09-30 (Marie-Philippe)
 - [AVL-18 ASR/SRT parse drift review exports](docs/s3/asr-srt-parse-drift-exports.md) — 2024-10-02 (Emil)
-
-## Sprint 4 (prep — local)
-
 - [AVL-19 corpus iteration plan v1–v4](docs/s4/corpus-iteration-plan.md) — 2024-10-03 (Marie-Philippe)
+
+## Sprint 4 (in progress — local)
+
+- [AVL-20 S3 ASR bug triage](docs/s4/s3-asr-bug-triage.md) — 2024-10-21 (Emil)
