@@ -53,3 +53,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 4 (in progress — local)
 
 - [AVL-20 S3 ASR bug triage](docs/s4/s3-asr-bug-triage.md) — 2024-10-21 (Emil)
+- [AVL-21 transcript iteration 2 language](docs/s4/transcript-iteration-2-language.md) — 2024-10-22 (Marie-Philippe)

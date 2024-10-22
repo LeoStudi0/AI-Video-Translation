@@ -1,12 +1,13 @@
 {
   "version": "v1_raw_asr",
   "promoted_from": null,
-  "date_recorded": null,
+  "date_recorded": "2024-10-22",
   "purpose": "raw ASR",
-  "source_media": null,
-  "source_sha256": null,
-  "asr_model_or_tool": null,
-  "segment_count": null,
-  "status": "planned",
-  "notes": "Seed from AVL-15 archive when S4 starts."
+  "ticket_seed": "AVL-21 (seeded for language pass)",
+  "source_media": "assets/source/proxy_fr_youtube_short_story.mp4",
+  "source_sha256": "efbeb1699fcac233065c673a5090e830e0e4cd345af42b4468749647848c03cd",
+  "asr_model_or_tool": "faster-whisper/small",
+  "segment_count": 7,
+  "status": "complete",
+  "notes": "Immutable raw capture from AVL-15 primary_pass_v1. Do not edit."
 }

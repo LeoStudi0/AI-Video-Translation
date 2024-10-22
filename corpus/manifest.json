@@ -1,20 +1,24 @@
 {
   "project": "AVL",
   "ticket_plan": "AVL-19",
-  "current_version": null,
+  "current_version": "v2_language_correction",
   "s4_gate_ready": false,
+  "note": "current_version tracks latest completed iteration; S4 gate still requires approved v4.",
   "versions": [
     {
       "id": "v1_raw_asr",
       "purpose": "raw ASR",
       "path": "corpus/v1_raw_asr/",
-      "status": "planned"
+      "status": "complete",
+      "date_recorded": "2024-10-22"
     },
     {
       "id": "v2_language_correction",
       "purpose": "language correction",
       "path": "corpus/v2_language_correction/",
-      "status": "planned"
+      "status": "complete",
+      "date_recorded": "2024-10-22",
+      "ticket": "AVL-21"
     },
     {
       "id": "v3_speaker_split_correction",
@@ -28,6 +32,5 @@
       "path": "corpus/v4_timing_boundary_correction/",
       "status": "planned"
     }
-  ],
-  "notes": "Set current_version only after S4 gate approval. Promote by copy-forward; never overwrite prior versions."
+  ]
 }

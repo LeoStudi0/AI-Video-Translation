@@ -1,0 +1,40 @@
+{
+  "ticket": "AVL-21",
+  "changes": [
+    {
+      "block_id": "BLK_0001",
+      "class": "EC-CE",
+      "before": "Luca",
+      "after": "Lucas",
+      "note": "Proper name stabilization (OBS-04 / AVL-16 C1)."
+    },
+    {
+      "block_id": "BLK_0003",
+      "class": "EC-CE",
+      "before": "habituelles",
+      "after": "habituels",
+      "note": "Agreement with euros (masculine)."
+    },
+    {
+      "block_id": "BLK_0003",
+      "class": "EC-OR",
+      "before": "1050 / 1000",
+      "after": "1 050 / 1 000",
+      "note": "French numeral spacing."
+    },
+    {
+      "block_id": "BLK_0005",
+      "class": "EC-CE",
+      "before": "aux banquiers",
+      "after": "au banquier",
+      "note": "Singular teller (AVL-16 C4 preference)."
+    },
+    {
+      "block_id": "BLK_0006",
+      "class": "EC-OR",
+      "before": "1000",
+      "after": "1 000",
+      "note": "Consistent numeral spacing."
+    }
+  ]
+}
