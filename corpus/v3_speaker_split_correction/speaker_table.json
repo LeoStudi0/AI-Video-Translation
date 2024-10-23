@@ -1,6 +1,144 @@
 {
   "version": "v3_speaker_split_correction",
-  "status": "planned",
-  "columns": ["block_id", "speaker", "notes"],
-  "rows": []
+  "ticket": "AVL-22",
+  "date_recorded": "2024-10-23",
+  "target_speaker_slots": 10,
+  "active_on_proxy": 2,
+  "scope_note": "Proxy learner clip has two diegetic voices (Lucas + bank employee). SPEAKER_02–09 reserved for Leo Québécois documentary (~10 speakers).",
+  "registry": [
+    {
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "role": "narrateur_protagoniste",
+      "status": "active_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_01",
+      "display_name": "Employe_banque",
+      "role": "employe_guichet",
+      "status": "active_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_02",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_03",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_04",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_05",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_06",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_07",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_08",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    },
+    {
+      "speaker_id": "SPEAKER_09",
+      "display_name": null,
+      "role": "reserved_leo_documentary",
+      "status": "unassigned_proxy"
+    }
+  ],
+  "columns": [
+    "block_id",
+    "speaker_id",
+    "display_name",
+    "start_s",
+    "end_s",
+    "notes"
+  ],
+  "rows": [
+    {
+      "block_id": "BLK_0001",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "notes": ""
+    },
+    {
+      "block_id": "BLK_0002",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "notes": ""
+    },
+    {
+      "block_id": "BLK_0003",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "notes": ""
+    },
+    {
+      "block_id": "BLK_0004",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "notes": ""
+    },
+    {
+      "block_id": "BLK_0005",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 39.66,
+      "end_s": 46.8,
+      "notes": "Removed narrative 'je dis au banquier'; trimmed trailing 'Il vérifie sur'."
+    },
+    {
+      "block_id": "BLK_0006",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 46.8,
+      "end_s": 50.8,
+      "notes": "Narration bridge formerly merged with employee dialogue."
+    },
+    {
+      "block_id": "BLK_0007",
+      "speaker_id": "SPEAKER_01",
+      "display_name": "Employe_banque",
+      "start_s": 50.8,
+      "end_s": 56.6,
+      "notes": "Bank employee turn extracted from merged BLK_0006."
+    },
+    {
+      "block_id": "BLK_0008",
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "start_s": 56.6,
+      "end_s": 59.74,
+      "notes": "Joined orphan 'Un' with following question."
+    }
+  ]
 }

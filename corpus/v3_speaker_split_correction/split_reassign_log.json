@@ -1,0 +1,80 @@
+{
+  "ticket": "AVL-22",
+  "promoted_from": "v2_language_correction",
+  "ops": [
+    {
+      "block_id": "BLK_0001",
+      "from_v2_blocks": [
+        "BLK_0001"
+      ],
+      "action": "keep_reassign",
+      "speaker": "SPEAKER_00",
+      "note": ""
+    },
+    {
+      "block_id": "BLK_0002",
+      "from_v2_blocks": [
+        "BLK_0002"
+      ],
+      "action": "keep_reassign",
+      "speaker": "SPEAKER_00",
+      "note": ""
+    },
+    {
+      "block_id": "BLK_0003",
+      "from_v2_blocks": [
+        "BLK_0003"
+      ],
+      "action": "keep_reassign",
+      "speaker": "SPEAKER_00",
+      "note": ""
+    },
+    {
+      "block_id": "BLK_0004",
+      "from_v2_blocks": [
+        "BLK_0004"
+      ],
+      "action": "keep_reassign",
+      "speaker": "SPEAKER_00",
+      "note": ""
+    },
+    {
+      "block_id": "BLK_0005",
+      "from_v2_blocks": [
+        "BLK_0005"
+      ],
+      "action": "split_drop_stage_direction",
+      "speaker": "SPEAKER_00",
+      "note": "Removed narrative 'je dis au banquier'; trimmed trailing 'Il vérifie sur'."
+    },
+    {
+      "block_id": "BLK_0006",
+      "from_v2_blocks": [
+        "BLK_0005",
+        "BLK_0006"
+      ],
+      "action": "merge_split_narration",
+      "speaker": "SPEAKER_00",
+      "note": "Narration bridge formerly merged with employee dialogue."
+    },
+    {
+      "block_id": "BLK_0007",
+      "from_v2_blocks": [
+        "BLK_0006"
+      ],
+      "action": "split_reassign_employee",
+      "speaker": "SPEAKER_01",
+      "note": "Bank employee turn extracted from merged BLK_0006."
+    },
+    {
+      "block_id": "BLK_0008",
+      "from_v2_blocks": [
+        "BLK_0006",
+        "BLK_0007"
+      ],
+      "action": "merge_split_lucas_question",
+      "speaker": "SPEAKER_00",
+      "note": "Joined orphan 'Un' with following question."
+    }
+  ]
+}

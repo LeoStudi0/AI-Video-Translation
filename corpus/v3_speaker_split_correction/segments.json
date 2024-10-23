@@ -1,0 +1,104 @@
+{
+  "version": "v3_speaker_split_correction",
+  "promoted_from": "v2_language_correction",
+  "ticket": "AVL-22",
+  "segment_count": 8,
+  "segments": [
+    {
+      "id": "BLK_0001",
+      "index": 1,
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 9.66,
+      "start_srt": "00:00:04,220",
+      "end_srt": "00:00:13,880"
+    },
+    {
+      "id": "BLK_0002",
+      "index": 2,
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 6.76,
+      "start_srt": "00:00:13,880",
+      "end_srt": "00:00:20,640"
+    },
+    {
+      "id": "BLK_0003",
+      "index": 3,
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 9.72,
+      "start_srt": "00:00:20,640",
+      "end_srt": "00:00:30,360"
+    },
+    {
+      "id": "BLK_0004",
+      "index": 4,
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 8.04,
+      "start_srt": "00:00:30,520",
+      "end_srt": "00:00:38,560"
+    },
+    {
+      "id": "BLK_0005",
+      "index": 5,
+      "start_s": 39.66,
+      "end_s": 46.8,
+      "text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 7.14,
+      "start_srt": "00:00:39,660",
+      "end_srt": "00:00:46,800"
+    },
+    {
+      "id": "BLK_0006",
+      "index": 6,
+      "start_s": 46.8,
+      "end_s": 50.8,
+      "text": "Il vérifie sur son ordinateur.",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 4.0,
+      "start_srt": "00:00:46,800",
+      "end_srt": "00:00:50,800"
+    },
+    {
+      "id": "BLK_0007",
+      "index": 7,
+      "start_s": 50.8,
+      "end_s": 56.6,
+      "text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+      "speaker": "SPEAKER_01",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 5.8,
+      "start_srt": "00:00:50,800",
+      "end_srt": "00:00:56,600"
+    },
+    {
+      "id": "BLK_0008",
+      "index": 8,
+      "start_s": 56.6,
+      "end_s": 59.74,
+      "text": "Un virement ? De qui ?",
+      "speaker": "SPEAKER_00",
+      "source": "corpus/v3_speaker_split_correction",
+      "duration_s": 3.14,
+      "start_srt": "00:00:56,600",
+      "end_srt": "00:00:59,740"
+    }
+  ]
+}

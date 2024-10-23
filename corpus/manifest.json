@@ -1,7 +1,7 @@
 {
   "project": "AVL",
   "ticket_plan": "AVL-19",
-  "current_version": "v2_language_correction",
+  "current_version": "v3_speaker_split_correction",
   "s4_gate_ready": false,
   "note": "current_version tracks latest completed iteration; S4 gate still requires approved v4.",
   "versions": [
@@ -24,7 +24,11 @@
       "id": "v3_speaker_split_correction",
       "purpose": "speaker/split correction",
       "path": "corpus/v3_speaker_split_correction/",
-      "status": "planned"
+      "status": "complete",
+      "date_recorded": "2024-10-23",
+      "ticket": "AVL-22",
+      "active_speakers": 2,
+      "reserved_slots": 8
     },
     {
       "id": "v4_timing_boundary_correction",

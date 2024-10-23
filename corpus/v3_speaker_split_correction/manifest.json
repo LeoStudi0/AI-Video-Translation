@@ -1,12 +1,15 @@
 {
   "version": "v3_speaker_split_correction",
   "promoted_from": "v2_language_correction",
-  "date_recorded": null,
+  "date_recorded": "2024-10-23",
   "purpose": "speaker/split correction",
-  "source_media": null,
-  "source_sha256": null,
+  "ticket": "AVL-22",
+  "owner": "Marie-Philippe Poulin Samson",
+  "source_media": "assets/source/proxy_fr_youtube_short_story.mp4",
   "asr_model_or_tool": "human_speaker_pass",
-  "segment_count": null,
-  "status": "planned",
-  "notes": "Populate speaker_table.json before promoting to v4."
+  "segment_count": 8,
+  "active_speakers": 2,
+  "reserved_speaker_slots": 8,
+  "status": "complete",
+  "notes": "Proxy: 2 active speakers of 10 reserved slots. Split boundaries provisional pending v4 timing pass."
 }
