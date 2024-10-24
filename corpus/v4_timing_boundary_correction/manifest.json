@@ -1,12 +1,30 @@
 {
   "version": "v4_timing_boundary_correction",
   "promoted_from": "v3_speaker_split_correction",
-  "date_recorded": null,
+  "date_recorded": "2024-10-24",
   "purpose": "timing/boundary correction",
-  "source_media": null,
-  "source_sha256": null,
-  "asr_model_or_tool": "human_timing_pass",
-  "segment_count": null,
-  "status": "planned",
-  "notes": "S4 gate candidate when drift review complete."
+  "ticket": "AVL-23",
+  "owner": "Emmanuel Campeau",
+  "source_media": "assets/source/proxy_fr_youtube_short_story.mp4",
+  "asr_model_or_tool": "human_timing_pass_word_aligned",
+  "segment_count": 8,
+  "status": "complete",
+  "notes": "Boundaries locked to AVL-15 word timestamps for dialogue splits. TTS windows in timing_windows.json. Mid-phrase narrative cuts in BLK_0001–0003 left as ASR blocks (content continuity for S4 proxy).",
+  "drift_vs_v3_summary": {
+    "row_count": 8,
+    "paired_count": 8,
+    "ref_only": 0,
+    "hyp_only": 0,
+    "flag_ok": 4,
+    "flag_warn": 2,
+    "flag_fail": 2,
+    "flag_review": 0,
+    "mean_abs_start_drift_ms": 227.5,
+    "mean_abs_end_drift_ms": 92.5,
+    "max_abs_start_drift_ms": 1140.0,
+    "max_abs_end_drift_ms": 340.0,
+    "ref": "v4",
+    "hyp": "v3",
+    "align": "id"
+  }
 }

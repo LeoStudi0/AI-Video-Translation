@@ -1,0 +1,62 @@
+{
+  "ticket": "AVL-23",
+  "method": "word_timestamps_from_avl15_primary + manual boundary lock",
+  "ops": [
+    {
+      "block_id": "BLK_0001",
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "duration_s": 9.66,
+      "note": "Keep primary ASR bounds."
+    },
+    {
+      "block_id": "BLK_0002",
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "duration_s": 6.76,
+      "note": "Keep primary ASR bounds."
+    },
+    {
+      "block_id": "BLK_0003",
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "duration_s": 9.72,
+      "note": "Keep primary ASR bounds."
+    },
+    {
+      "block_id": "BLK_0004",
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "duration_s": 8.04,
+      "note": "Keep primary ASR bounds; 160 ms gap after BLK_0003 retained."
+    },
+    {
+      "block_id": "BLK_0005",
+      "start_s": 39.66,
+      "end_s": 46.92,
+      "duration_s": 7.26,
+      "note": "End at word 'compte.' (46.92); was provisional 46.80."
+    },
+    {
+      "block_id": "BLK_0006",
+      "start_s": 47.94,
+      "end_s": 50.46,
+      "duration_s": 2.52,
+      "note": "Start at 'Il vérifie' (47.94); end at 'ordinateur.' (50.46)."
+    },
+    {
+      "block_id": "BLK_0007",
+      "start_s": 51.02,
+      "end_s": 56.32,
+      "duration_s": 5.3,
+      "note": "Employee turn: 'Non,' (51.02) → 'euros.' (56.32)."
+    },
+    {
+      "block_id": "BLK_0008",
+      "start_s": 57.06,
+      "end_s": 59.74,
+      "duration_s": 2.68,
+      "note": "Start at word 'Un' (57.06); was provisional 56.60."
+    }
+  ]
+}

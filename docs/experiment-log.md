@@ -28,3 +28,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-10-21 | S4 | AVL-20 | Triage and fix bugs from S3 ASR work | Complete: CSV BOM, summary parse, inverted times, unique IDs, check_asr_paths; Bugs listed for YouTrack. Owner: Emil. |
 | 2024-10-22 | S4 | AVL-21 | Transcript iteration 2 language correction | Complete: seeded v1; v2 FR SRT + corrections (Lucas, habituels, numerals, banquier). Owner: Marie-Philippe. |
 | 2024-10-23 | S4 | AVL-22 | Transcript iteration 3 speaker reassignment/splits | Complete: v3 8 blocks; SPEAKER_00 Lucas + SPEAKER_01 bank; slots 02–09 reserved. Owner: Marie-Philippe. |
+| 2024-10-24 | S4 | AVL-23 | Transcript iteration 4 boundary/timing correction | Complete: word-aligned v4; timing_windows.json (51940 ms); drift vs v3 logged. Owner: Emmanuel. |
