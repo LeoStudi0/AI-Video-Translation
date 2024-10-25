@@ -1,0 +1,205 @@
+{
+  "ticket": "AVL-24",
+  "version": "fr_v2",
+  "date_recorded": "2024-10-25",
+  "owner": "Emil Karachun",
+  "file": "corpus/srt/fr_v2_2024-10-25.srt",
+  "source_corpus": "corpus/v4_timing_boundary_correction",
+  "cue_count": 20,
+  "unique_block_ids": [
+    "BLK_0001",
+    "BLK_0002",
+    "BLK_0003",
+    "BLK_0004",
+    "BLK_0005",
+    "BLK_0006",
+    "BLK_0007",
+    "BLK_0008"
+  ],
+  "leo_target_blocks": 270,
+  "meets_leo_target": false,
+  "scope": "proxy_practice",
+  "notes": "Proxy FR SRT fr_v2: 20 cues from 8 validated corpus blocks. Leo documentary target remains ~270 blocks — re-run consolidation when master corpus is available.",
+  "cues": [
+    {
+      "cue_id": "CUE_0001",
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 4.22,
+      "end_s": 5.14,
+      "text": "Bonjour.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0002",
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 5.14,
+      "end_s": 5.945,
+      "text": "Ça va ?",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0003",
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 5.945,
+      "end_s": 9.855,
+      "text": "Je m'appelle Lucas et j'ai 25 ans.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0004",
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 9.855,
+      "end_s": 13.88,
+      "text": "Ce matin, comme tous les matins, je",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0005",
+      "block_id": "BLK_0002",
+      "speaker": "SPEAKER_00",
+      "start_s": 13.88,
+      "end_s": 15.694,
+      "text": "regarde mon téléphone.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0006",
+      "block_id": "BLK_0002",
+      "speaker": "SPEAKER_00",
+      "start_s": 15.694,
+      "end_s": 18.414,
+      "text": "Mais quelque chose est différent.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0007",
+      "block_id": "BLK_0002",
+      "speaker": "SPEAKER_00",
+      "start_s": 18.414,
+      "end_s": 20.64,
+      "text": "Mon compte bancaire affiche",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0008",
+      "block_id": "BLK_0003",
+      "speaker": "SPEAKER_00",
+      "start_s": 20.64,
+      "end_s": 25.347,
+      "text": "1 050 euros au lieu de mes 50 euros\nhabituels.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0009",
+      "block_id": "BLK_0003",
+      "speaker": "SPEAKER_00",
+      "start_s": 25.347,
+      "end_s": 29.541,
+      "text": "1 000 euros sont apparus pendant la nuit.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0010",
+      "block_id": "BLK_0003",
+      "speaker": "SPEAKER_00",
+      "start_s": 29.541,
+      "end_s": 30.36,
+      "text": "D'abord,",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0011",
+      "block_id": "BLK_0004",
+      "speaker": "SPEAKER_00",
+      "start_s": 30.52,
+      "end_s": 31.481,
+      "text": "je panique.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0012",
+      "block_id": "BLK_0004",
+      "speaker": "SPEAKER_00",
+      "start_s": 31.481,
+      "end_s": 34.278,
+      "text": "Peut-être que c'est une erreur ?",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0013",
+      "block_id": "BLK_0004",
+      "speaker": "SPEAKER_00",
+      "start_s": 34.278,
+      "end_s": 38.56,
+      "text": "Je cours à la banque pour parler avec un\nemployé.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0014",
+      "block_id": "BLK_0005",
+      "speaker": "SPEAKER_00",
+      "start_s": 39.66,
+      "end_s": 42.462,
+      "text": "Excusez-moi, monsieur.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0015",
+      "block_id": "BLK_0005",
+      "speaker": "SPEAKER_00",
+      "start_s": 42.462,
+      "end_s": 46.92,
+      "text": "Il y a un problème avec mon compte.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0016",
+      "block_id": "BLK_0006",
+      "speaker": "SPEAKER_00",
+      "start_s": 47.94,
+      "end_s": 50.46,
+      "text": "Il vérifie sur son ordinateur.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0017",
+      "block_id": "BLK_0007",
+      "speaker": "SPEAKER_01",
+      "start_s": 51.02,
+      "end_s": 53.312,
+      "text": "Non, monsieur, tout est correct.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0018",
+      "block_id": "BLK_0007",
+      "speaker": "SPEAKER_01",
+      "start_s": 53.312,
+      "end_s": 56.32,
+      "text": "Vous avez reçu un virement de 1 000 euros.",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0019",
+      "block_id": "BLK_0008",
+      "speaker": "SPEAKER_00",
+      "start_s": 57.06,
+      "end_s": 58.719,
+      "text": "Un virement ?",
+      "line_break_mode": "sentence_wrap_42x2"
+    },
+    {
+      "cue_id": "CUE_0020",
+      "block_id": "BLK_0008",
+      "speaker": "SPEAKER_00",
+      "start_s": 58.719,
+      "end_s": 59.74,
+      "text": "De qui ?",
+      "line_break_mode": "sentence_wrap_42x2"
+    }
+  ]
+}

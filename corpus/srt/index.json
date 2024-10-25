@@ -1,0 +1,21 @@
+{
+  "ticket": "AVL-24",
+  "date_recorded": "2024-10-25",
+  "leo_target_blocks": 270,
+  "versions": [
+    {
+      "id": "fr_v1",
+      "purpose": "consolidated corrected transcript (block-level)",
+      "dated_file": "fr_v1_2024-10-25.srt",
+      "cue_count": 8
+    },
+    {
+      "id": "fr_v2",
+      "purpose": "finalized timecodes and line breaks (sentence wrap)",
+      "dated_file": "fr_v2_2024-10-25.srt",
+      "cue_count": 20
+    }
+  ],
+  "proxy_block_count": 8,
+  "status": "complete_proxy"
+}

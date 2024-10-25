@@ -1,0 +1,97 @@
+{
+  "ticket": "AVL-24",
+  "version": "fr_v1",
+  "date_recorded": "2024-10-25",
+  "owner": "Emil Karachun",
+  "file": "corpus/srt/fr_v1_2024-10-25.srt",
+  "source_corpus": "corpus/v4_timing_boundary_correction",
+  "cue_count": 8,
+  "unique_block_ids": [
+    "BLK_0001",
+    "BLK_0002",
+    "BLK_0003",
+    "BLK_0004",
+    "BLK_0005",
+    "BLK_0006",
+    "BLK_0007",
+    "BLK_0008"
+  ],
+  "leo_target_blocks": 270,
+  "meets_leo_target": false,
+  "scope": "proxy_practice",
+  "notes": "Proxy FR SRT fr_v1: 8 cues from 8 validated corpus blocks. Leo documentary target remains ~270 blocks — re-run consolidation when master corpus is available.",
+  "cues": [
+    {
+      "cue_id": "BLK_0001",
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0002",
+      "block_id": "BLK_0002",
+      "speaker": "SPEAKER_00",
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0003",
+      "block_id": "BLK_0003",
+      "speaker": "SPEAKER_00",
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0004",
+      "block_id": "BLK_0004",
+      "speaker": "SPEAKER_00",
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0005",
+      "block_id": "BLK_0005",
+      "speaker": "SPEAKER_00",
+      "start_s": 39.66,
+      "end_s": 46.92,
+      "text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0006",
+      "block_id": "BLK_0006",
+      "speaker": "SPEAKER_00",
+      "start_s": 47.94,
+      "end_s": 50.46,
+      "text": "Il vérifie sur son ordinateur.",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0007",
+      "block_id": "BLK_0007",
+      "speaker": "SPEAKER_01",
+      "start_s": 51.02,
+      "end_s": 56.32,
+      "text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+      "line_break_mode": "block"
+    },
+    {
+      "cue_id": "BLK_0008",
+      "block_id": "BLK_0008",
+      "speaker": "SPEAKER_00",
+      "start_s": 57.06,
+      "end_s": 59.74,
+      "text": "Un virement ? De qui ?",
+      "line_break_mode": "block"
+    }
+  ]
+}

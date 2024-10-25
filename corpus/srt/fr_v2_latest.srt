@@ -1,0 +1,83 @@
+1
+00:00:04,220 --> 00:00:05,140
+[SPEAKER_00] Bonjour.
+
+2
+00:00:05,140 --> 00:00:05,945
+[SPEAKER_00] Ça va ?
+
+3
+00:00:05,945 --> 00:00:09,855
+[SPEAKER_00] Je m'appelle Lucas et j'ai 25 ans.
+
+4
+00:00:09,855 --> 00:00:13,880
+[SPEAKER_00] Ce matin, comme tous les matins, je
+
+5
+00:00:13,880 --> 00:00:15,694
+[SPEAKER_00] regarde mon téléphone.
+
+6
+00:00:15,694 --> 00:00:18,414
+[SPEAKER_00] Mais quelque chose est différent.
+
+7
+00:00:18,414 --> 00:00:20,640
+[SPEAKER_00] Mon compte bancaire affiche
+
+8
+00:00:20,640 --> 00:00:25,347
+[SPEAKER_00]
+1 050 euros au lieu de mes 50 euros
+habituels.
+
+9
+00:00:25,347 --> 00:00:29,541
+[SPEAKER_00] 1 000 euros sont apparus pendant la nuit.
+
+10
+00:00:29,541 --> 00:00:30,360
+[SPEAKER_00] D'abord,
+
+11
+00:00:30,520 --> 00:00:31,481
+[SPEAKER_00] je panique.
+
+12
+00:00:31,481 --> 00:00:34,278
+[SPEAKER_00] Peut-être que c'est une erreur ?
+
+13
+00:00:34,278 --> 00:00:38,560
+[SPEAKER_00]
+Je cours à la banque pour parler avec un
+employé.
+
+14
+00:00:39,660 --> 00:00:42,462
+[SPEAKER_00] Excusez-moi, monsieur.
+
+15
+00:00:42,462 --> 00:00:46,920
+[SPEAKER_00] Il y a un problème avec mon compte.
+
+16
+00:00:47,940 --> 00:00:50,460
+[SPEAKER_00] Il vérifie sur son ordinateur.
+
+17
+00:00:51,020 --> 00:00:53,312
+[SPEAKER_01] Non, monsieur, tout est correct.
+
+18
+00:00:53,312 --> 00:00:56,320
+[SPEAKER_01] Vous avez reçu un virement de 1 000 euros.
+
+19
+00:00:57,060 --> 00:00:58,719
+[SPEAKER_00] Un virement ?
+
+20
+00:00:58,719 --> 00:00:59,740
+[SPEAKER_00] De qui ?
