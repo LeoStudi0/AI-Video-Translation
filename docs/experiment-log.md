@@ -30,3 +30,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-10-23 | S4 | AVL-22 | Transcript iteration 3 speaker reassignment/splits | Complete: v3 8 blocks; SPEAKER_00 Lucas + SPEAKER_01 bank; slots 02–09 reserved. Owner: Marie-Philippe. |
 | 2024-10-24 | S4 | AVL-23 | Transcript iteration 4 boundary/timing correction | Complete: word-aligned v4; timing_windows.json (51940 ms); drift vs v3 logged. Owner: Emmanuel. |
 | 2024-10-25 | S4 | AVL-24 | Produce French SRT v1 and v2 | Complete (proxy): dated fr_v1 (8 cues) + fr_v2 (20 cues); Leo ~270 target deferred to master. Owner: Emil. |
+| 2024-10-28 | S4 | AVL-25 | Build validated 270-row speaker table | Complete: 270-row table (8 validated + 262 placeholders); 10 slots; CN-01–05. Owner: Marie-Philippe. |

@@ -1,0 +1,51 @@
+{
+  "ticket": "AVL-25",
+  "date_recorded": "2024-10-28",
+  "notes": [
+    {
+      "id": "CN-01",
+      "type": "misattribute_fix",
+      "v2_blocks": [
+        "BLK_0006"
+      ],
+      "detail": "Bank-employee dialogue was merged under SPEAKER_00; reassigned to SPEAKER_01 as BLK_0007 (AVL-22)."
+    },
+    {
+      "id": "CN-02",
+      "type": "split",
+      "v2_blocks": [
+        "BLK_0005",
+        "BLK_0006"
+      ],
+      "detail": "Narration bridge 'Il vérifie sur son ordinateur.' split to BLK_0006; Lucas address trimmed to BLK_0005."
+    },
+    {
+      "id": "CN-03",
+      "type": "split_merge",
+      "v2_blocks": [
+        "BLK_0006",
+        "BLK_0007"
+      ],
+      "detail": "Orphan 'Un' merged with 'virement ? De qui ?' → BLK_0008 (SPEAKER_00)."
+    },
+    {
+      "id": "CN-04",
+      "type": "stage_direction_removed",
+      "v2_blocks": [
+        "BLK_0005"
+      ],
+      "detail": "Removed 'je dis au banquier' stage direction from spoken Lucas turn."
+    },
+    {
+      "id": "CN-05",
+      "type": "timing_lock",
+      "v3_blocks": [
+        "BLK_0005",
+        "BLK_0006",
+        "BLK_0007",
+        "BLK_0008"
+      ],
+      "detail": "Boundaries locked to AVL-15 word timestamps in v4 (AVL-23)."
+    }
+  ]
+}
