@@ -1,9 +1,8 @@
-# Corpus iterations (S4)
-
 Versioned French transcript/SRT/speaker tables for the AVL corpus gate.
 
 **Plan:** [docs/s4/corpus-iteration-plan.md](../docs/s4/corpus-iteration-plan.md)  
-**YouTrack:** AVL-19  
+**Gate:** [docs/s4/corpus-pack-evidence-gate.md](../docs/s4/corpus-pack-evidence-gate.md) (AVL-26)  
+**TTS lock:** [TTS_RULE_LOCK.md](TTS_RULE_LOCK.md)  
 
 | Version | Purpose |
 |---------|---------|
@@ -12,4 +11,4 @@ Versioned French transcript/SRT/speaker tables for the AVL corpus gate.
 | `v3_speaker_split_correction` | Speaker IDs, merges, splits |
 | `v4_timing_boundary_correction` | Start/end and block boundaries |
 
-Do not run bulk TTS until `manifest.json` points at an approved **v4** (or explicitly gated later version).
+Approved pack (proxy): `corpus_pack_proxy_2024-10-30`. Bulk TTS only when `manifest.json` pack ID matches the lock.

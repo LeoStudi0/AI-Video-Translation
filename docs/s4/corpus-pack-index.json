@@ -1,0 +1,71 @@
+{
+  "ticket": "AVL-26",
+  "date_recorded": "2024-10-30",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "gate_result": "pass",
+  "scope": "proxy_practice",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "tts_bulk_allowed": true,
+  "tts_bulk_requires_pack_id": "corpus_pack_proxy_2024-10-30",
+  "selected": {
+    "iteration": "v4_timing_boundary_correction",
+    "fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
+    "speaker_table": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+    "speaker_rows_allowed": "validated_proxy_only",
+    "timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json"
+  },
+  "artifacts": {
+    "transcript_iterations": [
+      {
+        "id": "v1_raw_asr",
+        "path": "corpus/v1_raw_asr/",
+        "ticket": "AVL-21"
+      },
+      {
+        "id": "v2_language_correction",
+        "path": "corpus/v2_language_correction/",
+        "ticket": "AVL-21"
+      },
+      {
+        "id": "v3_speaker_split_correction",
+        "path": "corpus/v3_speaker_split_correction/",
+        "ticket": "AVL-22"
+      },
+      {
+        "id": "v4_timing_boundary_correction",
+        "path": "corpus/v4_timing_boundary_correction/",
+        "ticket": "AVL-23"
+      }
+    ],
+    "french_srt": [
+      {
+        "id": "fr_v1",
+        "path": "corpus/srt/fr_v1_2024-10-25.srt",
+        "cue_count": 8,
+        "ticket": "AVL-24"
+      },
+      {
+        "id": "fr_v2",
+        "path": "corpus/srt/fr_v2_2024-10-25.srt",
+        "cue_count": 20,
+        "ticket": "AVL-24",
+        "selected": true
+      }
+    ],
+    "speaker_table": {
+      "path": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+      "rows": 270,
+      "validated_rows": 8,
+      "speaker_slots": 10,
+      "ticket": "AVL-25"
+    }
+  },
+  "u2_status": "partially_resolved",
+  "u2_note": "Corpus HITL path demonstrated on proxy; Leo 270×10 Québécois claim remains open.",
+  "forbidden_claims": [
+    "full_automation_safe_for_tts",
+    "leo_270_blocks_validated_on_proxy",
+    "ten_speakers_active_on_proxy"
+  ]
+}

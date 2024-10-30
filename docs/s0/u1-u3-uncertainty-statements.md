@@ -43,6 +43,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 **Sprints:** S3–S4, continued S10  
 **Working status:** **Partially resolved** — ASR + human-in-the-loop corpus path.
 
+**S4 confirmation (AVL-26, 2024-10-30):** Technical Direction (Olivier) accepted proxy **Corpus pack** `corpus_pack_proxy_2024-10-30` and locked **no bulk TTS** except against that approved version. U2 remains **partially** resolved: path demonstrated; Leo ~270-block / ~10-speaker Québécois reliability still open.
+
 ---
 
 ## U3 — Cross-lingual TTS within fixed timing windows (+ system integration)

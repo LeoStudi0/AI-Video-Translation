@@ -1,10 +1,20 @@
 {
   "project": "AVL",
   "ticket_plan": "AVL-19",
+  "gate_ticket": "AVL-26",
   "current_version": "v4_timing_boundary_correction",
-  "s4_gate_ready": false,
+  "s4_gate_ready": true,
   "s4_gate_candidate": true,
-  "note": "v4 complete (AVL-23). Set s4_gate_ready true only after formal corpus gate acceptance.",
+  "s4_gate_passed": true,
+  "s4_gate_date": "2024-10-30",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "approved_by": "Olivier Gingras-Audet",
+  "tts_bulk_allowed": true,
+  "tts_bulk_requires_pack_id": "corpus_pack_proxy_2024-10-30",
+  "selected_fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
+  "selected_speaker_table": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+  "selected_timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
+  "note": "Proxy corpus pack approved (AVL-26). Bulk TTS only against this pack ID. Leo 270×10 master still outstanding.",
   "versions": [
     {
       "id": "v1_raw_asr",
