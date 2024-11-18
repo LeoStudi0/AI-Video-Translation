@@ -28,6 +28,7 @@ class Segment:
     text: str
     speaker: str | None = None
     source: str | None = None
+    block_id: str | None = None
 
     @property
     def duration_s(self) -> float:
@@ -38,6 +39,8 @@ class Segment:
         d["duration_s"] = round(self.duration_s, 3)
         d["start_srt"] = seconds_to_srt(self.start_s)
         d["end_srt"] = seconds_to_srt(self.end_s)
+        if not d.get("block_id"):
+            d["block_id"] = self.id
         return d
 
 
@@ -136,6 +139,7 @@ def parse_asr_json(path: Path) -> list[Segment]:
                 text=text,
                 speaker=None if speaker is None else str(speaker),
                 source=str(path),
+                block_id=seg_id,
             )
         )
     return out
@@ -167,25 +171,47 @@ def parse_srt(path: Path) -> list[Segment]:
         if end < start:
             start, end = end, start
         body_text = " ".join(b.strip() for b in body).strip()
-        # Optional speaker prefix: [SPEAKER_00] text
+        # Optional tags: [SPEAKER_00] [BLK_0001] text   or  [SPEAKER_00|BLK_0001] text
         speaker = None
-        sp = re.match(r"^\[(?P<sp>[^\]]+)\]\s*(?P<txt>.*)$", body_text)
-        if sp:
-            speaker = sp.group("sp").strip()
-            body_text = sp.group("txt").strip()
-        seg_id = normalize_block_id(raw_id, i)
-        if seg_id in seen_ids:
-            seg_id = f"{seg_id}_{i:04d}"
-        seen_ids.add(seg_id)
+        block_from_tag = None
+        # Combined speaker|block tag
+        sp_blk = re.match(
+            r"^\[(?P<sp>SPEAKER_[^\|\]]+)\|(?P<blk>BLK[_-]?\d+)\]\s*(?P<txt>.*)$",
+            body_text,
+            re.I,
+        )
+        if sp_blk:
+            speaker = sp_blk.group("sp").strip()
+            block_from_tag = sp_blk.group("blk").strip()
+            body_text = sp_blk.group("txt").strip()
+        else:
+            sp = re.match(r"^\[(?P<sp>[^\]]+)\]\s*(?P<txt>.*)$", body_text)
+            if sp:
+                speaker = sp.group("sp").strip()
+                body_text = sp.group("txt").strip()
+            blk = re.match(
+                r"^\[(?P<blk>BLK[_-]?\d+)\]\s*(?P<txt>.*)$", body_text, re.I
+            )
+            if blk:
+                block_from_tag = blk.group("blk").strip()
+                body_text = blk.group("txt").strip()
+
+        seg_id = normalize_block_id(block_from_tag or raw_id, i)
+        parent_block = normalize_block_id(block_from_tag, i) if block_from_tag else seg_id
+        cue_id = seg_id
+        if cue_id in seen_ids:
+            cue_id = f"{parent_block}__{i:04d}"
+        seen_ids.add(cue_id)
         out.append(
             Segment(
-                id=seg_id,
+                id=cue_id,
                 index=i,
                 start_s=round(start, 3),
                 end_s=round(end, 3),
                 text=body_text,
                 speaker=speaker,
                 source=str(path),
+                block_id=parent_block,
             )
         )
     return out
@@ -195,8 +221,13 @@ def segments_to_srt(segments: Iterable[Segment], include_speaker: bool = True) -
     blocks: list[str] = []
     for i, seg in enumerate(segments, start=1):
         text = seg.text
+        tags = []
         if include_speaker and seg.speaker:
-            text = f"[{seg.speaker}] {text}"
+            tags.append(seg.speaker)
+        if seg.id:
+            tags.append(seg.id)
+        if tags:
+            text = f"[{'|'.join(tags)}] {text}"
         blocks.append(
             f"{i}\n{seconds_to_srt(seg.start_s)} --> {seconds_to_srt(seg.end_s)}\n{text}\n"
         )

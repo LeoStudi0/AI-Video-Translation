@@ -48,10 +48,10 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-16 Whisper large-v3 clip comparison](docs/s3/whisper-large-v3-comparison.md) — 2024-09-26 (Emil)
 - [AVL-17 Québécois ASR error taxonomy](docs/s3/quebecois-asr-error-taxonomy.md) — 2024-09-30 (Marie-Philippe)
 - [AVL-18 ASR/SRT parse drift review exports](docs/s3/asr-srt-parse-drift-exports.md) — 2024-10-02 (Emil)
+
+## Sprint 4 (complete — local)
+
 - [AVL-19 corpus iteration plan v1–v4](docs/s4/corpus-iteration-plan.md) — 2024-10-03 (Marie-Philippe)
-
-## Sprint 4 (in progress — local)
-
 - [AVL-20 S3 ASR bug triage](docs/s4/s3-asr-bug-triage.md) — 2024-10-21 (Emil)
 - [AVL-21 transcript iteration 2 language](docs/s4/transcript-iteration-2-language.md) — 2024-10-22 (Marie-Philippe)
 - [AVL-22 transcript iteration 3 speakers](docs/s4/transcript-iteration-3-speakers.md) — 2024-10-23 (Marie-Philippe)
@@ -59,3 +59,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-24 French SRT v1 and v2](docs/s4/french-srt-v1-v2.md) — 2024-10-25 (Emil)
 - [AVL-25 speaker table 270 / 10 speakers](docs/s4/speaker-table-270.md) — 2024-10-28 (Marie-Philippe)
 - [AVL-26 Corpus pack evidence gate + TTS lock](docs/s4/corpus-pack-evidence-gate.md) — 2024-10-30 (Olivier)
+
+## Sprint 5 (in progress — local)
+
+- [AVL-27 S4 corpus bug triage](docs/s5/s4-corpus-bug-triage.md) — 2024-11-18 (Emil)

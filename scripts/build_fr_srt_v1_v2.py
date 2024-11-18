@@ -59,9 +59,14 @@ def render_srt(cues: list[dict], include_speaker: bool) -> str:
     blocks = []
     for i, c in enumerate(cues, start=1):
         body = c["text"]
+        tags = []
         if include_speaker and c.get("speaker"):
-            # Speaker on first line for pipeline; keep readable
-            body = f"[{c['speaker']}] {body}" if "\n" not in body else f"[{c['speaker']}]\n{body}"
+            tags.append(c["speaker"])
+        if c.get("block_id"):
+            tags.append(c["block_id"])
+        if tags:
+            tag = "[" + "|".join(tags) + "]"
+            body = f"{tag} {body}" if "\n" not in body else f"{tag}\n{body}"
         blocks.append(
             f"{i}\n{seconds_to_srt(c['start_s'])} --> {seconds_to_srt(c['end_s'])}\n{body}\n"
         )
