@@ -18,20 +18,28 @@ REQUIRED = [
     ROOT / "corpus" / "v4_timing_boundary_correction" / "timing_windows.json",
     ROOT / "corpus" / "srt" / "fr_v1_2024-10-25.srt",
     ROOT / "corpus" / "srt" / "fr_v2_2024-10-25.srt",
+    ROOT / "corpus" / "srt" / "en_v1_2024-11-19.srt",
     ROOT / "corpus" / "srt" / "index.json",
+    ROOT / "corpus" / "en" / "en_script_v1_2024-11-19.json",
+    ROOT / "corpus" / "en" / "en_srt_269_2024-11-19.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_2024-10-28.json",
     ROOT / "corpus" / "speaker_table" / "correction_notes.json",
     ROOT / "docs" / "s4" / "corpus-pack-index.json",
     ROOT / "docs" / "s4" / "corpus-pack-evidence-gate.md",
+    ROOT / "docs" / "s5" / "english-script-srt-269.md",
     ROOT / "scripts" / "asr_srt_tools.py",
     ROOT / "scripts" / "export_asr_review.py",
     ROOT / "scripts" / "build_fr_srt_v1_v2.py",
     ROOT / "scripts" / "build_speaker_table_270.py",
+    ROOT / "scripts" / "build_en_script_srt.py",
 ]
 
 OPTIONAL = [
     ROOT / "corpus" / "srt" / "fr_v1_latest.srt",
     ROOT / "corpus" / "srt" / "fr_v2_latest.srt",
+    ROOT / "corpus" / "srt" / "en_v1_latest.srt",
+    ROOT / "corpus" / "en" / "en_script_v1_latest.json",
+    ROOT / "corpus" / "en" / "en_srt_269_latest.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_latest.json",
 ]
 

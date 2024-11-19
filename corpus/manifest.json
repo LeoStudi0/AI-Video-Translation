@@ -47,5 +47,10 @@
       "date_recorded": "2024-10-24",
       "ticket": "AVL-23"
     }
-  ]
+  ],
+  "selected_en_srt": "corpus/srt/en_v1_2024-11-19.srt",
+  "selected_en_script": "corpus/en/en_script_v1_2024-11-19.json",
+  "selected_en_srt_269": "corpus/en/en_srt_269_2024-11-19.json",
+  "en_leo_target_blocks": 269,
+  "en_proxy_validated_cues": 20
 }

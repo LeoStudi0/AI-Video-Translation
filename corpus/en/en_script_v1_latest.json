@@ -1,0 +1,86 @@
+{
+  "ticket": "AVL-28",
+  "date_recorded": "2024-11-19",
+  "owner": "Marie-Philippe Poulin Samson",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "source_fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
+  "source_v4_segments": "corpus/v4_timing_boundary_correction/segments.json",
+  "leo_target_en_blocks": 269,
+  "proxy_validated_blocks": 8,
+  "proxy_validated_srt_cues": 20,
+  "note": "English produced from approved French corpus pack. Proxy has 8 blocks / 20 SRT cues; Leo master target remains 269 EN SRT blocks.",
+  "blocks": [
+    {
+      "block_id": "BLK_0001",
+      "speaker": "SPEAKER_00",
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "source_fr": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+      "en_text": "Hello. How are you? My name is Lucas and I'm 25 years old. This morning, like every morning, I",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0002",
+      "speaker": "SPEAKER_00",
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "source_fr": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+      "en_text": "look at my phone. But something is different. My bank account shows",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0003",
+      "speaker": "SPEAKER_00",
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "source_fr": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+      "en_text": "1,050 euros instead of my usual 50 euros. 1,000 euros appeared overnight. At first,",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0004",
+      "speaker": "SPEAKER_00",
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "source_fr": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+      "en_text": "I panic. Maybe it's a mistake? I run to the bank to talk to an employee.",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0005",
+      "speaker": "SPEAKER_00",
+      "start_s": 39.66,
+      "end_s": 46.92,
+      "source_fr": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+      "en_text": "Excuse me, sir. There's a problem with my account.",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0006",
+      "speaker": "SPEAKER_00",
+      "start_s": 47.94,
+      "end_s": 50.46,
+      "source_fr": "Il vérifie sur son ordinateur.",
+      "en_text": "He checks on his computer.",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0007",
+      "speaker": "SPEAKER_01",
+      "start_s": 51.02,
+      "end_s": 56.32,
+      "source_fr": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+      "en_text": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+      "validation_status": "validated_proxy"
+    },
+    {
+      "block_id": "BLK_0008",
+      "speaker": "SPEAKER_00",
+      "start_s": 57.06,
+      "end_s": 59.74,
+      "source_fr": "Un virement ? De qui ?",
+      "en_text": "A transfer? From whom?",
+      "validation_status": "validated_proxy"
+    }
+  ]
+}

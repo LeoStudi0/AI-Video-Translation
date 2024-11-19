@@ -63,3 +63,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 5 (in progress — local)
 
 - [AVL-27 S4 corpus bug triage](docs/s5/s4-corpus-bug-triage.md) — 2024-11-18 (Emil)
+- [AVL-28 English script + EN SRT 269](docs/s5/english-script-srt-269.md) — 2024-11-19 (Marie-Philippe)

@@ -17,5 +17,14 @@
     }
   ],
   "proxy_block_count": 8,
-  "status": "complete_proxy"
+  "status": "complete_proxy",
+  "en_v1": {
+    "path": "corpus/srt/en_v1_2024-11-19.srt",
+    "date_recorded": "2024-11-19",
+    "ticket": "AVL-28",
+    "cue_count": 20,
+    "aligned_to": "corpus/srt/fr_v2_2024-10-25.srt",
+    "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+    "leo_target_blocks": 269
+  }
 }
