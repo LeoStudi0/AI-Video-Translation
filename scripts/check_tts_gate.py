@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-AVL-27 — Enforce TTS corpus gate before translation/TTS work.
+AVL-27 / AVL-29 — Enforce TTS corpus + linguistic gates before bulk TTS.
 
-Exits non-zero if pack lock is missing/mismatched or if placeholder speaker rows
-would be used.
+Exits non-zero if pack lock is missing/mismatched, placeholder speaker rows
+would be used, or Linguistic Reviewer EN sign-off is missing/not approved.
 """
 from __future__ import annotations
 
@@ -24,12 +24,75 @@ def validated_speaker_rows(table: dict) -> list[dict]:
     return [r for r in rows if r.get("validation_status") == "validated_proxy"]
 
 
+def resolve_signoff_path(manifest: dict) -> Path:
+    rel = manifest.get("selected_en_linguistic_signoff")
+    if rel:
+        return ROOT / rel
+    latest = ROOT / "corpus" / "en" / "linguistic_signoff_latest.json"
+    if latest.exists():
+        return latest
+    dated = ROOT / "corpus" / "en" / "linguistic_signoff_2024-11-20.json"
+    return dated
+
+
+def check_linguistic_signoff(manifest: dict, errors: list[str]) -> None:
+    """AVL-29: block bulk TTS until Linguistic Reviewer approves EN."""
+    if manifest.get("en_linguistic_signoff_required") is False:
+        print("linguistic_signoff: skipped (en_linguistic_signoff_required=false)")
+        return
+
+    path = resolve_signoff_path(manifest)
+    if not path.exists():
+        errors.append(
+            f"missing EN linguistic sign-off ({path.relative_to(ROOT).as_posix()}) — "
+            "bulk TTS blocked until AVL-29 approval"
+        )
+        return
+
+    signoff = load_json(path)
+    status = (signoff.get("status") or "").lower()
+    if status != "approved":
+        errors.append(
+            f"linguistic sign-off status is {status!r} (need 'approved') — bulk TTS blocked"
+        )
+
+    pack = manifest.get("approved_pack_id")
+    if signoff.get("approved_pack_id") and pack and signoff["approved_pack_id"] != pack:
+        errors.append(
+            f"sign-off pack {signoff['approved_pack_id']!r} != manifest pack {pack!r}"
+        )
+
+    # Reviewed paths must match selected EN pointers (if present)
+    for key, field in (
+        ("selected_en_script", "reviewed_en_script"),
+        ("selected_en_srt", "reviewed_en_srt"),
+    ):
+        selected = manifest.get(key)
+        reviewed = signoff.get(field)
+        if selected and reviewed and selected != reviewed:
+            errors.append(
+                f"sign-off {field} {reviewed!r} != manifest {key} {selected!r} "
+                "(EN changed — re-review required)"
+            )
+
+    print(
+        f"linguistic_signoff: status={status!r} "
+        f"file={path.relative_to(ROOT).as_posix()} "
+        f"reviewer={signoff.get('reviewer')!r}"
+    )
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Check TTS corpus gate (AVL-26/27)")
+    parser = argparse.ArgumentParser(description="Check TTS corpus + linguistic gate (AVL-26/27/29)")
     parser.add_argument(
         "--expect-pack",
         default=None,
         help="Expected approved_pack_id (default: read from corpus/manifest.json)",
+    )
+    parser.add_argument(
+        "--skip-linguistic",
+        action="store_true",
+        help="Skip AVL-29 linguistic check (lab only; not for bulk TTS)",
     )
     args = parser.parse_args()
 
@@ -71,11 +134,12 @@ def main() -> int:
         table = load_json(table_path)
         validated = validated_speaker_rows(table)
         placeholders = [
-            r for r in (table.get("rows") or []) if r.get("validation_status") == "placeholder_leo_master"
+            r
+            for r in (table.get("rows") or [])
+            if r.get("validation_status") == "placeholder_leo_master"
         ]
         if not validated:
             errors.append("no validated_proxy speaker rows")
-        # Guard: never treat placeholders as ready
         bad = [r for r in validated if r.get("speaker_id") is None]
         if bad:
             errors.append(f"{len(bad)} validated rows missing speaker_id")
@@ -83,6 +147,11 @@ def main() -> int:
             f"speaker_table: validated={len(validated)} placeholders={len(placeholders)} "
             f"(placeholders excluded from TTS)"
         )
+
+    if not args.skip_linguistic:
+        check_linguistic_signoff(manifest, errors)
+    else:
+        print("linguistic_signoff: SKIPPED (--skip-linguistic; not for bulk TTS)")
 
     if errors:
         print("FAIL — do not run bulk TTS")
@@ -92,6 +161,7 @@ def main() -> int:
 
     print(f"OK — bulk TTS allowed for pack {pack}")
     print(f"selected_fr_srt: {manifest.get('selected_fr_srt')}")
+    print(f"selected_en_srt: {manifest.get('selected_en_srt')}")
     print(f"selected_timing_windows: {manifest.get('selected_timing_windows')}")
     return 0
 

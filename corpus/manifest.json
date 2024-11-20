@@ -14,7 +14,7 @@
   "selected_fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
   "selected_speaker_table": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
   "selected_timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
-  "note": "Proxy corpus pack approved (AVL-26). Bulk TTS only against this pack ID. Leo 270×10 master still outstanding.",
+  "note": "Proxy corpus pack approved (AVL-26). Bulk TTS only against this pack ID. Leo 270×10 master still outstanding. EN linguistic sign-off required (AVL-29) before bulk TTS.",
   "versions": [
     {
       "id": "v1_raw_asr",
@@ -52,5 +52,10 @@
   "selected_en_script": "corpus/en/en_script_v1_2024-11-19.json",
   "selected_en_srt_269": "corpus/en/en_srt_269_2024-11-19.json",
   "en_leo_target_blocks": 269,
-  "en_proxy_validated_cues": 20
+  "en_proxy_validated_cues": 20,
+  "en_linguistic_signoff_required": true,
+  "en_linguistic_signoff_status": "approved",
+  "selected_en_linguistic_signoff": "corpus/en/linguistic_signoff_2024-11-20.json",
+  "en_linguistic_reviewer": "Marie-Philippe Poulin Samson",
+  "en_linguistic_signoff_date": "2024-11-20"
 }

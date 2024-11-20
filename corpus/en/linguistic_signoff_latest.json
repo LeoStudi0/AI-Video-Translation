@@ -1,0 +1,46 @@
+{
+  "ticket": "AVL-29",
+  "date_recorded": "2024-11-20",
+  "reviewer": "Marie-Philippe Poulin Samson",
+  "role": "Linguistic Reviewer",
+  "status": "approved",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "reviewed_en_script": "corpus/en/en_script_v1_2024-11-19.json",
+  "reviewed_en_srt": "corpus/srt/en_v1_2024-11-19.srt",
+  "source_fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
+  "evidence_doc": "docs/s5/linguistic-reviewer-en-signoff.md",
+  "scope": "validated_proxy_only",
+  "blocks_reviewed": [
+    "BLK_0001",
+    "BLK_0002",
+    "BLK_0003",
+    "BLK_0004",
+    "BLK_0005",
+    "BLK_0006",
+    "BLK_0007",
+    "BLK_0008"
+  ],
+  "srt_cues_reviewed": 20,
+  "criteria": {
+    "accuracy": "pass",
+    "tone": "pass",
+    "cultural_fit": "pass"
+  },
+  "block_decisions": {
+    "BLK_0001": "approve",
+    "BLK_0002": "approve",
+    "BLK_0003": "approve",
+    "BLK_0004": "approve",
+    "BLK_0005": "approve",
+    "BLK_0006": "approve",
+    "BLK_0007": "approve",
+    "BLK_0008": "approve"
+  },
+  "notes": [
+    "Euros retained (source currency; not forced to CAD).",
+    "virement → transfer accepted for bank employee register.",
+    "Placeholder Leo EN rows excluded from this approval."
+  ],
+  "bulk_tts_policy": "Bulk TTS allowed only while status=approved and reviewed paths match manifest selected_en_* pointers.",
+  "revocation": "Any edit to reviewed EN script/SRT validated content requires a new sign-off record."
+}
