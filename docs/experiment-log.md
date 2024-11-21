@@ -35,3 +35,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-11-18 | S5 | AVL-27 | Triage and fix bugs from S4 corpus work | Complete: SRT block tags, corpus/TTS gate checks; Bugs listed. Owner: Emil. |
 | 2024-11-19 | S5 | AVL-28 | Prepare English script + corrected EN SRT (269) | Complete (proxy): EN script 8 blocks; EN SRT 20 cues aligned to FR v2; 269-row scaffold (20+249). Linked to pack corpus_pack_proxy_2024-10-30. Owner: Marie-Philippe. |
 | 2024-11-20 | S5 | AVL-29 | Linguistic Reviewer sign-off on English | Approved: 8 blocks / 20 cues (accuracy/tone/cultural fit). Gate blocks bulk TTS without sign-off. Owner: Marie-Philippe. |
+| 2024-11-21 | S5 | AVL-30 | Configure speaker-to-voice mapping nova/sage/echo | Complete: MELINA→nova, FEMALE→sage, MALE→echo, SOURCE→original; proxy SPEAKER_00/01→echo; provider IDs+settings stored. Owner: Emil. |

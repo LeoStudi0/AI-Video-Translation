@@ -57,5 +57,9 @@
   "en_linguistic_signoff_status": "approved",
   "selected_en_linguistic_signoff": "corpus/en/linguistic_signoff_2024-11-20.json",
   "en_linguistic_reviewer": "Marie-Philippe Poulin Samson",
-  "en_linguistic_signoff_date": "2024-11-20"
+  "en_linguistic_signoff_date": "2024-11-20",
+  "selected_voice_profiles": "corpus/tts/voice_profiles_2024-11-21.json",
+  "selected_speaker_voice_map": "corpus/tts/speaker_voice_map_2024-11-21.json",
+  "selected_voice_lookup": "corpus/tts/voice_lookup_2024-11-21.json",
+  "tts_voice_map_ticket": "AVL-30"
 }

@@ -1,0 +1,107 @@
+{
+  "ticket": "AVL-30",
+  "date_recorded": "2024-11-21",
+  "owner": "Emil Karachun",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "tag_to_profile": {
+    "MELINA": "MELINA",
+    "FEMALE": "FEMALE",
+    "MALE": "MALE",
+    "SOURCE": "SOURCE"
+  },
+  "tag_to_voice": {
+    "MELINA": "nova",
+    "FEMALE": "sage",
+    "MALE": "echo",
+    "SOURCE": "original"
+  },
+  "speaker_assignments": [
+    {
+      "speaker_id": "SPEAKER_00",
+      "display_name": "Lucas",
+      "role_tag": "MALE",
+      "profile_id": "MALE",
+      "status": "active_proxy",
+      "notes": "Narrator/protagonist → MALE → echo."
+    },
+    {
+      "speaker_id": "SPEAKER_01",
+      "display_name": "Employe_banque",
+      "role_tag": "MALE",
+      "profile_id": "MALE",
+      "status": "active_proxy",
+      "notes": "Bank employee (monsieur address) → MALE → echo."
+    },
+    {
+      "speaker_id": "SPEAKER_02",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_03",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_04",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_05",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_06",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_07",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_08",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    },
+    {
+      "speaker_id": "SPEAKER_09",
+      "display_name": null,
+      "role_tag": null,
+      "profile_id": null,
+      "status": "unassigned_proxy",
+      "notes": "Reserved for Leo documentary; assign MELINA/FEMALE/MALE/SOURCE when known."
+    }
+  ],
+  "resolution_order": [
+    "explicit_block_tag (MELINA|FEMALE|MALE|SOURCE)",
+    "speaker_id → role_tag → profile",
+    "fail closed if unresolved (do not invent voice)"
+  ],
+  "profiles_path": "corpus/tts/voice_profiles_2024-11-21.json",
+  "note": "Proxy maps SPEAKER_00/01 → MALE → echo. MELINA/FEMALE/SOURCE profiles configured for Leo and tagged blocks."
+}

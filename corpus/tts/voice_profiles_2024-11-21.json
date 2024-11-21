@@ -1,0 +1,69 @@
+{
+  "ticket": "AVL-30",
+  "date_recorded": "2024-11-21",
+  "owner": "Emil Karachun",
+  "provider_default": "openai",
+  "working_map": {
+    "MELINA": "nova",
+    "FEMALE": "sage",
+    "MALE": "echo",
+    "SOURCE": "original"
+  },
+  "profiles": [
+    {
+      "profile_id": "MELINA",
+      "target_voice": "nova",
+      "provider": "openai",
+      "provider_voice_id": "nova",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      },
+      "notes": "Named female lead / Melina-class profile → OpenAI nova."
+    },
+    {
+      "profile_id": "FEMALE",
+      "target_voice": "sage",
+      "provider": "openai",
+      "provider_voice_id": "sage",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      },
+      "notes": "Generic female dialogue → OpenAI sage."
+    },
+    {
+      "profile_id": "MALE",
+      "target_voice": "echo",
+      "provider": "openai",
+      "provider_voice_id": "echo",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      },
+      "notes": "Generic male dialogue → OpenAI echo."
+    },
+    {
+      "profile_id": "SOURCE",
+      "target_voice": "original",
+      "provider": "none",
+      "provider_voice_id": null,
+      "tts_enabled": false,
+      "settings": {
+        "passthrough": true,
+        "mix_policy": "keep_source_audio"
+      },
+      "notes": "No TTS; retain original source audio for this tag."
+    }
+  ],
+  "note": "Provider voice IDs are OpenAI TTS voice names (nova/sage/echo). SOURCE has no voice ID — passthrough original audio."
+}

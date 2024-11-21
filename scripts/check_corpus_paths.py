@@ -29,11 +29,17 @@ REQUIRED = [
     ROOT / "docs" / "s4" / "corpus-pack-evidence-gate.md",
     ROOT / "docs" / "s5" / "english-script-srt-269.md",
     ROOT / "docs" / "s5" / "linguistic-reviewer-en-signoff.md",
+    ROOT / "docs" / "s5" / "speaker-voice-mapping.md",
+    ROOT / "corpus" / "tts" / "voice_profiles_2024-11-21.json",
+    ROOT / "corpus" / "tts" / "speaker_voice_map_2024-11-21.json",
+    ROOT / "corpus" / "tts" / "voice_lookup_2024-11-21.json",
     ROOT / "scripts" / "asr_srt_tools.py",
     ROOT / "scripts" / "export_asr_review.py",
     ROOT / "scripts" / "build_fr_srt_v1_v2.py",
     ROOT / "scripts" / "build_speaker_table_270.py",
     ROOT / "scripts" / "build_en_script_srt.py",
+    ROOT / "scripts" / "build_speaker_voice_map.py",
+    ROOT / "scripts" / "resolve_voice.py",
     ROOT / "scripts" / "check_tts_gate.py",
 ]
 
@@ -44,6 +50,9 @@ OPTIONAL = [
     ROOT / "corpus" / "en" / "en_script_v1_latest.json",
     ROOT / "corpus" / "en" / "en_srt_269_latest.json",
     ROOT / "corpus" / "en" / "linguistic_signoff_latest.json",
+    ROOT / "corpus" / "tts" / "voice_profiles_latest.json",
+    ROOT / "corpus" / "tts" / "speaker_voice_map_latest.json",
+    ROOT / "corpus" / "tts" / "voice_lookup_latest.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_latest.json",
 ]
 

@@ -1,0 +1,70 @@
+{
+  "ticket": "AVL-30",
+  "date_recorded": "2024-11-21",
+  "by_tag": {
+    "MELINA": {
+      "profile_id": "MELINA",
+      "provider": "openai",
+      "provider_voice_id": "nova",
+      "target_voice": "nova",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      }
+    },
+    "FEMALE": {
+      "profile_id": "FEMALE",
+      "provider": "openai",
+      "provider_voice_id": "sage",
+      "target_voice": "sage",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      }
+    },
+    "MALE": {
+      "profile_id": "MALE",
+      "provider": "openai",
+      "provider_voice_id": "echo",
+      "target_voice": "echo",
+      "tts_enabled": true,
+      "settings": {
+        "model": "tts-1-hd",
+        "response_format": "mp3",
+        "speed": 1.0,
+        "language_hint": "en"
+      }
+    },
+    "SOURCE": {
+      "profile_id": "SOURCE",
+      "provider": "none",
+      "provider_voice_id": null,
+      "target_voice": "original",
+      "tts_enabled": false,
+      "settings": {
+        "passthrough": true,
+        "mix_policy": "keep_source_audio"
+      }
+    }
+  },
+  "by_speaker_id": {
+    "SPEAKER_00": {
+      "role_tag": "MALE",
+      "profile_id": "MALE",
+      "provider_voice_id": "echo",
+      "tts_enabled": true
+    },
+    "SPEAKER_01": {
+      "role_tag": "MALE",
+      "profile_id": "MALE",
+      "provider_voice_id": "echo",
+      "tts_enabled": true
+    }
+  }
+}
