@@ -61,5 +61,10 @@
   "selected_voice_profiles": "corpus/tts/voice_profiles_2024-11-21.json",
   "selected_speaker_voice_map": "corpus/tts/speaker_voice_map_2024-11-21.json",
   "selected_voice_lookup": "corpus/tts/voice_lookup_2024-11-21.json",
-  "tts_voice_map_ticket": "AVL-30"
+  "tts_voice_map_ticket": "AVL-30",
+  "selected_tts_clips_lineage": "corpus/tts/clips_lineage_264_2024-11-22.json",
+  "selected_tts_clips_index": "corpus/tts/clips_index_2024-11-22.json",
+  "tts_clip_version": "v1",
+  "tts_leo_target_clips": 264,
+  "tts_proxy_generated_clips": 8
 }

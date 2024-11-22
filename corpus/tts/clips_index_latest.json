@@ -1,0 +1,64 @@
+{
+  "ticket": "AVL-31",
+  "date_recorded": "2024-11-22",
+  "clip_version": "v1",
+  "generated": [
+    {
+      "block_id": "BLK_0001",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0001_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0002",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0002_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0003",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0003_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0004",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0004_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0005",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0005_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0006",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0006_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0007",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    },
+    {
+      "block_id": "BLK_0008",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3",
+      "voice_profile": "MALE",
+      "provider_voice_id": "echo",
+      "translation_version": "en_script_v1_2024-11-19"
+    }
+  ],
+  "lineage_archive": "corpus/tts/clips_lineage_264_2024-11-22.json"
+}
