@@ -37,3 +37,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-11-20 | S5 | AVL-29 | Linguistic Reviewer sign-off on English | Approved: 8 blocks / 20 cues (accuracy/tone/cultural fit). Gate blocks bulk TTS without sign-off. Owner: Marie-Philippe. |
 | 2024-11-21 | S5 | AVL-30 | Configure speaker-to-voice mapping nova/sage/echo | Complete: MELINA→nova, FEMALE→sage, MALE→echo, SOURCE→original; proxy SPEAKER_00/01→echo; provider IDs+settings stored. Owner: Emil. |
 | 2024-11-22 | S5 | AVL-31 | Generate 264 tts-1-hd clips with lineage | Complete (proxy): 8 generated clips + 256 Leo placeholders; lineage archive; OpenAI tts-1-hd path ready, edge-tts substitute (no API key). Owner: Emil. |
+| 2024-11-25 | S5 | AVL-32 | Measure initial timing overflow pre-adaptive | Complete: 2/8 overflow (BLK_0007/0008); rate span 0.688–1.307; global fixed-rate REJECTED. S6 overflow set logged. Owner: Emil. |

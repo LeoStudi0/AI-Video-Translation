@@ -1,0 +1,31 @@
+{
+  "ticket": "AVL-32",
+  "date_recorded": "2024-11-25",
+  "owner": "Emil Karachun",
+  "purpose": "Initial overflow set for S6 adaptive-rate algorithm input",
+  "source_timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
+  "source_clips_lineage": "corpus/tts/clips_lineage_264_latest.json",
+  "overflow_slack_ms": 50,
+  "measured_blocks": 8,
+  "overflow_count": 2,
+  "fit_count": 6,
+  "overflow_set": [
+    {
+      "block_id": "BLK_0007",
+      "tts_window_ms": 5300.0,
+      "clip_duration_ms": 6552.0,
+      "overflow_ms": 1252.0,
+      "required_playback_rate": 1.236226,
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3"
+    },
+    {
+      "block_id": "BLK_0008",
+      "tts_window_ms": 2680.0,
+      "clip_duration_ms": 3504.0,
+      "overflow_ms": 824.0,
+      "required_playback_rate": 1.307463,
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3"
+    }
+  ],
+  "note": "S6 should consume overflow_set + per-block required_playback_rate; do not apply one global rate (see fixed_rate_rejection)."
+}

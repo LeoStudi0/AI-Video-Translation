@@ -1,0 +1,9 @@
+block_id,speaker_id,tts_window_ms,clip_duration_ms,delta_ms,overflow,required_playback_rate,clip_path
+BLK_0001,SPEAKER_00,9660.0,9600.0,-60.0,false,0.993789,assets/s5/tts/clips_v1_2024-11-22/BLK_0001_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0002,SPEAKER_00,6760.0,6408.0,-352.0,false,0.947929,assets/s5/tts/clips_v1_2024-11-22/BLK_0002_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0003,SPEAKER_00,9720.0,9072.0,-648.0,false,0.933333,assets/s5/tts/clips_v1_2024-11-22/BLK_0003_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0004,SPEAKER_00,8040.0,7104.0,-936.0,false,0.883582,assets/s5/tts/clips_v1_2024-11-22/BLK_0004_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0005,SPEAKER_00,7260.0,4992.0,-2268.0,false,0.687603,assets/s5/tts/clips_v1_2024-11-22/BLK_0005_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0006,SPEAKER_00,2520.0,2472.0,-48.0,false,0.980952,assets/s5/tts/clips_v1_2024-11-22/BLK_0006_SPEAKER_00_MALE_echo_v1.mp3
+BLK_0007,SPEAKER_01,5300.0,6552.0,1252.0,true,1.236226,assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3
+BLK_0008,SPEAKER_00,2680.0,3504.0,824.0,true,1.307463,assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3

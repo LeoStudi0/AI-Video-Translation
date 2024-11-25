@@ -1,0 +1,205 @@
+{
+  "ticket": "AVL-32",
+  "date_recorded": "2024-11-25",
+  "owner": "Emil Karachun",
+  "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+  "clip_version": "v1",
+  "overflow_slack_ms": 50,
+  "summary": {
+    "measured_blocks": 8,
+    "overflow_count": 2,
+    "fit_count": 6,
+    "total_overflow_ms": 2076.0,
+    "required_rate_min": 0.687603,
+    "required_rate_max": 1.307463,
+    "required_rate_mean": 0.99636,
+    "required_rate_spread": 0.61986
+  },
+  "measurements": [
+    {
+      "block_id": "BLK_0001",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0001_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 4.22,
+      "window_end_s": 13.88,
+      "tts_window_ms": 9660.0,
+      "clip_duration_ms": 9600.0,
+      "delta_ms": -60.0,
+      "overflow": false,
+      "required_playback_rate": 0.993789,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0002",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0002_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 13.88,
+      "window_end_s": 20.64,
+      "tts_window_ms": 6760.0,
+      "clip_duration_ms": 6408.0,
+      "delta_ms": -352.0,
+      "overflow": false,
+      "required_playback_rate": 0.947929,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0003",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0003_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 20.64,
+      "window_end_s": 30.36,
+      "tts_window_ms": 9720.0,
+      "clip_duration_ms": 9072.0,
+      "delta_ms": -648.0,
+      "overflow": false,
+      "required_playback_rate": 0.933333,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0004",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0004_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 30.52,
+      "window_end_s": 38.56,
+      "tts_window_ms": 8040.0,
+      "clip_duration_ms": 7104.0,
+      "delta_ms": -936.0,
+      "overflow": false,
+      "required_playback_rate": 0.883582,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0005",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0005_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 39.66,
+      "window_end_s": 46.92,
+      "tts_window_ms": 7260.0,
+      "clip_duration_ms": 4992.0,
+      "delta_ms": -2268.0,
+      "overflow": false,
+      "required_playback_rate": 0.687603,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0006",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0006_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 47.94,
+      "window_end_s": 50.46,
+      "tts_window_ms": 2520.0,
+      "clip_duration_ms": 2472.0,
+      "delta_ms": -48.0,
+      "overflow": false,
+      "required_playback_rate": 0.980952,
+      "fit_at_rate_1": true
+    },
+    {
+      "block_id": "BLK_0007",
+      "speaker_id": "SPEAKER_01",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 51.02,
+      "window_end_s": 56.32,
+      "tts_window_ms": 5300.0,
+      "clip_duration_ms": 6552.0,
+      "delta_ms": 1252.0,
+      "overflow": true,
+      "required_playback_rate": 1.236226,
+      "fit_at_rate_1": false
+    },
+    {
+      "block_id": "BLK_0008",
+      "speaker_id": "SPEAKER_00",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3",
+      "clip_version": "v1",
+      "translation_version": "en_script_v1_2024-11-19",
+      "voice_profile": "MALE",
+      "window_start_s": 57.06,
+      "window_end_s": 59.74,
+      "tts_window_ms": 2680.0,
+      "clip_duration_ms": 3504.0,
+      "delta_ms": 824.0,
+      "overflow": true,
+      "required_playback_rate": 1.307463,
+      "fit_at_rate_1": false
+    }
+  ],
+  "overflow_set_ref": "corpus/tts/initial_overflow_set_2024-11-25.json",
+  "fixed_rate_rejection": {
+    "hypothesis": "A single global playback rate can fit all EN TTS clips into FR windows",
+    "decision": "REJECTED",
+    "evidence": [
+      "at least one block overflows at playback rate 1.0",
+      "required per-block rates span 0.688–1.307 (spread=0.620); one global rate cannot optimize all blocks",
+      "mean required rate fails as a single global fix",
+      "max required rate fits overflows but severely underfills shorter blocks"
+    ],
+    "required_rate_min": 0.687603,
+    "required_rate_max": 1.307463,
+    "required_rate_mean": 0.99636,
+    "required_rate_spread": 0.61986,
+    "hypothesis_tests": {
+      "rate_1_0": {
+        "global_rate": 1.0,
+        "blocks_still_overflowing": 2,
+        "blocks_severe_underfill": 1,
+        "all_fit": false,
+        "rejected": true
+      },
+      "rate_mean_required": {
+        "global_rate": 0.99636,
+        "blocks_still_overflowing": 2,
+        "blocks_severe_underfill": 1,
+        "all_fit": false,
+        "rejected": true
+      },
+      "rate_max_required": {
+        "global_rate": 1.307463,
+        "blocks_still_overflowing": 0,
+        "blocks_severe_underfill": 4,
+        "all_fit": true,
+        "rejected": true
+      },
+      "rate_1_1": {
+        "global_rate": 1.1,
+        "blocks_still_overflowing": 2,
+        "blocks_severe_underfill": 1,
+        "all_fit": false,
+        "rejected": true
+      },
+      "rate_1_25": {
+        "global_rate": 1.25,
+        "blocks_still_overflowing": 1,
+        "blocks_severe_underfill": 3,
+        "all_fit": false,
+        "rejected": true
+      }
+    }
+  },
+  "s6_input": {
+    "use": "per-block adaptive rate within tts_window_ms",
+    "seed_from": "corpus/tts/initial_overflow_set_2024-11-25.json",
+    "avoid": "global fixed playback rate"
+  }
+}

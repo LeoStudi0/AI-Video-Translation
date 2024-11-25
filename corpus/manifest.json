@@ -66,5 +66,7 @@
   "selected_tts_clips_index": "corpus/tts/clips_index_2024-11-22.json",
   "tts_clip_version": "v1",
   "tts_leo_target_clips": 264,
-  "tts_proxy_generated_clips": 8
+  "tts_proxy_generated_clips": 8,
+  "selected_initial_overflow_set": "corpus/tts/initial_overflow_set_2024-11-25.json",
+  "selected_timing_overflow_report": "corpus/tts/timing_overflow_report_2024-11-25.json"
 }
