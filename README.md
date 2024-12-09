@@ -60,7 +60,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-25 speaker table 270 / 10 speakers](docs/s4/speaker-table-270.md) — 2024-10-28 (Marie-Philippe)
 - [AVL-26 Corpus pack evidence gate + TTS lock](docs/s4/corpus-pack-evidence-gate.md) — 2024-10-30 (Olivier)
 
-## Sprint 5 (in progress — local)
+## Sprint 5 (complete — local)
 
 - [AVL-27 S4 corpus bug triage](docs/s5/s4-corpus-bug-triage.md) — 2024-11-18 (Emil)
 - [AVL-28 English script + EN SRT 269](docs/s5/english-script-srt-269.md) — 2024-11-19 (Marie-Philippe)
@@ -68,3 +68,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-30 speaker-to-voice mapping](docs/s5/speaker-voice-mapping.md) — 2024-11-21 (Emil)
 - [AVL-31 TTS clips + 264 lineage](docs/s5/tts-clips-lineage-264.md) — 2024-11-22 (Emil)
 - [AVL-32 initial timing overflow](docs/s5/timing-overflow-initial.md) — 2024-11-25 (Emil)
+
+## Sprint 6 (in progress — local)
+
+- [AVL-33 S5 TTS bug triage](docs/s6/s5-tts-bug-triage.md) — 2024-12-09 (Emil)

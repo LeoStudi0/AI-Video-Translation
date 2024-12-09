@@ -154,12 +154,12 @@ def main() -> int:
         print("linguistic_signoff: SKIPPED (--skip-linguistic; not for bulk TTS)")
 
     if errors:
-        print("FAIL — do not run bulk TTS")
+        print("FAIL - do not run bulk TTS")
         for e in errors:
             print(" -", e)
         return 1
 
-    print(f"OK — bulk TTS allowed for pack {pack}")
+    print(f"OK - bulk TTS allowed for pack {pack}")
     print(f"selected_fr_srt: {manifest.get('selected_fr_srt')}")
     print(f"selected_en_srt: {manifest.get('selected_en_srt')}")
     print(f"selected_timing_windows: {manifest.get('selected_timing_windows')}")

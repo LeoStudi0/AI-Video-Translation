@@ -151,7 +151,7 @@
     "decision": "REJECTED",
     "evidence": [
       "at least one block overflows at playback rate 1.0",
-      "required per-block rates span 0.688–1.307 (spread=0.620); one global rate cannot optimize all blocks",
+      "required per-block rates span 0.688-1.307 (spread=0.620); one global rate cannot optimize all blocks",
       "mean required rate fails as a single global fix",
       "max required rate fits overflows but severely underfills shorter blocks"
     ],

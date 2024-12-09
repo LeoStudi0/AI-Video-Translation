@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -38,3 +38,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-11-21 | S5 | AVL-30 | Configure speaker-to-voice mapping nova/sage/echo | Complete: MELINA→nova, FEMALE→sage, MALE→echo, SOURCE→original; proxy SPEAKER_00/01→echo; provider IDs+settings stored. Owner: Emil. |
 | 2024-11-22 | S5 | AVL-31 | Generate 264 tts-1-hd clips with lineage | Complete (proxy): 8 generated clips + 256 Leo placeholders; lineage archive; OpenAI tts-1-hd path ready, edge-tts substitute (no API key). Owner: Emil. |
 | 2024-11-25 | S5 | AVL-32 | Measure initial timing overflow pre-adaptive | Complete: 2/8 overflow (BLK_0007/0008); rate span 0.688–1.307; global fixed-rate REJECTED. S6 overflow set logged. Owner: Emil. |
+| 2024-12-09 | S6 | AVL-33 | Triage and fix bugs from S5 TTS work | Complete: overflow_flag sync, voice id normalize, .env loader, adaptive readiness gate; Bugs listed. Owner: Emil. |

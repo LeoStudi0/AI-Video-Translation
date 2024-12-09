@@ -19,7 +19,6 @@ DATE = "2024-11-25"
 WINDOWS = ROOT / "corpus" / "v4_timing_boundary_correction" / "timing_windows.json"
 LINEAGE = ROOT / "corpus" / "tts" / "clips_lineage_264_latest.json"
 OUT = ROOT / "corpus" / "tts"
-DOCS = ROOT / "docs" / "s5"
 MANIFEST = ROOT / "corpus" / "manifest.json"
 
 # Overflow if clip longer than window by more than this slack (ms)
@@ -301,10 +300,41 @@ def main() -> int:
         )
     csv_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
+    # AVL-33 fix: sync overflow_flag + measurement fields onto timing windows
+    # (AVL-23 left overflow_flag=false "until measured")
+    by_measure = {m["block_id"]: m for m in measurements}
+    for w in windows_doc.get("windows") or []:
+        m = by_measure.get(w["block_id"])
+        if not m:
+            continue
+        w["overflow_flag"] = bool(m["overflow"])
+        w["clip_duration_ms"] = m["clip_duration_ms"]
+        w["delta_ms"] = m["delta_ms"]
+        w["required_playback_rate"] = m["required_playback_rate"]
+        w["measured_ticket"] = "AVL-32"
+        w["measured_sync_ticket"] = "AVL-33"
+        w["clip_path"] = m["clip_path"]
+    windows_doc["overflow_measured"] = True
+    windows_doc["overflow_count"] = len(overflow_set)
+    windows_doc["measurement_date"] = DATE
+    WINDOWS.write_text(
+        json.dumps(windows_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    measured_copy = OUT / f"timing_windows_measured_{DATE}.json"
+    measured_copy.write_text(
+        json.dumps(windows_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    (OUT / "timing_windows_measured_latest.json").write_text(
+        json.dumps(windows_doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
     if MANIFEST.exists():
         man = load_json(MANIFEST)
         man["selected_initial_overflow_set"] = str(overflow_path.relative_to(ROOT)).replace("\\", "/")
         man["selected_timing_overflow_report"] = str(report_path.relative_to(ROOT)).replace("\\", "/")
+        man["selected_timing_windows_measured"] = str(measured_copy.relative_to(ROOT)).replace(
+            "\\", "/"
+        )
         MANIFEST.write_text(json.dumps(man, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print()
@@ -319,6 +349,8 @@ def main() -> int:
     print(f"Wrote {overflow_path.relative_to(ROOT)}")
     print(f"Wrote {report_path.relative_to(ROOT)}")
     print(f"Wrote {csv_path.relative_to(ROOT)}")
+    print(f"Synced overflow flags -> {WINDOWS.relative_to(ROOT)}")
+    print(f"Wrote {measured_copy.relative_to(ROOT)}")
     return 0
 
 

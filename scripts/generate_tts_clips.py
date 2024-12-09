@@ -21,6 +21,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from env_loader import load_dotenv  # noqa: E402
+
 DATE = "2024-11-22"
 LEO_TARGET_CLIPS = 264
 CLIP_VERSION = "v1"
@@ -138,6 +141,11 @@ def main() -> int:
         help="Write lineage only; skip audio synthesis",
     )
     args = parser.parse_args()
+
+    # AVL-33: honor gitignored .env so OpenAI path sees OPENAI_API_KEY
+    loaded = load_dotenv()
+    if loaded:
+        print(f"env: loaded {loaded.relative_to(ROOT)}")
 
     run_gate(args.skip_gate)
 

@@ -20,7 +20,13 @@
       "tts_window_ms": 9660,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 9600.0,
+      "delta_ms": -60.0,
+      "required_playback_rate": 0.993789,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0001_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0002",
@@ -35,7 +41,13 @@
       "tts_window_ms": 6760,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 6408.0,
+      "delta_ms": -352.0,
+      "required_playback_rate": 0.947929,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0002_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0003",
@@ -50,7 +62,13 @@
       "tts_window_ms": 9720,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 9072.0,
+      "delta_ms": -648.0,
+      "required_playback_rate": 0.933333,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0003_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0004",
@@ -65,7 +83,13 @@
       "tts_window_ms": 8040,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 7104.0,
+      "delta_ms": -936.0,
+      "required_playback_rate": 0.883582,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0004_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0005",
@@ -80,7 +104,13 @@
       "tts_window_ms": 7260,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 4992.0,
+      "delta_ms": -2268.0,
+      "required_playback_rate": 0.687603,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0005_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0006",
@@ -95,7 +125,13 @@
       "tts_window_ms": 2520,
       "fit_policy": "adaptive_rate_within_window",
       "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 2472.0,
+      "delta_ms": -48.0,
+      "required_playback_rate": 0.980952,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0006_SPEAKER_00_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0007",
@@ -109,8 +145,14 @@
       "duration_ms": 5300,
       "tts_window_ms": 5300,
       "fit_policy": "adaptive_rate_within_window",
-      "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "overflow_flag": true,
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 6552.0,
+      "delta_ms": 1252.0,
+      "required_playback_rate": 1.236226,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3"
     },
     {
       "block_id": "BLK_0008",
@@ -124,8 +166,17 @@
       "duration_ms": 2680,
       "tts_window_ms": 2680,
       "fit_policy": "adaptive_rate_within_window",
-      "overflow_flag": false,
-      "notes": "EN TTS must fit this FR picture window (U3)."
+      "overflow_flag": true,
+      "notes": "EN TTS must fit this FR picture window (U3).",
+      "clip_duration_ms": 3504.0,
+      "delta_ms": 824.0,
+      "required_playback_rate": 1.307463,
+      "measured_ticket": "AVL-32",
+      "measured_sync_ticket": "AVL-33",
+      "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3"
     }
-  ]
+  ],
+  "overflow_measured": true,
+  "overflow_count": 2,
+  "measurement_date": "2024-11-25"
 }

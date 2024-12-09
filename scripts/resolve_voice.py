@@ -26,6 +26,17 @@ def load_lookup() -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def normalize_speaker_id(speaker: str) -> str:
+    """Accept SPEAKER_00 / speaker_00 / Speaker_00."""
+    s = speaker.strip()
+    upper = s.upper()
+    if upper.startswith("SPEAKER_"):
+        # Keep SPEAKER_ prefix + preserve numeric suffix width
+        suffix = upper[len("SPEAKER_") :]
+        return f"SPEAKER_{suffix}"
+    return s
+
+
 def resolve(*, speaker: str | None = None, tag: str | None = None) -> dict:
     lookup = load_lookup()
     if tag:
@@ -34,9 +45,7 @@ def resolve(*, speaker: str | None = None, tag: str | None = None) -> dict:
             raise KeyError(f"unknown role tag {tag!r}")
         return {"resolved_via": "tag", "tag": key, **lookup["by_tag"][key]}
     if speaker:
-        sid = speaker.upper() if speaker.startswith("SPEAKER_") else speaker
-        if not sid.startswith("SPEAKER_"):
-            sid = speaker
+        sid = normalize_speaker_id(speaker)
         row = lookup["by_speaker_id"].get(sid)
         if not row or not row.get("profile_id"):
             raise KeyError(f"speaker {speaker!r} has no voice assignment")

@@ -32,6 +32,7 @@ REQUIRED = [
     ROOT / "docs" / "s5" / "speaker-voice-mapping.md",
     ROOT / "docs" / "s5" / "tts-clips-lineage-264.md",
     ROOT / "docs" / "s5" / "timing-overflow-initial.md",
+    ROOT / "docs" / "s6" / "s5-tts-bug-triage.md",
     ROOT / "corpus" / "tts" / "voice_profiles_2024-11-21.json",
     ROOT / "corpus" / "tts" / "speaker_voice_map_2024-11-21.json",
     ROOT / "corpus" / "tts" / "voice_lookup_2024-11-21.json",
@@ -48,6 +49,8 @@ REQUIRED = [
     ROOT / "scripts" / "resolve_voice.py",
     ROOT / "scripts" / "generate_tts_clips.py",
     ROOT / "scripts" / "measure_timing_overflow.py",
+    ROOT / "scripts" / "check_adaptive_ready.py",
+    ROOT / "scripts" / "env_loader.py",
     ROOT / "scripts" / "check_tts_gate.py",
 ]
 
@@ -65,6 +68,7 @@ OPTIONAL = [
     ROOT / "corpus" / "tts" / "clips_index_latest.json",
     ROOT / "corpus" / "tts" / "initial_overflow_set_latest.json",
     ROOT / "corpus" / "tts" / "timing_overflow_report_latest.json",
+    ROOT / "corpus" / "tts" / "timing_windows_measured_latest.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_latest.json",
 ]
 
