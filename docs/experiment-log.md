@@ -39,3 +39,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-11-22 | S5 | AVL-31 | Generate 264 tts-1-hd clips with lineage | Complete (proxy): 8 generated clips + 256 Leo placeholders; lineage archive; OpenAI tts-1-hd path ready, edge-tts substitute (no API key). Owner: Emil. |
 | 2024-11-25 | S5 | AVL-32 | Measure initial timing overflow pre-adaptive | Complete: 2/8 overflow (BLK_0007/0008); rate span 0.688–1.307; global fixed-rate REJECTED. S6 overflow set logged. Owner: Emil. |
 | 2024-12-09 | S6 | AVL-33 | Triage and fix bugs from S5 TTS work | Complete: overflow_flag sync, voice id normalize, .env loader, adaptive readiness gate; Bugs listed. Owner: Emil. |
+| 2024-12-10 | S6 | AVL-34 | Block-level adaptive rate algorithm 1.0–1.25 | Complete: rate=dur/(window×0.98) clamped; 2 in-band, 4 underfill@1x, 2 overflow_fallback; plan+adapted audio. Owner: Emil. |

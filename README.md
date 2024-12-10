@@ -72,3 +72,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 6 (in progress — local)
 
 - [AVL-33 S5 TTS bug triage](docs/s6/s5-tts-bug-triage.md) — 2024-12-09 (Emil)
+- [AVL-34 adaptive rate 1.0–1.25](docs/s6/adaptive-rate-algorithm.md) — 2024-12-10 (Emil)

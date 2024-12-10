@@ -69,5 +69,11 @@
   "tts_proxy_generated_clips": 8,
   "selected_initial_overflow_set": "corpus/tts/initial_overflow_set_2024-11-25.json",
   "selected_timing_overflow_report": "corpus/tts/timing_overflow_report_2024-11-25.json",
-  "selected_timing_windows_measured": "corpus/tts/timing_windows_measured_2024-11-25.json"
+  "selected_timing_windows_measured": "corpus/tts/timing_windows_measured_2024-11-25.json",
+  "selected_adaptive_rates": "corpus/tts/adaptive_rates_adaptive_rate_v1_2024-12-10.json",
+  "adaptive_rate_algo_version": "adaptive_rate_v1",
+  "adaptive_rate_clamp": {
+    "min": 1.0,
+    "max": 1.25
+  }
 }
