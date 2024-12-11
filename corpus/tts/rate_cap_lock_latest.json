@@ -1,0 +1,11 @@
+{
+  "ticket": "AVL-35",
+  "date_recorded": "2024-12-11",
+  "owner": "Emil Karachun",
+  "max_automatic_rate": 1.25,
+  "explored_through": 1.35,
+  "status": "LOCKED",
+  "decision": "Keep 1.25x as max automatic rate. Rates 1.30x-1.35x fail listening criteria (cadence, intelligibility, voice identity).",
+  "evidence_report": "corpus/tts/listening_grid_1_35_2024-12-11.json",
+  "applies_to": "adaptive_rate_v1 / scripts/adaptive_rate.py RATE_MAX"
+}

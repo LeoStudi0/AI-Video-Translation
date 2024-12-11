@@ -59,6 +59,8 @@ python scripts/adaptive_rate.py
 python scripts/adaptive_rate.py --apply-audio
 ```
 
+`scripts/adaptive_rate.py` `RATE_MAX=1.25` remains the automatic ceiling. AVL-35 listening grid locked this cap (`corpus/tts/rate_cap_lock_2024-12-11.json`).
+
 ## S7 handoff
 
 Blocks with `path=overflow_fallback` still exceed the available window after 1.25x — residual ms is recorded for assembly / U3 continuity (do not silently drop).

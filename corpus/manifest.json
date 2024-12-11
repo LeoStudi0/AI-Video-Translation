@@ -75,5 +75,8 @@
   "adaptive_rate_clamp": {
     "min": 1.0,
     "max": 1.25
-  }
+  },
+  "selected_listening_grid": "corpus/tts/listening_grid_1_35_2024-12-11.json",
+  "selected_rate_cap_lock": "corpus/tts/rate_cap_lock_2024-12-11.json",
+  "max_automatic_rate": 1.25
 }

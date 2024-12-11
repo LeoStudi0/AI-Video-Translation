@@ -23,9 +23,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DATE = "2024-12-10"
 ALGO_VERSION = "adaptive_rate_v1"
 RATE_MIN = 1.0
-RATE_MAX = 1.25
+RATE_MAX = 1.25  # AVL-35 listening grid: do not raise automatic cap above 1.25x
 # Safety margin: shrink usable window so assembly has headroom
 SAFETY_MARGIN = 0.02  # 2%
+RATE_CAP_LOCK = ROOT / "corpus" / "tts" / "rate_cap_lock_latest.json"
 
 WINDOWS = ROOT / "corpus" / "v4_timing_boundary_correction" / "timing_windows.json"
 OVERFLOW_REPORT = ROOT / "corpus" / "tts" / "timing_overflow_report_latest.json"
@@ -37,6 +38,21 @@ MANIFEST = ROOT / "corpus" / "manifest.json"
 
 def load_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def assert_rate_cap_lock() -> None:
+    """AVL-35: refuse to run if RATE_MAX disagrees with locked listening-grid cap."""
+    if not RATE_CAP_LOCK.exists():
+        return
+    lock = load_json(RATE_CAP_LOCK)
+    locked = float(lock.get("max_automatic_rate", RATE_MAX))
+    if abs(locked - RATE_MAX) > 1e-9:
+        raise SystemExit(
+            f"RATE_MAX={RATE_MAX} disagrees with rate cap lock {locked} "
+            f"({RATE_CAP_LOCK.relative_to(ROOT)})"
+        )
+    if lock.get("status") != "LOCKED":
+        print(f"WARN: rate cap lock status is {lock.get('status')!r}")
 
 
 def compute_block_rate(
@@ -150,6 +166,8 @@ def main() -> int:
         )
         if r.returncode != 0:
             return r.returncode
+
+    assert_rate_cap_lock()
 
     report = load_json(OVERFLOW_REPORT)
     measurements = report.get("measurements") or []

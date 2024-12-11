@@ -49,9 +49,7 @@
       "fitted_duration_ms": 9466.802,
       "residual_vs_available_ms": 0.002,
       "residual_vs_full_window_ms": -193.198,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0001_rate_1.014_adaptive_in_band.mp3",
-      "adapted_bytes": 38253
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0002",
@@ -70,9 +68,7 @@
       "fitted_duration_ms": 6408.0,
       "residual_vs_available_ms": -216.8,
       "residual_vs_full_window_ms": -352.0,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0002_rate_1.000_underfill_hold_1x.mp3",
-      "adapted_bytes": 38448
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0003",
@@ -91,9 +87,7 @@
       "fitted_duration_ms": 9072.0,
       "residual_vs_available_ms": -453.6,
       "residual_vs_full_window_ms": -648.0,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0003_rate_1.000_underfill_hold_1x.mp3",
-      "adapted_bytes": 54432
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0004",
@@ -112,9 +106,7 @@
       "fitted_duration_ms": 7104.0,
       "residual_vs_available_ms": -775.2,
       "residual_vs_full_window_ms": -936.0,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0004_rate_1.000_underfill_hold_1x.mp3",
-      "adapted_bytes": 42624
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0005",
@@ -133,9 +125,7 @@
       "fitted_duration_ms": 4992.0,
       "residual_vs_available_ms": -2122.8,
       "residual_vs_full_window_ms": -2268.0,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0005_rate_1.000_underfill_hold_1x.mp3",
-      "adapted_bytes": 29952
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0006",
@@ -154,9 +144,7 @@
       "fitted_duration_ms": 2469.6,
       "residual_vs_available_ms": 0.0,
       "residual_vs_full_window_ms": -50.4,
-      "overflow_after_cap": false,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0006_rate_1.001_adaptive_in_band.mp3",
-      "adapted_bytes": 10317
+      "overflow_after_cap": false
     },
     {
       "block_id": "BLK_0007",
@@ -175,9 +163,7 @@
       "fitted_duration_ms": 5241.6,
       "residual_vs_available_ms": 47.6,
       "residual_vs_full_window_ms": -58.4,
-      "overflow_after_cap": true,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0007_rate_1.250_overflow_fallback.mp3",
-      "adapted_bytes": 21357
+      "overflow_after_cap": true
     },
     {
       "block_id": "BLK_0008",
@@ -196,9 +182,7 @@
       "fitted_duration_ms": 2803.2,
       "residual_vs_available_ms": 176.8,
       "residual_vs_full_window_ms": 123.2,
-      "overflow_after_cap": true,
-      "adapted_path": "assets/s6/tts/adapted_adaptive_rate_v1_2024-12-10/BLK_0008_rate_1.250_overflow_fallback.mp3",
-      "adapted_bytes": 11661
+      "overflow_after_cap": true
     }
   ],
   "fallback_policy": "If rate_raw > 1.25: apply 1.25x, flag overflow_fallback, retain residual_vs_available_ms for S7 assembly / U3 continuity.",
