@@ -78,5 +78,6 @@
   },
   "selected_listening_grid": "corpus/tts/listening_grid_1_35_2024-12-11.json",
   "selected_rate_cap_lock": "corpus/tts/rate_cap_lock_2024-12-11.json",
-  "max_automatic_rate": 1.25
+  "max_automatic_rate": 1.25,
+  "selected_overflow_fallback_tests": "corpus/tts/overflow_fallback_tests_2024-12-12.json"
 }

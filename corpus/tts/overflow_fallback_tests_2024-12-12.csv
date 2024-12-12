@@ -1,0 +1,13 @@
+block_id,method,status,rate_raw,rate_applied,duration_ms,fits_within_1_25_cap,recommended
+BLK_0007,shorter_translation,pass,1.025799,1.025799,5328.0,true,shorter_translation
+BLK_0007,split,pass,1.048903,1.048903,5448.0,true,shorter_translation
+BLK_0007,combine,pass,1.017798,1.017798,,true,shorter_translation
+BLK_0007,silence_trim,fail,0.086173,1.0,447.583,false,shorter_translation
+BLK_0007,alternate_voice_settings,pass,1.182903,1.182903,6144.0,true,shorter_translation
+BLK_0007,overflow_flag,applied,,1.25,,false,shorter_translation
+BLK_0008,shorter_translation,pass,1.142248,1.142248,3000.0,true,shorter_translation
+BLK_0008,split,fail,1.352422,1.25,3552.0,false,shorter_translation
+BLK_0008,combine,pass,1.221421,1.221421,,true,shorter_translation
+BLK_0008,silence_trim,fail,0.340771,1.0,895.0,false,shorter_translation
+BLK_0008,alternate_voice_settings,pass,1.04173,1.04173,2736.0,true,shorter_translation
+BLK_0008,overflow_flag,applied,,1.25,,false,shorter_translation
