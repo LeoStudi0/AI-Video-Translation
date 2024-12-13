@@ -79,5 +79,9 @@
   "selected_listening_grid": "corpus/tts/listening_grid_1_35_2024-12-11.json",
   "selected_rate_cap_lock": "corpus/tts/rate_cap_lock_2024-12-11.json",
   "max_automatic_rate": 1.25,
-  "selected_overflow_fallback_tests": "corpus/tts/overflow_fallback_tests_2024-12-12.json"
+  "selected_overflow_fallback_tests": "corpus/tts/overflow_fallback_tests_2024-12-12.json",
+  "selected_block_rate_log": "corpus/tts/block_rate_log_264_2024-12-13.json",
+  "selected_accepted_overflow_13": "corpus/tts/accepted_overflow_13_2024-12-13.json",
+  "block_rate_within_tolerance": 251,
+  "block_rate_accepted_overflow": 13
 }

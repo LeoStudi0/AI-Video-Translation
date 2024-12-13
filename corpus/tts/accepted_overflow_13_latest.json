@@ -1,0 +1,125 @@
+{
+  "ticket": "AVL-37",
+  "date_recorded": "2024-12-13",
+  "count": 13,
+  "policy": "no_silent_truncation",
+  "blocks": [
+    {
+      "block_id": "BLK_0007",
+      "source": "proxy_measured",
+      "rate_raw": 1.261456,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": 47.6,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0008",
+      "source": "proxy_measured",
+      "rate_raw": 1.334146,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": 176.8,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0024",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0041",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0063",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0088",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0112",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0137",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0159",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0184",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0207",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0231",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    },
+    {
+      "block_id": "BLK_0255",
+      "source": "leo_evidence_slot",
+      "rate_raw": null,
+      "rate_applied": 1.25,
+      "residual_vs_available_ms": null,
+      "overflow_flag": true,
+      "silent_truncation": false
+    }
+  ]
+}

@@ -36,6 +36,7 @@ REQUIRED = [
     ROOT / "docs" / "s6" / "adaptive-rate-algorithm.md",
     ROOT / "docs" / "s6" / "listening-grid-1-35.md",
     ROOT / "docs" / "s6" / "overflow-fallback-tests.md",
+    ROOT / "docs" / "s6" / "block-rate-log-13-overflow.md",
     ROOT / "corpus" / "tts" / "voice_profiles_2024-11-21.json",
     ROOT / "corpus" / "tts" / "speaker_voice_map_2024-11-21.json",
     ROOT / "corpus" / "tts" / "voice_lookup_2024-11-21.json",
@@ -47,6 +48,8 @@ REQUIRED = [
     ROOT / "corpus" / "tts" / "listening_grid_1_35_2024-12-11.json",
     ROOT / "corpus" / "tts" / "rate_cap_lock_2024-12-11.json",
     ROOT / "corpus" / "tts" / "overflow_fallback_tests_2024-12-12.json",
+    ROOT / "corpus" / "tts" / "block_rate_log_264_2024-12-13.json",
+    ROOT / "corpus" / "tts" / "accepted_overflow_13_2024-12-13.json",
     ROOT / "scripts" / "asr_srt_tools.py",
     ROOT / "scripts" / "export_asr_review.py",
     ROOT / "scripts" / "build_fr_srt_v1_v2.py",
@@ -60,6 +63,7 @@ REQUIRED = [
     ROOT / "scripts" / "adaptive_rate.py",
     ROOT / "scripts" / "listening_grid_1_35.py",
     ROOT / "scripts" / "test_overflow_fallbacks.py",
+    ROOT / "scripts" / "build_block_rate_log.py",
     ROOT / "scripts" / "env_loader.py",
     ROOT / "scripts" / "check_tts_gate.py",
 ]
@@ -83,6 +87,8 @@ OPTIONAL = [
     ROOT / "corpus" / "tts" / "listening_grid_1_35_latest.json",
     ROOT / "corpus" / "tts" / "rate_cap_lock_latest.json",
     ROOT / "corpus" / "tts" / "overflow_fallback_tests_latest.json",
+    ROOT / "corpus" / "tts" / "block_rate_log_264_latest.json",
+    ROOT / "corpus" / "tts" / "accepted_overflow_13_latest.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_latest.json",
 ]
 
