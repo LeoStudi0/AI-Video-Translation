@@ -14,7 +14,7 @@
   "selected_fr_srt": "corpus/srt/fr_v2_2024-10-25.srt",
   "selected_speaker_table": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
   "selected_timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
-  "note": "Proxy corpus pack approved (AVL-26). Bulk TTS only against this pack ID. Leo 270×10 master still outstanding. EN linguistic sign-off required (AVL-29) before bulk TTS.",
+  "note": "Proxy corpus pack approved (AVL-26). Bulk TTS only against this pack ID. Leo 270×10 master still outstanding. EN linguistic sign-off required (AVL-29) before bulk TTS. Timing pack timing_pack_proxy_2024-12-16 passed (AVL-38); U3 partially resolved; >25% compression rule locked.",
   "versions": [
     {
       "id": "v1_raw_asr",
@@ -83,5 +83,12 @@
   "selected_block_rate_log": "corpus/tts/block_rate_log_264_2024-12-13.json",
   "selected_accepted_overflow_13": "corpus/tts/accepted_overflow_13_2024-12-13.json",
   "block_rate_within_tolerance": 251,
-  "block_rate_accepted_overflow": 13
+  "block_rate_accepted_overflow": 13,
+  "s6_timing_gate_passed": true,
+  "s6_timing_gate_date": "2024-12-16",
+  "approved_timing_pack_id": "timing_pack_proxy_2024-12-16",
+  "u3_status": "partially_resolved",
+  "timing_compression_rule_threshold": 0.25,
+  "selected_timing_pack_index": "docs/s6/timing-pack-index.json",
+  "selected_timing_compression_rule": "corpus/tts/TIMING_COMPRESSION_RULE.md"
 }

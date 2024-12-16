@@ -37,6 +37,9 @@ REQUIRED = [
     ROOT / "docs" / "s6" / "listening-grid-1-35.md",
     ROOT / "docs" / "s6" / "overflow-fallback-tests.md",
     ROOT / "docs" / "s6" / "block-rate-log-13-overflow.md",
+    ROOT / "docs" / "s6" / "timing-pack-evidence-gate.md",
+    ROOT / "docs" / "s6" / "timing-pack-index.json",
+    ROOT / "corpus" / "tts" / "TIMING_COMPRESSION_RULE.md",
     ROOT / "corpus" / "tts" / "voice_profiles_2024-11-21.json",
     ROOT / "corpus" / "tts" / "speaker_voice_map_2024-11-21.json",
     ROOT / "corpus" / "tts" / "voice_lookup_2024-11-21.json",
@@ -64,6 +67,7 @@ REQUIRED = [
     ROOT / "scripts" / "listening_grid_1_35.py",
     ROOT / "scripts" / "test_overflow_fallbacks.py",
     ROOT / "scripts" / "build_block_rate_log.py",
+    ROOT / "scripts" / "check_timing_pack.py",
     ROOT / "scripts" / "env_loader.py",
     ROOT / "scripts" / "check_tts_gate.py",
 ]

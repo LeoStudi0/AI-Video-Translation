@@ -1,0 +1,106 @@
+{
+  "ticket": "AVL-38",
+  "date_recorded": "2024-12-16",
+  "owner": "Daphne Messier",
+  "gitea_user": "daphne-leo-studio",
+  "gate_result": "pass",
+  "scope": "proxy_practice",
+  "approved_pack_id": "timing_pack_proxy_2024-12-16",
+  "depends_on_corpus_pack_id": "corpus_pack_proxy_2024-10-30",
+  "max_automatic_rate": 1.25,
+  "compression_rule": {
+    "threshold": 0.25,
+    "statement": "required_compression > 25% makes rate adaptation unreliable",
+    "lock_file": "corpus/tts/TIMING_COMPRESSION_RULE.md"
+  },
+  "evidence_aligned_counts": {
+    "total_blocks": 264,
+    "within_tolerance": 251,
+    "accepted_overflow": 13,
+    "silent_truncation": 0
+  },
+  "selected": {
+    "timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
+    "timing_windows_measured": "corpus/tts/timing_windows_measured_2024-11-25.json",
+    "adaptive_rates": "corpus/tts/adaptive_rates_adaptive_rate_v1_2024-12-10.json",
+    "rate_cap_lock": "corpus/tts/rate_cap_lock_2024-12-11.json",
+    "block_rate_log": "corpus/tts/block_rate_log_264_2024-12-13.json",
+    "accepted_overflow_13": "corpus/tts/accepted_overflow_13_2024-12-13.json"
+  },
+  "artifacts": {
+    "windows_and_overflow": [
+      {
+        "id": "T1",
+        "path": "corpus/v4_timing_boundary_correction/timing_windows.json",
+        "ticket": "AVL-23"
+      },
+      {
+        "id": "T2",
+        "path": "corpus/tts/timing_windows_measured_2024-11-25.json",
+        "ticket": "AVL-32"
+      },
+      {
+        "id": "T3",
+        "path": "corpus/tts/initial_overflow_set_2024-11-25.json",
+        "ticket": "AVL-32"
+      },
+      {
+        "id": "T4",
+        "path": "corpus/tts/timing_overflow_report_2024-11-25.json",
+        "ticket": "AVL-32"
+      }
+    ],
+    "adaptive_and_listening": [
+      {
+        "id": "A1",
+        "path": "corpus/tts/adaptive_rates_adaptive_rate_v1_2024-12-10.json",
+        "ticket": "AVL-34"
+      },
+      {
+        "id": "A2",
+        "path": "corpus/tts/listening_grid_1_35_2024-12-11.json",
+        "ticket": "AVL-35"
+      },
+      {
+        "id": "A3",
+        "path": "corpus/tts/rate_cap_lock_2024-12-11.json",
+        "ticket": "AVL-35"
+      },
+      {
+        "id": "A4",
+        "path": "corpus/tts/overflow_fallback_tests_2024-12-12.json",
+        "ticket": "AVL-36"
+      },
+      {
+        "id": "A5",
+        "path": "corpus/tts/block_rate_log_264_2024-12-13.json",
+        "ticket": "AVL-37"
+      },
+      {
+        "id": "A6",
+        "path": "corpus/tts/accepted_overflow_13_2024-12-13.json",
+        "ticket": "AVL-37"
+      }
+    ],
+    "supporting_tts": [
+      {
+        "id": "S1",
+        "path": "corpus/tts/clips_lineage_264_2024-11-22.json",
+        "ticket": "AVL-31"
+      },
+      {
+        "id": "S2",
+        "path": "corpus/tts/speaker_voice_map_2024-11-21.json",
+        "ticket": "AVL-30"
+      }
+    ]
+  },
+  "u3_status": "partially_resolved",
+  "u3_note": "Adaptive rate path + overflow flags demonstrated on proxy; Leo zero-residual claim remains open.",
+  "forbidden_claims": [
+    "timing_solved_zero_overflow_leo",
+    "automatic_rate_above_1_25",
+    "silent_truncation_allowed",
+    "global_fixed_rate_sufficient"
+  ]
+}

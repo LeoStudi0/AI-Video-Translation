@@ -69,10 +69,11 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-31 TTS clips + 264 lineage](docs/s5/tts-clips-lineage-264.md) — 2024-11-22 (Emil)
 - [AVL-32 initial timing overflow](docs/s5/timing-overflow-initial.md) — 2024-11-25 (Emil)
 
-## Sprint 6 (in progress — local)
+## Sprint 6 (complete — local)
 
 - [AVL-33 S5 TTS bug triage](docs/s6/s5-tts-bug-triage.md) — 2024-12-09 (Emil)
 - [AVL-34 adaptive rate 1.0–1.25](docs/s6/adaptive-rate-algorithm.md) — 2024-12-10 (Emil)
 - [AVL-35 listening grid 1.35x / rate cap](docs/s6/listening-grid-1-35.md) — 2024-12-11 (Emil)
 - [AVL-36 overflow fallback tests](docs/s6/overflow-fallback-tests.md) — 2024-12-12 (Marie-Philippe)
 - [AVL-37 block rate log 13 overflow](docs/s6/block-rate-log-13-overflow.md) — 2024-12-13 (Emil)
+- [AVL-38 Timing pack evidence gate + U3](docs/s6/timing-pack-evidence-gate.md) — 2024-12-16 (Daphne)

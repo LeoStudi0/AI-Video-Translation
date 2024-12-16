@@ -43,3 +43,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-12-11 | S6 | AVL-35 | Listening grid through 1.35x rate cap validation | Complete: grid 1.0–1.35 on 4 blocks; degradation above 1.25x confirmed; max automatic rate LOCKED at 1.25x. Owner: Emil. |
 | 2024-12-12 | S6 | AVL-36 | Overflow fallbacks translation/split/silence/alt voice | Complete: BLK_0007/0008 methods tested; shorter_translation recommended both; silence_trim unsafe on dense TTS; overflow_flag terminal. Owner: Marie-Philippe. |
 | 2024-12-13 | S6 | AVL-37 | Block rate log with 13 overflow flags | Complete: 264-row log; 251 within / 13 accepted overflow; no silent truncation enforced. Owner: Emil. |
+| 2024-12-16 | S6 | AVL-38 | Evidence Gate Timing pack + U3 status | Pass: timing pack indexed; >25% compression rule locked; U3 partially resolved confirmed. Owner: Daphne. |
