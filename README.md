@@ -77,3 +77,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-36 overflow fallback tests](docs/s6/overflow-fallback-tests.md) — 2024-12-12 (Marie-Philippe)
 - [AVL-37 block rate log 13 overflow](docs/s6/block-rate-log-13-overflow.md) — 2024-12-13 (Emil)
 - [AVL-38 Timing pack evidence gate + U3](docs/s6/timing-pack-evidence-gate.md) — 2024-12-16 (Daphne)
+
+## Sprint 7 (in progress — local)
+
+- [AVL-39 S6 timing bug triage](docs/s7/s6-timing-bug-triage.md) — 2025-01-13 (Emil)

@@ -16,6 +16,7 @@
     "adaptive_in_band": 2,
     "underfill_hold_1x": 4,
     "overflow_fallback": 2,
+    "compression_unreliable": 1,
     "in_band_ids": [
       "BLK_0001",
       "BLK_0006"
@@ -31,6 +32,8 @@
       "BLK_0008"
     ]
   },
+  "compression_rule_threshold": 0.25,
+  "silent_truncation_policy": "forbidden",
   "blocks": [
     {
       "block_id": "BLK_0001",
@@ -49,7 +52,11 @@
       "fitted_duration_ms": 9466.802,
       "residual_vs_available_ms": 0.002,
       "residual_vs_full_window_ms": -193.198,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.013875,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0002",
@@ -68,7 +75,11 @@
       "fitted_duration_ms": 6408.0,
       "residual_vs_available_ms": -216.8,
       "residual_vs_full_window_ms": -352.0,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.0,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0003",
@@ -87,7 +98,11 @@
       "fitted_duration_ms": 9072.0,
       "residual_vs_available_ms": -453.6,
       "residual_vs_full_window_ms": -648.0,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.0,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0004",
@@ -106,7 +121,11 @@
       "fitted_duration_ms": 7104.0,
       "residual_vs_available_ms": -775.2,
       "residual_vs_full_window_ms": -936.0,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.0,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0005",
@@ -125,7 +144,11 @@
       "fitted_duration_ms": 4992.0,
       "residual_vs_available_ms": -2122.8,
       "residual_vs_full_window_ms": -2268.0,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.0,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0006",
@@ -144,7 +167,11 @@
       "fitted_duration_ms": 2469.6,
       "residual_vs_available_ms": 0.0,
       "residual_vs_full_window_ms": -50.4,
-      "overflow_after_cap": false
+      "overflow_after_cap": false,
+      "required_compression": 0.000971,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0007",
@@ -163,7 +190,11 @@
       "fitted_duration_ms": 5241.6,
       "residual_vs_available_ms": 47.6,
       "residual_vs_full_window_ms": -58.4,
-      "overflow_after_cap": true
+      "overflow_after_cap": true,
+      "required_compression": 0.207265,
+      "compression_unreliable": false,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     },
     {
       "block_id": "BLK_0008",
@@ -182,7 +213,11 @@
       "fitted_duration_ms": 2803.2,
       "residual_vs_available_ms": 176.8,
       "residual_vs_full_window_ms": 123.2,
-      "overflow_after_cap": true
+      "overflow_after_cap": true,
+      "required_compression": 0.250457,
+      "compression_unreliable": true,
+      "compression_threshold": 0.25,
+      "silent_truncation": false
     }
   ],
   "fallback_policy": "If rate_raw > 1.25: apply 1.25x, flag overflow_fallback, retain residual_vs_available_ms for S7 assembly / U3 continuity.",

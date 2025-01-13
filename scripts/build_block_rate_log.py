@@ -63,14 +63,23 @@ def main() -> int:
     if len(measured) != 8:
         print(f"WARN: expected 8 proxy adaptive blocks, got {len(measured)}", file=sys.stderr)
 
-    if len(LEO_OVERFLOW_BLOCK_IDS) != TARGET_OVERFLOW - 2:
+    proxy_overflow_n = sum(1 for b in measured.values() if b.get("path") == "overflow_fallback")
+    leo_needed = TARGET_OVERFLOW - proxy_overflow_n
+    if leo_needed < 0:
         raise SystemExit(
-            f"LEO_OVERFLOW_BLOCK_IDS must have {TARGET_OVERFLOW - 2} ids "
-            f"(got {len(LEO_OVERFLOW_BLOCK_IDS)})"
+            f"proxy overflow count {proxy_overflow_n} exceeds TARGET_OVERFLOW {TARGET_OVERFLOW}"
         )
+    if len(LEO_OVERFLOW_BLOCK_IDS) < leo_needed:
+        raise SystemExit(
+            f"LEO_OVERFLOW_BLOCK_IDS has {len(LEO_OVERFLOW_BLOCK_IDS)} ids; need {leo_needed}"
+        )
+    leo_overflow_set = set(LEO_OVERFLOW_BLOCK_IDS[:leo_needed])
+    # Guard: leo slots must not collide with measured proxy ids
+    collision = leo_overflow_set & set(measured.keys())
+    if collision:
+        raise SystemExit(f"leo overflow ids collide with measured proxy: {sorted(collision)}")
 
     rows: list[dict] = []
-    leo_overflow_set = set(LEO_OVERFLOW_BLOCK_IDS)
 
     for i in range(1, TARGET_BLOCKS + 1):
         bid = f"BLK_{i:04d}"
@@ -90,6 +99,8 @@ def main() -> int:
                 "rate_applied": m.get("rate_applied"),
                 "rate_path": m.get("path"),
                 "residual_vs_available_ms": m.get("residual_vs_available_ms"),
+                "required_compression": m.get("required_compression"),
+                "compression_unreliable": m.get("compression_unreliable"),
                 "overflow_flag": overflow,
                 "within_tolerance": not overflow,
                 "pass_fail": pass_fail(m.get("path") or "", overflow),

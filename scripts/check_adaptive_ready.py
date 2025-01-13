@@ -111,7 +111,7 @@ def main() -> int:
             print(" -", e)
         return 1
 
-    print("OK - ready for S6 adaptive timing")
+    print("OK - ready for adaptive timing / assembly upstream")
     print(f"pack: {manifest.get('approved_pack_id')}")
     return 0
 

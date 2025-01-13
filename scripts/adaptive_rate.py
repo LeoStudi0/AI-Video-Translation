@@ -26,7 +26,10 @@ RATE_MIN = 1.0
 RATE_MAX = 1.25  # AVL-35 listening grid: do not raise automatic cap above 1.25x
 # Safety margin: shrink usable window so assembly has headroom
 SAFETY_MARGIN = 0.02  # 2%
+# AVL-38: required compression above this makes rate adaptation unreliable
+COMPRESSION_UNRELIABLE_THRESHOLD = 0.25
 RATE_CAP_LOCK = ROOT / "corpus" / "tts" / "rate_cap_lock_latest.json"
+COMPRESSION_RULE = ROOT / "corpus" / "tts" / "TIMING_COMPRESSION_RULE.md"
 
 WINDOWS = ROOT / "corpus" / "v4_timing_boundary_correction" / "timing_windows.json"
 OVERFLOW_REPORT = ROOT / "corpus" / "tts" / "timing_overflow_report_latest.json"
@@ -40,9 +43,14 @@ def load_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def assert_rate_cap_lock() -> None:
-    """AVL-35: refuse to run if RATE_MAX disagrees with locked listening-grid cap."""
+def assert_rate_cap_lock(*, require: bool = True) -> None:
+    """AVL-35/39: refuse to run if RATE_MAX disagrees with locked listening-grid cap."""
     if not RATE_CAP_LOCK.exists():
+        if require:
+            raise SystemExit(
+                f"missing rate cap lock ({RATE_CAP_LOCK.relative_to(ROOT).as_posix()}) "
+                "- run AVL-35 listening grid / restore rate_cap_lock_latest.json"
+            )
         return
     lock = load_json(RATE_CAP_LOCK)
     locked = float(lock.get("max_automatic_rate", RATE_MAX))
@@ -52,7 +60,16 @@ def assert_rate_cap_lock() -> None:
             f"({RATE_CAP_LOCK.relative_to(ROOT)})"
         )
     if lock.get("status") != "LOCKED":
-        print(f"WARN: rate cap lock status is {lock.get('status')!r}")
+        raise SystemExit(f"rate cap lock status is {lock.get('status')!r} (need LOCKED)")
+
+
+def required_compression(generated_duration_ms: float, available_window_ms: float) -> float:
+    """AVL-38: (clip - available) / clip; 0 if clip fits available window."""
+    if generated_duration_ms <= 0:
+        return 0.0
+    if generated_duration_ms <= available_window_ms:
+        return 0.0
+    return round((generated_duration_ms - available_window_ms) / generated_duration_ms, 6)
 
 
 def compute_block_rate(
@@ -81,6 +98,8 @@ def compute_block_rate(
         raise ValueError("available_window_ms must be > 0")
 
     rate_raw = round(generated_duration_ms / available_window_ms, 6)
+    compression = required_compression(generated_duration_ms, available_window_ms)
+    compression_unreliable = compression > COMPRESSION_UNRELIABLE_THRESHOLD
 
     if rate_raw > rate_max:
         path = "overflow_fallback"
@@ -91,6 +110,11 @@ def compute_block_rate(
     else:
         path = "adaptive_in_band"
         applied = rate_raw
+
+    # AVL-38: >25% compression => adaptation unreliable even if somehow in-band
+    if compression_unreliable and path != "overflow_fallback":
+        path = "overflow_fallback"
+        applied = rate_max
 
     fitted_ms = round(generated_duration_ms / applied, 3)
     residual_vs_available_ms = round(fitted_ms - available_window_ms, 3)
@@ -111,6 +135,10 @@ def compute_block_rate(
         "residual_vs_full_window_ms": residual_vs_full_window_ms,
         "overflow_after_cap": path == "overflow_fallback"
         and residual_vs_available_ms > 0,
+        "required_compression": compression,
+        "compression_unreliable": compression_unreliable,
+        "compression_threshold": COMPRESSION_UNRELIABLE_THRESHOLD,
+        "silent_truncation": False,
     }
 
 
@@ -157,6 +185,11 @@ def main() -> int:
         action="store_true",
         help="Skip check_adaptive_ready.py",
     )
+    parser.add_argument(
+        "--allow-missing-cap-lock",
+        action="store_true",
+        help="Lab only: allow missing rate_cap_lock (not for assembly)",
+    )
     args = parser.parse_args()
 
     if not args.skip_ready_check:
@@ -167,7 +200,12 @@ def main() -> int:
         if r.returncode != 0:
             return r.returncode
 
-    assert_rate_cap_lock()
+    assert_rate_cap_lock(require=not args.allow_missing_cap_lock)
+    if not COMPRESSION_RULE.exists():
+        print(
+            f"WARN: missing {COMPRESSION_RULE.relative_to(ROOT)} "
+            "(AVL-38 compression rule); continuing with built-in 0.25 threshold"
+        )
 
     report = load_json(OVERFLOW_REPORT)
     measurements = report.get("measurements") or []
@@ -238,10 +276,13 @@ def main() -> int:
             "adaptive_in_band": len(in_band),
             "underfill_hold_1x": len(underfill),
             "overflow_fallback": len(overflow_fallback),
+            "compression_unreliable": sum(1 for r in rows if r.get("compression_unreliable")),
             "in_band_ids": in_band,
             "underfill_ids": underfill,
             "overflow_fallback_ids": overflow_fallback,
         },
+        "compression_rule_threshold": COMPRESSION_UNRELIABLE_THRESHOLD,
+        "silent_truncation_policy": "forbidden",
         "blocks": rows,
         "fallback_policy": (
             "If rate_raw > 1.25: apply 1.25x, flag overflow_fallback, "

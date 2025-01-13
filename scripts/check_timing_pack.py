@@ -54,6 +54,18 @@ def main() -> int:
         if man.get("u3_status") != "partially_resolved":
             errors.append("manifest u3_status is not partially_resolved")
 
+    rate_log = ROOT / "corpus" / "tts" / "block_rate_log_264_latest.json"
+    if rate_log.exists():
+        log = json.loads(rate_log.read_text(encoding="utf-8"))
+        c = log.get("counts") or {}
+        if c.get("within_tolerance") != 251 or c.get("overflow_flag") != 13:
+            errors.append(
+                f"block rate log counts {c.get('within_tolerance')}/{c.get('overflow_flag')} "
+                "!= 251/13"
+            )
+        if c.get("silent_truncation", 0) != 0:
+            errors.append("block rate log silent_truncation != 0")
+
     if errors:
         print("FAIL - timing pack gate check")
         for e in errors:
