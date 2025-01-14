@@ -90,5 +90,9 @@
   "u3_status": "partially_resolved",
   "timing_compression_rule_threshold": 0.25,
   "selected_timing_pack_index": "docs/s6/timing-pack-index.json",
-  "selected_timing_compression_rule": "corpus/tts/TIMING_COMPRESSION_RULE.md"
+  "selected_timing_compression_rule": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+  "selected_alternate_track_assembly": "corpus/assembly/alternate_track_assembly_2025-01-14.json",
+  "selected_alternate_track_mp4": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+  "assembly_en_sample_rate_hz": 44100,
+  "assembly_fr_bed_sample_rate_hz": 16000
 }

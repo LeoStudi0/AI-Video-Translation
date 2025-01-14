@@ -81,3 +81,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 7 (in progress — local)
 
 - [AVL-39 S6 timing bug triage](docs/s7/s6-timing-bug-triage.md) — 2025-01-13 (Emil)
+- [AVL-40 EN alternate track assembly](docs/s7/alternate-track-assembly.md) — 2025-01-14 (Emmanuel)
