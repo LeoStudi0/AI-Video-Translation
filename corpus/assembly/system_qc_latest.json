@@ -1,0 +1,258 @@
+{
+  "ticket": "AVL-41",
+  "date_recorded": "2025-01-15",
+  "owner": "Emilie",
+  "gitea_user": "emilie-leo-studio",
+  "role": "System QC / picture-locked review",
+  "assembly_ref": "corpus/assembly/alternate_track_assembly_latest.json",
+  "deliverable": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+  "scope": "proxy_practice",
+  "thresholds": {
+    "gap_abrupt_ms": 80,
+    "gain_jump_db": 6.0,
+    "drift_warn_ms": 200,
+    "spill_warn_ms": 50
+  },
+  "summary": {
+    "blocks_reviewed": 8,
+    "findings_total": 12,
+    "by_category": {
+      "residual_french": 8,
+      "abrupt_crossfade": 2,
+      "cumulative_timing_drift": 2,
+      "system_context": 1
+    },
+    "cumulative_residual_ms": -3344.0,
+    "high_severity": 8,
+    "medium_severity": 4
+  },
+  "block_metrics": [
+    {
+      "block_id": "BLK_0001",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 4.22,
+      "end_s": 13.88,
+      "fitted_end_s": 13.687,
+      "spill_vs_window_ms": -193.2,
+      "residual_vs_available_ms": 0.002,
+      "en_rms": 0.089678,
+      "en_rms_db": -20.95,
+      "fr_rms_db_in_window": -21.61,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0002",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 13.88,
+      "end_s": 20.64,
+      "fitted_end_s": 20.288,
+      "spill_vs_window_ms": -352.0,
+      "residual_vs_available_ms": -216.8,
+      "en_rms": 0.078628,
+      "en_rms_db": -22.09,
+      "fr_rms_db_in_window": -21.03,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0003",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 20.64,
+      "end_s": 30.36,
+      "fitted_end_s": 29.712,
+      "spill_vs_window_ms": -648.0,
+      "residual_vs_available_ms": -453.6,
+      "en_rms": 0.093537,
+      "en_rms_db": -20.58,
+      "fr_rms_db_in_window": -20.3,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0004",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 30.52,
+      "end_s": 38.56,
+      "fitted_end_s": 37.624,
+      "spill_vs_window_ms": -936.0,
+      "residual_vs_available_ms": -775.2,
+      "en_rms": 0.079448,
+      "en_rms_db": -22.0,
+      "fr_rms_db_in_window": -21.58,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0005",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 39.66,
+      "end_s": 46.92,
+      "fitted_end_s": 44.652,
+      "spill_vs_window_ms": -2268.0,
+      "residual_vs_available_ms": -2122.8,
+      "en_rms": 0.068008,
+      "en_rms_db": -23.35,
+      "fr_rms_db_in_window": -21.61,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0006",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 47.94,
+      "end_s": 50.46,
+      "fitted_end_s": 50.41,
+      "spill_vs_window_ms": -50.4,
+      "residual_vs_available_ms": 0.0,
+      "en_rms": 0.079114,
+      "en_rms_db": -22.03,
+      "fr_rms_db_in_window": -19.56,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": false
+    },
+    {
+      "block_id": "BLK_0007",
+      "speaker_id": "SPEAKER_01",
+      "start_s": 51.02,
+      "end_s": 56.32,
+      "fitted_end_s": 56.262,
+      "spill_vs_window_ms": -58.4,
+      "residual_vs_available_ms": 47.6,
+      "en_rms": 0.092575,
+      "en_rms_db": -20.67,
+      "fr_rms_db_in_window": -19.31,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": true
+    },
+    {
+      "block_id": "BLK_0008",
+      "speaker_id": "SPEAKER_00",
+      "start_s": 57.06,
+      "end_s": 59.74,
+      "fitted_end_s": 59.863,
+      "spill_vs_window_ms": 123.2,
+      "residual_vs_available_ms": 176.8,
+      "en_rms": 0.071408,
+      "en_rms_db": -22.93,
+      "fr_rms_db_in_window": -20.9,
+      "voice_assignment_ok": true,
+      "voice_profile": "MALE",
+      "overflow_flag": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "QC-RF-BLK_0001",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0001",
+      "detail": "French bed still energetic in dialogue window (FR -21.6 dBFS vs EN -20.9 dBFS, delta 0.7 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 4.22
+    },
+    {
+      "id": "QC-RF-BLK_0002",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0002",
+      "detail": "French bed still energetic in dialogue window (FR -21.0 dBFS vs EN -22.1 dBFS, delta -1.1 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 13.88
+    },
+    {
+      "id": "QC-XF-BLK_0001-BLK_0002",
+      "category": "abrupt_crossfade",
+      "severity": "medium",
+      "block_id": "BLK_0002",
+      "detail": "Picture gap only 0 ms between BLK_0001 and BLK_0002; hard cut / no crossfade.",
+      "timecode_s": 13.88
+    },
+    {
+      "id": "QC-RF-BLK_0003",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0003",
+      "detail": "French bed still energetic in dialogue window (FR -20.3 dBFS vs EN -20.6 dBFS, delta -0.3 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 20.64
+    },
+    {
+      "id": "QC-XF-BLK_0002-BLK_0003",
+      "category": "abrupt_crossfade",
+      "severity": "medium",
+      "block_id": "BLK_0003",
+      "detail": "Picture gap only 0 ms between BLK_0002 and BLK_0003; hard cut / no crossfade.",
+      "timecode_s": 20.64
+    },
+    {
+      "id": "QC-RF-BLK_0004",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0004",
+      "detail": "French bed still energetic in dialogue window (FR -21.6 dBFS vs EN -22.0 dBFS, delta -0.4 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 30.52
+    },
+    {
+      "id": "QC-RF-BLK_0005",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0005",
+      "detail": "French bed still energetic in dialogue window (FR -21.6 dBFS vs EN -23.3 dBFS, delta -1.7 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 39.66
+    },
+    {
+      "id": "QC-RF-BLK_0006",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0006",
+      "detail": "French bed still energetic in dialogue window (FR -19.6 dBFS vs EN -22.0 dBFS, delta -2.5 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 47.94
+    },
+    {
+      "id": "QC-RF-BLK_0007",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0007",
+      "detail": "French bed still energetic in dialogue window (FR -19.3 dBFS vs EN -20.7 dBFS, delta -1.4 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 51.02
+    },
+    {
+      "id": "QC-RF-BLK_0008",
+      "category": "residual_french",
+      "severity": "high",
+      "block_id": "BLK_0008",
+      "detail": "French bed still energetic in dialogue window (FR -20.9 dBFS vs EN -22.9 dBFS, delta -2.0 dB). Expected under U1 alternate-track (dual-language); not a separation claim.",
+      "timecode_s": 57.06
+    },
+    {
+      "id": "QC-SP-BLK_0008",
+      "category": "cumulative_timing_drift",
+      "severity": "medium",
+      "block_id": "BLK_0008",
+      "detail": "Fitted EN end spills 123 ms past FR window end (no silent truncation; overflow residual retained).",
+      "timecode_s": 59.74
+    },
+    {
+      "id": "QC-DRIFT-SUM",
+      "category": "cumulative_timing_drift",
+      "severity": "medium",
+      "block_id": null,
+      "detail": "Sum of per-block residual_vs_available = -3344 ms (warn threshold 200 ms).",
+      "timecode_s": null
+    },
+    {
+      "id": "QC-SYS-NOTE",
+      "category": "system_context",
+      "severity": "info",
+      "block_id": null,
+      "detail": "Picture-locked QC on proxy alternate-track assembly (~60s). Residual French under EN is consistent with AVL-12 (not clean bed replace). Monitor mix present: True.",
+      "timecode_s": null
+    }
+  ],
+  "note": "System-only QC: issues that appear after assembly to picture. Isolated clip review is insufficient for drift/gain/crossfade/collision."
+}

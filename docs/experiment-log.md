@@ -46,3 +46,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-12-16 | S6 | AVL-38 | Evidence Gate Timing pack + U3 status | Pass: timing pack indexed; >25% compression rule locked; U3 partially resolved confirmed. Owner: Daphne. |
 | 2025-01-13 | S7 | AVL-39 | Triage and fix bugs from S6 timing work | Complete: compression fields, cap-lock fail-closed, assembly readiness gate; Bugs listed. Owner: Emil. |
 | 2025-01-14 | S7 | AVL-40 | Assemble EN alternate track over FR mix | Complete (proxy ~60s): dual-audio MP4; EN@44.1kHz + FR bed@16kHz; Leo ~17:17 deferred. Owner: Emmanuel. |
+| 2025-01-15 | S7 | AVL-41 | System-only QC drift/gain/crossfades/residual FR | Complete: 12 findings logged (residual FR×8 expected; spill; abrupt joins); no voice/collision/gain-jump fails. Owner: Emilie. |

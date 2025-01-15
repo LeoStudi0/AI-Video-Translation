@@ -41,8 +41,10 @@ REQUIRED = [
     ROOT / "docs" / "s6" / "timing-pack-index.json",
     ROOT / "docs" / "s7" / "s6-timing-bug-triage.md",
     ROOT / "docs" / "s7" / "alternate-track-assembly.md",
+    ROOT / "docs" / "s7" / "system-qc-assembly.md",
     ROOT / "corpus" / "tts" / "TIMING_COMPRESSION_RULE.md",
     ROOT / "corpus" / "assembly" / "alternate_track_assembly_2025-01-14.json",
+    ROOT / "corpus" / "assembly" / "system_qc_2025-01-15.json",
     ROOT / "corpus" / "tts" / "voice_profiles_2024-11-21.json",
     ROOT / "corpus" / "tts" / "speaker_voice_map_2024-11-21.json",
     ROOT / "corpus" / "tts" / "voice_lookup_2024-11-21.json",
@@ -73,6 +75,7 @@ REQUIRED = [
     ROOT / "scripts" / "check_timing_pack.py",
     ROOT / "scripts" / "check_assembly_ready.py",
     ROOT / "scripts" / "assemble_alternate_track.py",
+    ROOT / "scripts" / "system_qc_assembly.py",
     ROOT / "scripts" / "env_loader.py",
     ROOT / "scripts" / "check_tts_gate.py",
 ]
@@ -99,6 +102,7 @@ OPTIONAL = [
     ROOT / "corpus" / "tts" / "block_rate_log_264_latest.json",
     ROOT / "corpus" / "tts" / "accepted_overflow_13_latest.json",
     ROOT / "corpus" / "assembly" / "alternate_track_assembly_latest.json",
+    ROOT / "corpus" / "assembly" / "system_qc_latest.json",
     ROOT / "corpus" / "speaker_table" / "speaker_table_270_latest.json",
 ]
 
