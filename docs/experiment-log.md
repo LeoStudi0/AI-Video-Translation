@@ -47,3 +47,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-01-13 | S7 | AVL-39 | Triage and fix bugs from S6 timing work | Complete: compression fields, cap-lock fail-closed, assembly readiness gate; Bugs listed. Owner: Emil. |
 | 2025-01-14 | S7 | AVL-40 | Assemble EN alternate track over FR mix | Complete (proxy ~60s): dual-audio MP4; EN@44.1kHz + FR bed@16kHz; Leo ~17:17 deferred. Owner: Emmanuel. |
 | 2025-01-15 | S7 | AVL-41 | System-only QC drift/gain/crossfades/residual FR | Complete: 12 findings logged (residual FR×8 expected; spill; abrupt joins); no voice/collision/gain-jump fails. Owner: Emilie. |
+| 2025-01-16 | S7 | AVL-42 | Freeze Advancements 1–3 knowledge statements | Frozen: A1 separation limits; A2 corpus/validation; A3 adaptive timing bounds (incl. negatives); no labour-savings claims. Owner: Olivier. |

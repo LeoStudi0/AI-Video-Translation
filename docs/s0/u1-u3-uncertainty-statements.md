@@ -58,6 +58,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 
 **S6 confirmation (AVL-38, 2024-12-16):** Evidence Gate Timing pack `timing_pack_proxy_2024-12-16` indexed (Daphne). General rule locked: **>25% required compression makes rate adaptation unreliable**. Automatic rate remains ≤1.25x; **251 within tolerance / 13 accepted overflow** logged with **no silent truncation**. U3 remains **partially** resolved: proxy path demonstrated; Leo zero-residual end-to-end fit still open.
 
+**S7 freeze (AVL-42, 2025-01-16):** Technical Direction (Olivier) froze transferable **Advancements 1–3** knowledge statements (separation limits, corpus/validation method, adaptive timing bounds), including negative findings and **excluding labour-savings claims**. See `docs/s7/advancements-1-3-knowledge-freeze.md`. Working statuses unchanged: U1 Open / U2 Partial / U3 Partial.
+
 ---
 
 ## Prioritization
