@@ -60,11 +60,15 @@ Write and agree the three technological uncertainties. Confirm character generat
 
 **S7 freeze (AVL-42, 2025-01-16):** Technical Direction (Olivier) froze transferable **Advancements 1–3** knowledge statements (separation limits, corpus/validation method, adaptive timing bounds), including negative findings and **excluding labour-savings claims**. See `docs/s7/advancements-1-3-knowledge-freeze.md`. Working statuses unchanged: U1 Open / U2 Partial / U3 Partial.
 
+**S7 uncertainty board (AVL-43, 2025-01-17):** Period status recorded: **U1 Open**; **U2 Partially resolved**; **U3 Partially resolved**. Next hypotheses noted for **S9** (U1) and **S10** (U2/U3). See `docs/s7/uncertainty-board-period-status.md`.
+
 ---
 
 ## Prioritization
 
 **U1 → U2 → U3 → system integration → evidence pack**
+
+**Continuity (after S7 board):** S9 → U1 hypotheses; S10 → U2/U3 hypotheses (board AVL-43).
 
 ## Technical Direction acceptance
 
@@ -80,4 +84,5 @@ YouTrack: Comment `Accepted: U1-U3 as in docs/s0/u1-u3-uncertainty-statements.md
 | Artifact | Path |
 |----------|------|
 | This statement | `docs/s0/u1-u3-uncertainty-statements.md` |
-| Related | AVL-1, AVL-2 |
+| Period board (S7) | `docs/s7/uncertainty-board-period-status.md` |
+| Related | AVL-1, AVL-2, AVL-43 |

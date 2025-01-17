@@ -1,0 +1,86 @@
+{
+  "board_id": "uncertainty_board_2025-01-17",
+  "youtrack": "AVL-43",
+  "sprint": "S7",
+  "date_recorded": "2025-01-17",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "status": "recorded",
+  "document": "docs/s7/uncertainty-board-period-status.md",
+  "period_status": {
+    "U1": {
+      "label": "Open",
+      "delivery_path": "english_alternate_track_over_original_french_mix",
+      "next_sprint": "S9",
+      "next_sprint_name": "U1 Continuity",
+      "next_sprint_dates": ["2025-03-10", "2025-03-21"]
+    },
+    "U2": {
+      "label": "Partially resolved",
+      "delivery_path": "hitl_corpus_approved_pack_before_bulk_tts",
+      "next_sprint": "S10",
+      "next_sprint_name": "U2 U3 Continuity",
+      "next_sprint_dates": ["2025-04-07", "2025-04-18"]
+    },
+    "U3": {
+      "label": "Partially resolved",
+      "delivery_path": "adaptive_rate_le_1_25_overflow_flagged_no_silent_truncation",
+      "next_sprint": "S10",
+      "next_sprint_name": "U2 U3 Continuity",
+      "next_sprint_dates": ["2025-04-07", "2025-04-18"]
+    },
+    "character_generation": "out_of_scope"
+  },
+  "next_hypotheses": {
+    "S9": [
+      {
+        "id": "H-U1-S9-01",
+        "maps_to": "U1",
+        "summary": "Stereo/multichannel/stem-available material may preserve usable bed vs mono baseline"
+      },
+      {
+        "id": "H-U1-S9-02",
+        "maps_to": "U1",
+        "summary": "Re-run best prior + new configs; measure bed preservation vs residual French"
+      },
+      {
+        "id": "H-U1-S9-03",
+        "maps_to": "U1",
+        "summary": "Update decision Open/Partial for new material class without rewriting mono gate"
+      }
+    ],
+    "S10": [
+      {
+        "id": "H-U2-S10-01",
+        "maps_to": "U2",
+        "summary": "Speaker embeddings / dialect prompts vs validated corpus (HITL retained)"
+      },
+      {
+        "id": "H-U3-S10-01",
+        "maps_to": "U3",
+        "summary": "Length-constrained translation from window budgets"
+      },
+      {
+        "id": "H-U3-S10-02",
+        "maps_to": "U3",
+        "summary": "Duration-aware TTS on S6 13-overflow class"
+      },
+      {
+        "id": "H-U3-S10-03",
+        "maps_to": "U3",
+        "summary": "Retain 1.0–1.25x unless new listening study revises"
+      }
+    ]
+  },
+  "forbidden": [
+    "close_u1_u2_u3_on_this_board_alone",
+    "rewrite_avl12_mono_gate",
+    "labour_savings_claims"
+  ],
+  "related": {
+    "advancements_freeze": "AVL-42",
+    "u1_decision": "AVL-12",
+    "corpus_gate": "AVL-26",
+    "timing_gate": "AVL-38"
+  }
+}
