@@ -49,3 +49,8 @@ python scripts/assemble_alternate_track.py
 ## Placement (proxy)
 
 8 measured blocks placed; **BLK_0007 / BLK_0008** overflow at 1.25x with residual retained (not truncated).
+
+## Archive (AVL-44)
+
+Full reproducibility package (timeline, block lineage, mix notes, QC checklist):  
+`docs/s7/assembly-lineage-qc-archive.md` · `corpus/assembly/assembly_lineage_qc_package_2025-01-20.json`

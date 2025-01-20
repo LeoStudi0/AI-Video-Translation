@@ -49,3 +49,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-01-15 | S7 | AVL-41 | System-only QC drift/gain/crossfades/residual FR | Complete: 12 findings logged (residual FR×8 expected; spill; abrupt joins); no voice/collision/gain-jump fails. Owner: Emilie. |
 | 2025-01-16 | S7 | AVL-42 | Freeze Advancements 1–3 knowledge statements | Frozen: A1 separation limits; A2 corpus/validation; A3 adaptive timing bounds (incl. negatives); no labour-savings claims. Owner: Olivier. |
 | 2025-01-17 | S7 | AVL-43 | Update uncertainty board U1 Open U2 U3 Partial | Period status: U1 Open; U2/U3 Partially resolved; S9/S10 next hypotheses noted. Owner: Olivier. |
+| 2025-01-20 | S7 | AVL-44 | Archive assembly lineage QC package | Archived: timeline/project, block lineage, mix notes, QC checklist; package `assembly_lineage_qc_package_2025-01-20` reproducible. Owner: Emmanuel. |

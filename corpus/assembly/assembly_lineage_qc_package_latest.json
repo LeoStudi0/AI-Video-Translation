@@ -1,0 +1,291 @@
+{
+  "package_id": "assembly_lineage_qc_package_2025-01-20",
+  "ticket": "AVL-44",
+  "sprint": "S7",
+  "date_recorded": "2025-01-20",
+  "owner": "Emmanuel Campeau",
+  "gitea_user": "emmanuel-leo-studio",
+  "status": "archived",
+  "purpose": "Make alternate-track deliverable reproducible from stored artifacts",
+  "scope": "proxy_practice",
+  "delivery_architecture": "english_alternate_track_over_french_mix",
+  "u1_decision": "docs/s2/u1-decision-alternate-track.md",
+  "document": "docs/s7/assembly-lineage-qc-archive.md",
+  "mix_notes": "docs/s7/assembly-mix-notes.md",
+  "qc_checklist": "docs/s7/assembly-qc-checklist-results.md",
+  "timeline_project": {
+    "source_video": "assets/source/proxy_fr_youtube_short_story.mp4",
+    "proxy_duration_s": 60.057,
+    "leo_target_duration_s": 1037,
+    "leo_target_timecode": "00:17:17",
+    "assembly_ticket": "AVL-40",
+    "assembly_date": "2025-01-14",
+    "qc_ticket": "AVL-41",
+    "qc_date": "2025-01-15",
+    "picture_locked": true,
+    "sample_rates": {
+      "english_tts_and_en_track_hz": 44100,
+      "french_bed_hz": 16000,
+      "note": "EN alternate exported at 44.1 kHz. French bed resampled to 16 kHz to match Leo source-limited bed. Proxy source file is natively 44.1 kHz AAC."
+    },
+    "silent_truncation": false,
+    "blocks_placed": 8,
+    "overflow_blocks_placed": 2
+  },
+  "upstream_inputs": {
+    "approved_corpus_pack": "corpus_pack_proxy_2024-10-30",
+    "timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
+    "tts_clips_lineage": "corpus/tts/clips_lineage_264_2024-11-22.json",
+    "adaptive_rates": "corpus/tts/adaptive_rates_latest.json",
+    "block_rate_log": "corpus/tts/block_rate_log_264_latest.json",
+    "rate_cap_lock": "corpus/tts/rate_cap_lock_latest.json",
+    "compression_rule": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+    "accepted_overflow_13": "corpus/tts/accepted_overflow_13_latest.json",
+    "voice_map": "corpus/tts/voice_map_latest.json"
+  },
+  "exports": {
+    "deliverable_dual_audio_mp4": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+    "en_alternate_wav_44100": "assets/s7/assembly/alternate_track_2025-01-14/en_alternate_44100.wav",
+    "en_alternate_mp3_44100": "assets/s7/assembly/alternate_track_2025-01-14/en_alternate_44100.mp3",
+    "fr_bed_wav_16000": "assets/s7/assembly/alternate_track_2025-01-14/fr_bed_16000.wav",
+    "monitor_mix_mp3_44100": "assets/s7/assembly/alternate_track_2025-01-14/proxy_monitor_fr_en_mix_44100_2025-01-14.mp3"
+  },
+  "assembly_report": "corpus/assembly/alternate_track_assembly_2025-01-14.json",
+  "system_qc_report": "corpus/assembly/system_qc_2025-01-15.json",
+  "system_qc_findings_csv": "corpus/assembly/system_qc_findings_2025-01-15.csv",
+  "block_lineage_csv": "corpus/assembly/block_lineage_2025-01-20.csv",
+  "scripts": {
+    "assembly_ready": "scripts/check_assembly_ready.py",
+    "assemble": "scripts/assemble_alternate_track.py",
+    "system_qc": "scripts/system_qc_assembly.py",
+    "archive_this_package": "scripts/archive_assembly_lineage_qc.py",
+    "verify_package": "scripts/check_assembly_package.py"
+  },
+  "rebuild_order": [
+    "python scripts/check_assembly_ready.py",
+    "python scripts/assemble_alternate_track.py",
+    "python scripts/system_qc_assembly.py",
+    "python scripts/archive_assembly_lineage_qc.py",
+    "python scripts/check_assembly_package.py"
+  ],
+  "qc_checklist_summary": {
+    "thresholds": {
+      "gap_abrupt_ms": 80,
+      "gain_jump_db": 6.0,
+      "drift_warn_ms": 200,
+      "spill_warn_ms": 50
+    },
+    "summary": {
+      "blocks_reviewed": 8,
+      "findings_total": 12,
+      "by_category": {
+        "residual_french": 8,
+        "abrupt_crossfade": 2,
+        "cumulative_timing_drift": 2,
+        "system_context": 1
+      },
+      "cumulative_residual_ms": -3344.0,
+      "high_severity": 8,
+      "medium_severity": 4
+    },
+    "pass_fail": {
+      "residual_french": {
+        "count": 8,
+        "result": "expected_under_alternate_track",
+        "blocks_assembly": false
+      },
+      "abrupt_crossfade": {
+        "count": 2,
+        "result": "logged_not_silently_fixed",
+        "blocks_assembly": false
+      },
+      "cumulative_timing_drift": {
+        "count": 2,
+        "result": "logged_overflow_spill_retained",
+        "blocks_assembly": false
+      },
+      "gain_jump": {
+        "count": 0,
+        "result": "pass",
+        "blocks_assembly": false
+      },
+      "wrong_voice_assignment": {
+        "count": 0,
+        "result": "pass",
+        "blocks_assembly": false
+      },
+      "adjacent_block_collision": {
+        "count": 0,
+        "result": "pass",
+        "blocks_assembly": false
+      }
+    }
+  },
+  "mix_notes_summary": {
+    "en_track_hz": 44100,
+    "fr_bed_hz": 16000,
+    "monitor_mix_hz": 44100,
+    "monitor_fr_volume": 0.7,
+    "monitor_en_gain_db_default": 0.0,
+    "crossfade_on_deliverable": false,
+    "placement_rule": "adelay to FR picture start_s; atempo from rate_applied; no silent truncation",
+    "overflow_policy": "place at max 1.25x; retain residual; flag overflow"
+  },
+  "block_lineage": [
+    {
+      "block_id": "BLK_0001",
+      "picture_start_s": 4.22,
+      "picture_end_s": 13.88,
+      "delay_ms": 4220,
+      "rate_applied": 1.01407,
+      "rate_path": "adaptive_in_band",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0001_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0001_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 13.687,
+      "spill_vs_window_ms": -193.2,
+      "en_rms_db": -20.95,
+      "fr_rms_db_in_window": -21.61,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0002",
+      "picture_start_s": 13.88,
+      "picture_end_s": 20.64,
+      "delay_ms": 13880,
+      "rate_applied": 1.0,
+      "rate_path": "underfill_hold_1x",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0002_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0002_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 20.288,
+      "spill_vs_window_ms": -352.0,
+      "en_rms_db": -22.09,
+      "fr_rms_db_in_window": -21.03,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0003",
+      "picture_start_s": 20.64,
+      "picture_end_s": 30.36,
+      "delay_ms": 20640,
+      "rate_applied": 1.0,
+      "rate_path": "underfill_hold_1x",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0003_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0003_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 29.712,
+      "spill_vs_window_ms": -648.0,
+      "en_rms_db": -20.58,
+      "fr_rms_db_in_window": -20.3,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0004",
+      "picture_start_s": 30.52,
+      "picture_end_s": 38.56,
+      "delay_ms": 30520,
+      "rate_applied": 1.0,
+      "rate_path": "underfill_hold_1x",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0004_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0004_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 37.624,
+      "spill_vs_window_ms": -936.0,
+      "en_rms_db": -22.0,
+      "fr_rms_db_in_window": -21.58,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0005",
+      "picture_start_s": 39.66,
+      "picture_end_s": 46.92,
+      "delay_ms": 39660,
+      "rate_applied": 1.0,
+      "rate_path": "underfill_hold_1x",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0005_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0005_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 44.652,
+      "spill_vs_window_ms": -2268.0,
+      "en_rms_db": -23.35,
+      "fr_rms_db_in_window": -21.61,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0006",
+      "picture_start_s": 47.94,
+      "picture_end_s": 50.46,
+      "delay_ms": 47940,
+      "rate_applied": 1.000972,
+      "rate_path": "adaptive_in_band",
+      "overflow_flag": false,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0006_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0006_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 50.41,
+      "spill_vs_window_ms": -50.4,
+      "en_rms_db": -22.03,
+      "fr_rms_db_in_window": -19.56,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0007",
+      "picture_start_s": 51.02,
+      "picture_end_s": 56.32,
+      "delay_ms": 51020,
+      "rate_applied": 1.25,
+      "rate_path": "overflow_fallback",
+      "overflow_flag": true,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0007_adapted.wav",
+      "speaker_id": "SPEAKER_01",
+      "voice_profile": "MALE",
+      "fitted_end_s": 56.262,
+      "spill_vs_window_ms": -58.4,
+      "en_rms_db": -20.67,
+      "fr_rms_db_in_window": -19.31,
+      "voice_assignment_ok": true
+    },
+    {
+      "block_id": "BLK_0008",
+      "picture_start_s": 57.06,
+      "picture_end_s": 59.74,
+      "delay_ms": 57060,
+      "rate_applied": 1.25,
+      "rate_path": "overflow_fallback",
+      "overflow_flag": true,
+      "silent_truncation": false,
+      "source_clip": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3",
+      "adapted_work": "assets/s7/assembly/alternate_track_2025-01-14/_work/BLK_0008_adapted.wav",
+      "speaker_id": "SPEAKER_00",
+      "voice_profile": "MALE",
+      "fitted_end_s": 59.863,
+      "spill_vs_window_ms": 123.2,
+      "en_rms_db": -22.93,
+      "fr_rms_db_in_window": -20.9,
+      "voice_assignment_ok": true
+    }
+  ],
+  "reproducible_from_stored_artifacts": true,
+  "leo_master_claim": false,
+  "note": "Proxy ~60s alternate-track package. Leo ~17:17 deferred. Large media may be gitignored; paths are evidence locations."
+}

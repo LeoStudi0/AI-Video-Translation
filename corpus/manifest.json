@@ -95,5 +95,9 @@
   "selected_alternate_track_mp4": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
   "assembly_en_sample_rate_hz": 44100,
   "assembly_fr_bed_sample_rate_hz": 16000,
-  "selected_system_qc": "corpus/assembly/system_qc_2025-01-15.json"
+  "selected_system_qc": "corpus/assembly/system_qc_2025-01-15.json",
+  "selected_assembly_lineage_qc_package": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json",
+  "selected_assembly_lineage_qc_package_id": "assembly_lineage_qc_package_2025-01-20",
+  "assembly_package_archived": true,
+  "assembly_package_date": "2025-01-20"
 }
