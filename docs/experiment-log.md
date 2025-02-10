@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -50,3 +50,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-01-16 | S7 | AVL-42 | Freeze Advancements 1–3 knowledge statements | Frozen: A1 separation limits; A2 corpus/validation; A3 adaptive timing bounds (incl. negatives); no labour-savings claims. Owner: Olivier. |
 | 2025-01-17 | S7 | AVL-43 | Update uncertainty board U1 Open U2 U3 Partial | Period status: U1 Open; U2/U3 Partially resolved; S9/S10 next hypotheses noted. Owner: Olivier. |
 | 2025-01-20 | S7 | AVL-44 | Archive assembly lineage QC package | Archived: timeline/project, block lineage, mix notes, QC checklist; package `assembly_lineage_qc_package_2025-01-20` reproducible. Owner: Emmanuel. |
+| 2025-02-10 | S8 | AVL-45 | Triage and fix bugs from S7 assembly work | Complete: voice-map pointer, placed lineage, mux/canvas truncation, evidence gate; Bugs listed (ASM-01..07). Owner: Emmanuel. |

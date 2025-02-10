@@ -54,3 +54,8 @@ python scripts/assemble_alternate_track.py
 
 Full reproducibility package (timeline, block lineage, mix notes, QC checklist):  
 `docs/s7/assembly-lineage-qc-archive.md` · `corpus/assembly/assembly_lineage_qc_package_2025-01-20.json`
+
+## S8 triage (AVL-45)
+
+Blockers fixed before evidence freeze: voice-map package pointer, placed lineage fields, EN canvas / mux policy, `check_evidence_ready.py`.  
+See `docs/s8/s7-assembly-bug-triage.md`.

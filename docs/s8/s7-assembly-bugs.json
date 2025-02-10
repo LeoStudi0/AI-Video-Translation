@@ -1,0 +1,63 @@
+{
+  "ticket": "AVL-45",
+  "sprint": "S8",
+  "date_recorded": "2025-02-10",
+  "owner": "Emmanuel Campeau",
+  "gitea_user": "emmanuel-leo-studio",
+  "document": "docs/s8/s7-assembly-bug-triage.md",
+  "bugs": [
+    {
+      "id": "BUG-ASM-01",
+      "title": "[ASM] Assembly package voice_map path pointed to missing file",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-02",
+      "title": "[ASM] Assembly placed rows missing speaker/residual lineage fields",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-03",
+      "title": "[ASM] Dual-audio mux -shortest + picture-length EN canvas risked program-end truncation",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-04",
+      "title": "[ASM] No evidence-pack readiness gate for hard QC failures",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-05",
+      "title": "[ASM] Abrupt hard joins on near-zero picture gaps (no crossfade)",
+      "severity": "medium",
+      "state": "deferred",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-06",
+      "title": "[ASM] Overflow residual spill past FR window retained (BLK_0007/0008)",
+      "severity": "accepted",
+      "state": "accepted",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-ASM-07",
+      "title": "[ASM] Residual French under EN windows (alternate-track expected)",
+      "severity": "architectural",
+      "state": "not_a_defect",
+      "youtrack_type": "Bug"
+    }
+  ],
+  "gates": {
+    "check_evidence_ready": "scripts/check_evidence_ready.py",
+    "status": "pass"
+  }
+}

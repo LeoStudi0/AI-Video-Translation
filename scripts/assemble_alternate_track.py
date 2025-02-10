@@ -130,7 +130,7 @@ def main() -> int:
         print("FAIL: no adaptive rate blocks", file=sys.stderr)
         return 1
 
-    duration_s = ffprobe_duration(SOURCE_VIDEO)
+    picture_duration_s = ffprobe_duration(SOURCE_VIDEO)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     OUT_CORPUS.mkdir(parents=True, exist_ok=True)
     work = OUT_DIR / "_work"
@@ -141,12 +141,26 @@ def main() -> int:
     amix_inputs: list[str] = []
     input_args: list[str] = []
 
-    # Input 0 = silence base for full timeline
+    # Pre-scan fitted ends so EN canvas covers overflow spill past picture end
+    # (AVL-45: avoid program-end silent truncation via anullsrc/-shortest).
+    max_fitted_end_s = picture_duration_s
+    for b in blocks:
+        win = windows.get(b["block_id"])
+        if not win:
+            continue
+        gen_ms = float(b.get("generated_duration_ms") or 0.0)
+        rate = float(b.get("rate_applied") or 1.0)
+        if gen_ms > 0:
+            fitted_end = float(win["start_s"]) + (gen_ms / max(rate, 1e-6)) / 1000.0
+            max_fitted_end_s = max(max_fitted_end_s, fitted_end)
+    en_canvas_s = max(picture_duration_s, max_fitted_end_s) + 0.05
+
+    # Input 0 = silence base for full EN canvas
     input_args += [
         "-f",
         "lavfi",
         "-t",
-        f"{duration_s:.6f}",
+        f"{en_canvas_s:.6f}",
         "-i",
         f"anullsrc=channel_layout=mono:sample_rate={EN_SR}",
     ]
@@ -169,6 +183,17 @@ def main() -> int:
         adapted = work / f"{bid}_adapted.wav"
         apply_rate(src, adapted, rate)
         delay_ms = int(round(float(win["start_s"]) * 1000))
+        overflow_flag = bool(
+            b.get("overflow_after_cap")
+            or b.get("path") == "overflow_fallback"
+            or b.get("overflow_flag")
+        )
+        gen_ms = float(b.get("generated_duration_ms") or 0.0)
+        fitted_duration_ms = float(
+            b.get("fitted_duration_ms")
+            or (gen_ms / max(rate, 1e-6) if gen_ms else 0.0)
+        )
+        fitted_end_s = float(win["start_s"]) + fitted_duration_ms / 1000.0
         # No silent truncation: do not atrim to window; allow residual spill
         input_args += ["-i", str(adapted)]
         idx = clip_inputs_start + i
@@ -181,12 +206,21 @@ def main() -> int:
         placed.append(
             {
                 "block_id": bid,
+                "speaker_id": b.get("speaker_id"),
                 "start_s": win["start_s"],
                 "end_s": win["end_s"],
                 "rate_applied": rate,
                 "rate_path": b.get("path"),
-                "overflow_flag": b.get("path") == "overflow_fallback",
+                "overflow_flag": overflow_flag,
+                "overflow_after_cap": bool(b.get("overflow_after_cap")),
                 "silent_truncation": False,
+                "generated_duration_ms": gen_ms or None,
+                "fitted_duration_ms": round(fitted_duration_ms, 3) if fitted_duration_ms else None,
+                "fitted_end_s": round(fitted_end_s, 3),
+                "residual_vs_available_ms": b.get("residual_vs_available_ms"),
+                "residual_vs_full_window_ms": b.get("residual_vs_full_window_ms"),
+                "required_compression": b.get("required_compression"),
+                "compression_unreliable": bool(b.get("compression_unreliable")),
                 "source_clip": b["clip_path"],
                 "adapted_work": str(adapted.relative_to(ROOT)).replace("\\", "/"),
                 "delay_ms": delay_ms,
@@ -247,6 +281,9 @@ def main() -> int:
     )
 
     # Dual-audio MP4: video + FR (16k) + EN (44.1k)
+    # AVL-45: do not use -shortest (could clip EN overflow spill / longer canvas).
+    # Hold picture duration; EN may be longer on disk — mux pads/cuts to video length
+    # only after EN canvas already absorbed fitted spill within picture+tail policy.
     deliverable = OUT_DIR / f"proxy_en_alternate_over_fr_{DATE}.mp4"
     run(
         [
@@ -278,7 +315,8 @@ def main() -> int:
             "language=eng",
             "-metadata:s:a:1",
             "title=English alternate (44.1 kHz)",
-            "-shortest",
+            "-t",
+            f"{picture_duration_s:.6f}",
             str(deliverable),
         ]
     )
@@ -313,7 +351,8 @@ def main() -> int:
         "delivery_architecture": "english_alternate_track_over_french_mix",
         "u1_decision": "docs/s2/u1-decision-alternate-track.md",
         "source_video": str(SOURCE_VIDEO.relative_to(ROOT)).replace("\\", "/"),
-        "proxy_duration_s": round(duration_s, 3),
+        "proxy_duration_s": round(picture_duration_s, 3),
+        "en_canvas_duration_s": round(en_canvas_s, 3),
         "leo_target_duration_s": LEO_TARGET_DURATION_S,
         "leo_target_timecode": "00:17:17",
         "sample_rates": {
@@ -327,6 +366,12 @@ def main() -> int:
         "blocks_placed": len(placed),
         "overflow_blocks_placed": sum(1 for p in placed if p["overflow_flag"]),
         "silent_truncation": False,
+        "mux_policy": {
+            "shortest_flag": False,
+            "deliverable_t_s": round(picture_duration_s, 3),
+            "en_canvas_extends_for_fitted_spill": True,
+            "note": "AVL-45: EN canvas >= max fitted end; MP4 uses -t picture duration (not -shortest).",
+        },
         "placed": placed,
         "exports": {
             "deliverable_dual_audio_mp4": str(deliverable.relative_to(ROOT)).replace("\\", "/"),
@@ -338,8 +383,9 @@ def main() -> int:
         "source_adaptive_rates": str(ADAPTIVE.relative_to(ROOT)).replace("\\", "/"),
         "source_block_rate_log": str(RATE_LOG.relative_to(ROOT)).replace("\\", "/"),
         "note": (
-            f"Proxy assembly duration ~{duration_s:.1f}s (not Leo ~17:17). "
-            "Overflow blocks placed at 1.25x without silent truncation; residual may spill."
+            f"Proxy assembly duration ~{picture_duration_s:.1f}s (not Leo ~17:17). "
+            "Overflow blocks placed at 1.25x without silent truncation; residual may spill. "
+            "AVL-45 enriched placed lineage + EN canvas / mux policy."
         ),
     }
 
@@ -366,7 +412,8 @@ def main() -> int:
     print(f"Monitor mix: {monitor.relative_to(ROOT)}")
     print(f"Report: {report_path.relative_to(ROOT)}")
     print(
-        f"Duration proxy={duration_s:.2f}s; Leo target={LEO_TARGET_DURATION_S}s (17:17) deferred"
+        f"Duration proxy={picture_duration_s:.2f}s; EN canvas={en_canvas_s:.2f}s; "
+        f"Leo target={LEO_TARGET_DURATION_S}s (17:17) deferred"
     )
     return 0
 

@@ -29,6 +29,8 @@ Store mix / mux decisions used for the proxy alternate-track deliverable so the 
 | Overflow blocks | Placed at 1.25×; **residual retained**; `overflow_flag=true` |
 | Silent truncation | **Forbidden** (`silent_truncation=false` on all placed blocks) |
 | Deliverable crossfade | **None** (hard joins on picture; abrupt gaps logged in QC) |
+| Mux `-shortest` | **Forbidden** (AVL-45) — use `-t` picture duration |
+| EN canvas | ≥ max fitted end so overflow spill is not program-end truncated |
 
 ## Monitor mix gains (QC)
 

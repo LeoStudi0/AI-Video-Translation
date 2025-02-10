@@ -78,7 +78,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-37 block rate log 13 overflow](docs/s6/block-rate-log-13-overflow.md) — 2024-12-13 (Emil)
 - [AVL-38 Timing pack evidence gate + U3](docs/s6/timing-pack-evidence-gate.md) — 2024-12-16 (Daphne)
 
-## Sprint 7 (in progress — local)
+## Sprint 7 (complete — local)
 
 - [AVL-39 S6 timing bug triage](docs/s7/s6-timing-bug-triage.md) — 2025-01-13 (Emil)
 - [AVL-40 EN alternate track assembly](docs/s7/alternate-track-assembly.md) — 2025-01-14 (Emmanuel)
@@ -86,3 +86,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-42 Advancements 1–3 knowledge freeze](docs/s7/advancements-1-3-knowledge-freeze.md) — 2025-01-16 (Olivier)
 - [AVL-43 uncertainty board period status](docs/s7/uncertainty-board-period-status.md) — 2025-01-17 (Olivier)
 - [AVL-44 assembly lineage QC archive](docs/s7/assembly-lineage-qc-archive.md) — 2025-01-20 (Emmanuel)
+
+## Sprint 8 (in progress — local)
+
+- [AVL-45 S7 assembly bug triage](docs/s8/s7-assembly-bug-triage.md) — 2025-02-10 (Emmanuel)

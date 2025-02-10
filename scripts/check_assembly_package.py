@@ -38,6 +38,27 @@ def main() -> int:
     ):
         required.append(exports.get(key))
 
+    upstream = pkg.get("upstream_inputs") or {}
+    for key in (
+        "adaptive_rates",
+        "block_rate_log",
+        "rate_cap_lock",
+        "compression_rule",
+        "voice_map",
+        "voice_lookup",
+    ):
+        rel = upstream.get(key)
+        if not rel:
+            errors.append(f"missing upstream_inputs.{key}")
+        else:
+            path = ROOT / rel
+            if not path.exists():
+                errors.append(f"missing upstream {key}: {rel}")
+            if key == "voice_map" and Path(rel).name == "voice_map_latest.json":
+                errors.append(
+                    "upstream voice_map must be speaker_voice_map_latest.json (AVL-45)"
+                )
+
     for rel in required:
         if not rel:
             errors.append(f"missing pointer in package: {rel!r}")
