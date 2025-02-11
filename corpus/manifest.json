@@ -99,5 +99,7 @@
   "selected_assembly_lineage_qc_package": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json",
   "selected_assembly_lineage_qc_package_id": "assembly_lineage_qc_package_2025-01-20",
   "assembly_package_archived": true,
-  "assembly_package_date": "2025-01-20"
+  "assembly_package_date": "2025-01-20",
+  "selected_project_docs_checklist": "corpus/evidence/project_docs_checklist_2025-02-11.json",
+  "selected_project_docs_checklist_id": "project_docs_checklist_2025-02-11"
 }

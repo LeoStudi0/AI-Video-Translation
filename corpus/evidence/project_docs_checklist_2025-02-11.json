@@ -1,0 +1,596 @@
+{
+  "checklist_id": "project_docs_checklist_2025-02-11",
+  "ticket": "AVL-46",
+  "sprint": "S8",
+  "date_recorded": "2025-02-11",
+  "owner": "Daphne Messier",
+  "gitea_user": "daphne-leo-studio",
+  "role": "compliance / records",
+  "document": "docs/s8/project-documentation-checklist.md",
+  "purpose": "Index project documentation checklist: repo, transcripts/SRT, speaker table, rate/overflow log, separation samples, rejected-tool register.",
+  "scope": "proxy_practice_trail_plus_indexed_paths",
+  "sections": [
+    {
+      "section": "repo_project_records",
+      "items": [
+        {
+          "id": "REPO-01",
+          "label": "README",
+          "path": "README.md",
+          "status": "Present",
+          "location": "README.md"
+        },
+        {
+          "id": "REPO-02",
+          "label": "Experiment log",
+          "path": "docs/experiment-log.md",
+          "status": "Present",
+          "location": "docs/experiment-log.md"
+        },
+        {
+          "id": "REPO-03",
+          "label": "Sprint calendar",
+          "path": "docs/sprint-calendar.md",
+          "status": "Present",
+          "location": "docs/sprint-calendar.md"
+        },
+        {
+          "id": "REPO-04",
+          "label": "Corpus manifest",
+          "path": "corpus/manifest.json",
+          "status": "Present",
+          "location": "corpus/manifest.json"
+        },
+        {
+          "id": "REPO-05",
+          "label": "U1–U3 uncertainty statements",
+          "path": "docs/s0/u1-u3-uncertainty-statements.md",
+          "status": "Present",
+          "location": "docs/s0/u1-u3-uncertainty-statements.md"
+        },
+        {
+          "id": "REPO-06",
+          "label": "Uncertainty board (S7)",
+          "path": "docs/s7/uncertainty-board-period-status.md",
+          "status": "Present",
+          "location": "docs/s7/uncertainty-board-period-status.md"
+        },
+        {
+          "id": "REPO-07",
+          "label": "Advancements 1–3 freeze",
+          "path": "docs/s7/advancements-1-3-knowledge-freeze.md",
+          "status": "Present",
+          "location": "docs/s7/advancements-1-3-knowledge-freeze.md"
+        },
+        {
+          "id": "REPO-08",
+          "label": "TTS rule lock",
+          "path": "corpus/TTS_RULE_LOCK.md",
+          "status": "Present",
+          "location": "corpus/TTS_RULE_LOCK.md"
+        },
+        {
+          "id": "REPO-09",
+          "label": "Assembly lineage QC package",
+          "path": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json",
+          "status": "Present",
+          "location": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json"
+        },
+        {
+          "id": "REPO-10",
+          "label": "Evidence readiness gate script",
+          "path": "scripts/check_evidence_ready.py",
+          "status": "Present",
+          "location": "scripts/check_evidence_ready.py"
+        },
+        {
+          "id": "REPO-11",
+          "label": ".env.example (no secrets)",
+          "path": ".env.example",
+          "status": "Present",
+          "location": ".env.example"
+        },
+        {
+          "id": "REPO-12",
+          "label": "Gitea remote recorded in README/experiment log",
+          "path": "docs/experiment-log.md",
+          "status": "Present",
+          "location": "docs/experiment-log.md (Repo: gitea…/leo-studio/ai-video)"
+        }
+      ],
+      "counts": {
+        "total": 12,
+        "present": 12,
+        "missing": 0
+      }
+    },
+    {
+      "section": "transcripts_srt",
+      "items": [
+        {
+          "id": "TX-01",
+          "label": "v1 raw ASR segments",
+          "path": "corpus/v1_raw_asr/segments.json",
+          "status": "Present",
+          "location": "corpus/v1_raw_asr/segments.json"
+        },
+        {
+          "id": "TX-02",
+          "label": "v2 language correction segments",
+          "path": "corpus/v2_language_correction/segments.json",
+          "status": "Present",
+          "location": "corpus/v2_language_correction/segments.json"
+        },
+        {
+          "id": "TX-03",
+          "label": "v3 speaker/split segments",
+          "path": "corpus/v3_speaker_split_correction/segments.json",
+          "status": "Present",
+          "location": "corpus/v3_speaker_split_correction/segments.json"
+        },
+        {
+          "id": "TX-04",
+          "label": "v4 timing/boundary segments",
+          "path": "corpus/v4_timing_boundary_correction/segments.json",
+          "status": "Present",
+          "location": "corpus/v4_timing_boundary_correction/segments.json"
+        },
+        {
+          "id": "TX-05",
+          "label": "v4 timing windows",
+          "path": "corpus/v4_timing_boundary_correction/timing_windows.json",
+          "status": "Present",
+          "location": "corpus/v4_timing_boundary_correction/timing_windows.json"
+        },
+        {
+          "id": "TX-06",
+          "label": "FR SRT v1",
+          "path": "corpus/srt/fr_v1_2024-10-25.srt",
+          "status": "Present",
+          "location": "corpus/srt/fr_v1_2024-10-25.srt"
+        },
+        {
+          "id": "TX-07",
+          "label": "FR SRT v2 (selected)",
+          "path": "corpus/srt/fr_v2_2024-10-25.srt",
+          "status": "Present",
+          "location": "corpus/srt/fr_v2_2024-10-25.srt"
+        },
+        {
+          "id": "TX-08",
+          "label": "EN SRT v1",
+          "path": "corpus/srt/en_v1_2024-11-19.srt",
+          "status": "Present",
+          "location": "corpus/srt/en_v1_2024-11-19.srt"
+        },
+        {
+          "id": "TX-09",
+          "label": "SRT index",
+          "path": "corpus/srt/index.json",
+          "status": "Present",
+          "location": "corpus/srt/index.json"
+        },
+        {
+          "id": "TX-10",
+          "label": "EN script v1",
+          "path": "corpus/en/en_script_v1_2024-11-19.json",
+          "status": "Present",
+          "location": "corpus/en/en_script_v1_2024-11-19.json"
+        },
+        {
+          "id": "TX-11",
+          "label": "EN SRT 269 archive",
+          "path": "corpus/en/en_srt_269_2024-11-19.json",
+          "status": "Present",
+          "location": "corpus/en/en_srt_269_2024-11-19.json"
+        },
+        {
+          "id": "TX-12",
+          "label": "Linguistic EN sign-off",
+          "path": "corpus/en/linguistic_signoff_2024-11-20.json",
+          "status": "Present",
+          "location": "corpus/en/linguistic_signoff_2024-11-20.json"
+        },
+        {
+          "id": "TX-13",
+          "label": "Corpus pack evidence gate",
+          "path": "docs/s4/corpus-pack-evidence-gate.md",
+          "status": "Present",
+          "location": "docs/s4/corpus-pack-evidence-gate.md"
+        },
+        {
+          "id": "TX-14",
+          "label": "Corpus pack index JSON",
+          "path": "docs/s4/corpus-pack-index.json",
+          "status": "Present",
+          "location": "docs/s4/corpus-pack-index.json"
+        },
+        {
+          "id": "TX-15",
+          "label": "Québécois ASR error taxonomy",
+          "path": "docs/s3/quebecois-asr-error-taxonomy.md",
+          "status": "Present",
+          "location": "docs/s3/quebecois-asr-error-taxonomy.md"
+        }
+      ],
+      "counts": {
+        "total": 15,
+        "present": 15,
+        "missing": 0
+      }
+    },
+    {
+      "section": "speaker_table",
+      "items": [
+        {
+          "id": "SPK-01",
+          "label": "Speaker table 270",
+          "path": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+          "status": "Present",
+          "location": "corpus/speaker_table/speaker_table_270_2024-10-28.json"
+        },
+        {
+          "id": "SPK-02",
+          "label": "Speaker table latest pointer",
+          "path": "corpus/speaker_table/speaker_table_270_latest.json",
+          "status": "Present",
+          "location": "corpus/speaker_table/speaker_table_270_latest.json"
+        },
+        {
+          "id": "SPK-03",
+          "label": "Speaker correction notes",
+          "path": "corpus/speaker_table/correction_notes.json",
+          "status": "Present",
+          "location": "corpus/speaker_table/correction_notes.json"
+        },
+        {
+          "id": "SPK-04",
+          "label": "Speaker voice map",
+          "path": "corpus/tts/speaker_voice_map_2024-11-21.json",
+          "status": "Present",
+          "location": "corpus/tts/speaker_voice_map_2024-11-21.json"
+        },
+        {
+          "id": "SPK-05",
+          "label": "Voice lookup",
+          "path": "corpus/tts/voice_lookup_2024-11-21.json",
+          "status": "Present",
+          "location": "corpus/tts/voice_lookup_2024-11-21.json"
+        },
+        {
+          "id": "SPK-06",
+          "label": "Voice profiles",
+          "path": "corpus/tts/voice_profiles_2024-11-21.json",
+          "status": "Present",
+          "location": "corpus/tts/voice_profiles_2024-11-21.json"
+        },
+        {
+          "id": "SPK-07",
+          "label": "Speaker voice mapping doc",
+          "path": "docs/s5/speaker-voice-mapping.md",
+          "status": "Present",
+          "location": "docs/s5/speaker-voice-mapping.md"
+        }
+      ],
+      "counts": {
+        "total": 7,
+        "present": 7,
+        "missing": 0
+      }
+    },
+    {
+      "section": "rate_overflow_log",
+      "items": [
+        {
+          "id": "RATE-01",
+          "label": "Adaptive rates plan",
+          "path": "corpus/tts/adaptive_rates_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/adaptive_rates_latest.json"
+        },
+        {
+          "id": "RATE-02",
+          "label": "Rate cap lock (1.25x)",
+          "path": "corpus/tts/rate_cap_lock_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/rate_cap_lock_latest.json"
+        },
+        {
+          "id": "RATE-03",
+          "label": "Listening grid 1.35",
+          "path": "corpus/tts/listening_grid_1_35_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/listening_grid_1_35_latest.json"
+        },
+        {
+          "id": "RATE-04",
+          "label": "Block rate log 264 (251/13)",
+          "path": "corpus/tts/block_rate_log_264_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/block_rate_log_264_latest.json"
+        },
+        {
+          "id": "RATE-05",
+          "label": "Accepted overflow 13",
+          "path": "corpus/tts/accepted_overflow_13_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/accepted_overflow_13_latest.json"
+        },
+        {
+          "id": "RATE-06",
+          "label": "Initial overflow set",
+          "path": "corpus/tts/initial_overflow_set_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/initial_overflow_set_latest.json"
+        },
+        {
+          "id": "RATE-07",
+          "label": "Timing overflow report",
+          "path": "corpus/tts/timing_overflow_report_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/timing_overflow_report_latest.json"
+        },
+        {
+          "id": "RATE-08",
+          "label": "Overflow fallback tests",
+          "path": "corpus/tts/overflow_fallback_tests_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/overflow_fallback_tests_latest.json"
+        },
+        {
+          "id": "RATE-09",
+          "label": "Timing compression rule",
+          "path": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+          "status": "Present",
+          "location": "corpus/tts/TIMING_COMPRESSION_RULE.md"
+        },
+        {
+          "id": "RATE-10",
+          "label": "Timing pack evidence gate",
+          "path": "docs/s6/timing-pack-evidence-gate.md",
+          "status": "Present",
+          "location": "docs/s6/timing-pack-evidence-gate.md"
+        },
+        {
+          "id": "RATE-11",
+          "label": "Timing pack index JSON",
+          "path": "docs/s6/timing-pack-index.json",
+          "status": "Present",
+          "location": "docs/s6/timing-pack-index.json"
+        },
+        {
+          "id": "RATE-12",
+          "label": "TTS clips lineage 264",
+          "path": "corpus/tts/clips_lineage_264_latest.json",
+          "status": "Present",
+          "location": "corpus/tts/clips_lineage_264_latest.json"
+        },
+        {
+          "id": "RATE-13",
+          "label": "Block rate log CSV (if present)",
+          "path": "corpus/tts/block_rate_log_264_2024-12-13.csv",
+          "status": "Present",
+          "location": "corpus/tts/block_rate_log_264_2024-12-13.csv"
+        }
+      ],
+      "counts": {
+        "total": 13,
+        "present": 13,
+        "missing": 0
+      }
+    },
+    {
+      "section": "separation_samples",
+      "items": [
+        {
+          "id": "SEP-01",
+          "label": "Source proxy video",
+          "path": "assets/source/proxy_fr_youtube_short_story.mp4",
+          "status": "Present",
+          "location": "assets/source/proxy_fr_youtube_short_story.mp4",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-02",
+          "label": "Clip set C1–C4",
+          "path": "assets/s1/clips",
+          "status": "Present",
+          "location": "assets/s1/clips",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-03",
+          "label": "Demucs htdemucs stems",
+          "path": "assets/s1/demucs/htdemucs",
+          "status": "Present",
+          "location": "assets/s1/demucs/htdemucs",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-04",
+          "label": "UVR/MDX stems",
+          "path": "assets/s1/uvr_mdx",
+          "status": "Present",
+          "location": "assets/s1/uvr_mdx",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-05",
+          "label": "S1 A/B review exports",
+          "path": "assets/s1/ab_exports",
+          "status": "Present",
+          "location": "assets/s1/ab_exports",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-06",
+          "label": "Orchestration manifest",
+          "path": "assets/s1/orchestration_manifest.json",
+          "status": "Present",
+          "location": "assets/s1/orchestration_manifest.json"
+        },
+        {
+          "id": "SEP-07",
+          "label": "S2 recon exports",
+          "path": "assets/s2/recon",
+          "status": "Present",
+          "location": "assets/s2/recon",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-08",
+          "label": "S2 recon manifest",
+          "path": "assets/s2/recon_manifest.json",
+          "status": "Present",
+          "location": "assets/s2/recon_manifest.json"
+        },
+        {
+          "id": "SEP-09",
+          "label": "AVL-10 A/B + spectra",
+          "path": "assets/s2/avl10_ab",
+          "status": "Present",
+          "location": "assets/s2/avl10_ab",
+          "note": "local/vault (often gitignored)"
+        },
+        {
+          "id": "SEP-10",
+          "label": "AVL-10 metrics",
+          "path": "assets/s2/avl10_metrics.json",
+          "status": "Present",
+          "location": "assets/s2/avl10_metrics.json"
+        },
+        {
+          "id": "SEP-11",
+          "label": "Separation pack evidence gate",
+          "path": "docs/s2/separation-pack-evidence-gate.md",
+          "status": "Present",
+          "location": "docs/s2/separation-pack-evidence-gate.md"
+        },
+        {
+          "id": "SEP-12",
+          "label": "Separation pack index JSON",
+          "path": "docs/s2/separation-pack-index.json",
+          "status": "Present",
+          "location": "docs/s2/separation-pack-index.json"
+        },
+        {
+          "id": "SEP-13",
+          "label": "Failure-mode library",
+          "path": "docs/s1/separation-failure-mode-library.md",
+          "status": "Present",
+          "location": "docs/s1/separation-failure-mode-library.md"
+        },
+        {
+          "id": "SEP-14",
+          "label": "U1 alternate-track decision",
+          "path": "docs/s2/u1-decision-alternate-track.md",
+          "status": "Present",
+          "location": "docs/s2/u1-decision-alternate-track.md"
+        },
+        {
+          "id": "SEP-15",
+          "label": "Alternate-track deliverable MP4",
+          "path": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+          "status": "Present",
+          "location": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+          "note": "local/vault (often gitignored)"
+        }
+      ],
+      "counts": {
+        "total": 15,
+        "present": 15,
+        "missing": 0
+      }
+    },
+    {
+      "section": "rejected_tool_register",
+      "items": [
+        {
+          "id": "REJ-01",
+          "label": "OTS overlay (ElevenLabs/HeyGen/Synthesia-class)",
+          "ticket": "AVL-2",
+          "path": "docs/s0/ots-overlay-dual-language-failure.md",
+          "status": "Present",
+          "location": "docs/s0/ots-overlay-dual-language-failure.md"
+        },
+        {
+          "id": "REJ-02",
+          "label": "Demucs htdemucs no_vocals as bed",
+          "ticket": "AVL-5",
+          "path": "docs/s1/demucs-htdemucs-vocal-attenuation.md",
+          "status": "Present",
+          "location": "docs/s1/demucs-htdemucs-vocal-attenuation.md"
+        },
+        {
+          "id": "REJ-03",
+          "label": "UVR-MDX-NET-Inst_HQ_3 Instrumental",
+          "ticket": "AVL-6",
+          "path": "docs/s1/uvr-mdx-vocal-isolation.md",
+          "status": "Present",
+          "location": "docs/s1/uvr-mdx-vocal-isolation.md"
+        },
+        {
+          "id": "REJ-04",
+          "label": "Kim_Vocal_2 Instrumental",
+          "ticket": "AVL-6",
+          "path": "docs/s1/uvr-mdx-vocal-isolation.md",
+          "status": "Present",
+          "location": "docs/s1/uvr-mdx-vocal-isolation.md"
+        },
+        {
+          "id": "REJ-05",
+          "label": "FFmpeg centre-sub side-only",
+          "ticket": "AVL-9",
+          "path": "docs/s2/centre-channel-eq-gate-recombine.md",
+          "status": "Present",
+          "location": "docs/s2/centre-channel-eq-gate-recombine.md"
+        },
+        {
+          "id": "REJ-06",
+          "label": "FFmpeg recombined EQ / gate / EQ+gate",
+          "ticket": "AVL-9",
+          "path": "docs/s2/centre-channel-eq-gate-recombine.md",
+          "status": "Present",
+          "location": "docs/s2/centre-channel-eq-gate-recombine.md"
+        },
+        {
+          "id": "REJ-07",
+          "label": "Global fixed-rate TTS timing",
+          "ticket": "AVL-32",
+          "path": "docs/s5/timing-overflow-initial.md",
+          "status": "Present",
+          "location": "docs/s5/timing-overflow-initial.md"
+        },
+        {
+          "id": "REJ-08",
+          "label": "Rejected-config IDs in iteration log JSON",
+          "ticket": "AVL-11",
+          "path": "docs/s2/separation-iteration-log.json",
+          "status": "Present",
+          "location": "docs/s2/separation-iteration-log.json"
+        },
+        {
+          "id": "REJ-09",
+          "label": "Separation pack rejected-tool register section",
+          "ticket": "AVL-13",
+          "path": "docs/s2/separation-pack-evidence-gate.md",
+          "status": "Present",
+          "location": "docs/s2/separation-pack-evidence-gate.md"
+        }
+      ],
+      "counts": {
+        "total": 9,
+        "present": 9,
+        "missing": 0
+      }
+    }
+  ],
+  "summary": {
+    "items_total": 71,
+    "present": 71,
+    "missing": 0,
+    "all_required_present": true,
+    "run_date_iso": "2026-07-24",
+    "card_date": "2025-02-11"
+  }
+}

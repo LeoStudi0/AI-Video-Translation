@@ -90,3 +90,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 8 (in progress — local)
 
 - [AVL-45 S7 assembly bug triage](docs/s8/s7-assembly-bug-triage.md) — 2025-02-10 (Emmanuel)
+- [AVL-46 project documentation checklist](docs/s8/project-documentation-checklist.md) — 2025-02-11 (Daphne)
