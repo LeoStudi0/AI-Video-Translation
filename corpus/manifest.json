@@ -101,5 +101,7 @@
   "assembly_package_archived": true,
   "assembly_package_date": "2025-01-20",
   "selected_project_docs_checklist": "corpus/evidence/project_docs_checklist_2025-02-11.json",
-  "selected_project_docs_checklist_id": "project_docs_checklist_2025-02-11"
+  "selected_project_docs_checklist_id": "project_docs_checklist_2025-02-11",
+  "selected_assumptions_register_sweep": "corpus/evidence/assumptions_register_sweep_2025-02-12.json",
+  "selected_assumptions_register_sweep_id": "assumptions_register_sweep_2025-02-12"
 }

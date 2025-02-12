@@ -1,0 +1,175 @@
+{
+  "sweep_id": "assumptions_register_sweep_2025-02-12",
+  "ticket": "AVL-47",
+  "sprint": "S8",
+  "date_recorded": "2025-02-12",
+  "owner": "Marie-Philippe Poulin Samson",
+  "gitea_user": "marie-philippe-leo-studio",
+  "document": "docs/s8/assumptions-register-sweep.md",
+  "status_vocabulary": ["Validated", "Revised", "Removed", "Still working"],
+  "rule": "Placeholders remain labeled; unvalidated values are not final",
+  "summary": {
+    "Validated": 8,
+    "Revised": 5,
+    "Removed": 0,
+    "Still working": 5,
+    "total": 18
+  },
+  "items": [
+    {
+      "id": "A-01",
+      "status": "Revised",
+      "summary": "Stem/OTS usable-bed hypothesis falsified; alternate-track delivery locked",
+      "placeholder": false,
+      "cite_as_final": false,
+      "evidence": ["AVL-5", "AVL-6", "AVL-9", "AVL-10", "AVL-12", "AVL-13"]
+    },
+    {
+      "id": "A-02",
+      "status": "Still working",
+      "summary": "Residual ~-18 dB / music ~3 dB listening aids not locked as formal thresholds",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": ["AVL-10"]
+    },
+    {
+      "id": "A-03",
+      "status": "Validated",
+      "summary": "Whisper large-v3 comparison baseline executed (mixed quality outcome)",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Validated that comparison exists; not that large-v3 is always better",
+      "evidence": ["AVL-16"]
+    },
+    {
+      "id": "A-04",
+      "status": "Still working",
+      "summary": "ASR correction-rate % figures remain working placeholders",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": ["docs/s3/quebecois-asr-error-taxonomy.md"]
+    },
+    {
+      "id": "A-05",
+      "status": "Still working",
+      "summary": "Leo-scale speaker correction counts unvalidated; proxy v3 process exists",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": ["AVL-22"]
+    },
+    {
+      "id": "A-06",
+      "status": "Validated",
+      "summary": "Timing/boundary correction before TTS windows required and done (v4)",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-23", "AVL-26"]
+    },
+    {
+      "id": "A-07",
+      "status": "Revised",
+      "summary": "Do not cite 89/264; use proxy 2/8 initial and 251/13 post-adaptive log",
+      "placeholder": false,
+      "cite_as_final": false,
+      "superseded_by": "251 within / 13 accepted overflow (AVL-37); proxy initial overflow 2/8 (AVL-32)",
+      "evidence": ["AVL-32", "AVL-37"]
+    },
+    {
+      "id": "A-08",
+      "status": "Still working",
+      "summary": "150 ms / 5% timing tolerance not locked; QC uses other warn thresholds",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": ["AVL-41"]
+    },
+    {
+      "id": "A-09",
+      "status": "Validated",
+      "summary": "Degrade above 1.25x; max automatic rate 1.25x locked",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-35"]
+    },
+    {
+      "id": "A-10",
+      "status": "Validated",
+      "summary": "Unresolved overflow characteristics documented",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-36", "AVL-37", "AVL-41"]
+    },
+    {
+      "id": "A-11",
+      "status": "Revised",
+      "summary": "Cite I01-I09 (9 iterations), not ~12",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Revised count = 9 structured iterations",
+      "evidence": ["AVL-11"]
+    },
+    {
+      "id": "A-12",
+      "status": "Validated",
+      "summary": "Python/FFmpeg orchestration scripts present across pipeline",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["scripts/"]
+    },
+    {
+      "id": "A-13",
+      "status": "Validated",
+      "summary": "Four corpus iteration purposes v1-v4 locked in pack",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-21", "AVL-22", "AVL-23", "AVL-26"]
+    },
+    {
+      "id": "A-14",
+      "status": "Revised",
+      "summary": "Safety margin is 2% of window, not fixed 100 ms",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Cite adaptive_rate_v1 formula",
+      "evidence": ["AVL-34"]
+    },
+    {
+      "id": "A-15",
+      "status": "Validated",
+      "summary": "Overflow fallback path tested and recorded",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-36"]
+    },
+    {
+      "id": "A-16",
+      "status": "Validated",
+      "summary": "Voice map MELINA/FEMALE/MALE/SOURCE profiles locked",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-30"]
+    },
+    {
+      "id": "A-17",
+      "status": "Still working",
+      "summary": "Personnel/costing % placeholders until timesheet reconstruction",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": ["Sprint Plan / Costing placeholders"]
+    },
+    {
+      "id": "A-18",
+      "status": "Validated",
+      "summary": ">25% required compression makes rate adaptation unreliable",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": ["AVL-38"]
+    }
+  ],
+  "forbidden_citations": [
+    "A-07 as 89/264",
+    "A-11 as ~12 iterations",
+    "A-14 as fixed 100 ms safety",
+    "A-01 as successful French-bed replace",
+    "any Still working row as freeze-ready fact"
+  ]
+}
