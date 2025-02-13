@@ -1,0 +1,1690 @@
+{
+  "index_id": "gitea_commit_artifact_index_2025-02-13",
+  "ticket": "AVL-48",
+  "sprint": "S8",
+  "date_recorded": "2025-02-13",
+  "owner": "Daphne Messier",
+  "gitea_user": "daphne-leo-studio",
+  "role": "compliance / records",
+  "document": "docs/s8/gitea-commit-artifact-index.md",
+  "gitea": {
+    "repo_url": "https://gitea.personalsoftware.space/leo-studio/ai-video",
+    "clone_https": "https://gitea.personalsoftware.space/leo-studio/ai-video.git",
+    "head_sha": "40db523fbfec4d3273f410fedf8b8638d9fd0a9f",
+    "head_short_sha": "40db523",
+    "head_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/40db523fbfec4d3273f410fedf8b8638d9fd0a9f"
+  },
+  "purpose": "Index relevant Gitea commits, script tip versions, and vault paths so evidence is traceable from Sprint/Test IDs to stored files.",
+  "entries": [
+    {
+      "ticket": "AVL-2",
+      "sprint": "S0",
+      "test_ids": [
+        "TS-01"
+      ],
+      "commit": {
+        "ticket": "AVL-2",
+        "sha": "19efbf251af5596f0e45685d58f3987b44093304",
+        "short_sha": "19efbf2",
+        "date": "2024-07-03",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-2 Document OTS overlay dual-language failure.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/19efbf251af5596f0e45685d58f3987b44093304"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s0/ots-overlay-dual-language-failure.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-3",
+      "sprint": "S0",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-3",
+        "sha": "8cc2101e040eca9cc43c76271a6c787a1997fdc3",
+        "short_sha": "8cc2101",
+        "date": "2024-07-07",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-3 Draft U1-U3 uncertainty statements.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/8cc2101e040eca9cc43c76271a6c787a1997fdc3"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s0/u1-u3-uncertainty-statements.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-4",
+      "sprint": "S1",
+      "test_ids": [
+        "TS-02"
+      ],
+      "commit": {
+        "ticket": "AVL-4",
+        "sha": "f47bced8ccd61336c663892f22a7f00cb15d7863",
+        "short_sha": "f47bced",
+        "date": "2024-08-29",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-4 Build representative separation clip set.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f47bced8ccd61336c663892f22a7f00cb15d7863"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s1/clips/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "docs/s1/separation-clip-set.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-5",
+      "sprint": "S1",
+      "test_ids": [
+        "TS-02"
+      ],
+      "commit": {
+        "ticket": "AVL-5",
+        "sha": "6c739bec3264204886c45d1a61aeedcf7b7b01a5",
+        "short_sha": "6c739be",
+        "date": "2024-07-30",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-5: Test Demucs v4 htdemucs vocal attenuation.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/6c739bec3264204886c45d1a61aeedcf7b7b01a5"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s1/demucs/htdemucs/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "docs/s1/demucs-htdemucs-vocal-attenuation.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-6",
+      "sprint": "S1",
+      "test_ids": [
+        "TS-02"
+      ],
+      "commit": {
+        "ticket": "AVL-6",
+        "sha": "e378528c97472d22a93f58c79f47e13847748023",
+        "short_sha": "e378528",
+        "date": "2024-07-31",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-6: Test UVR/MDX-Net vocal isolation configs.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/e378528c97472d22a93f58c79f47e13847748023"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s1/uvr_mdx/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "docs/s1/uvr-mdx-vocal-isolation.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-7",
+      "sprint": "S1",
+      "test_ids": [
+        "TS-02"
+      ],
+      "commit": {
+        "ticket": "AVL-7",
+        "sha": "eb56b17c39778cb0e6f942d2d4465f0045123fca",
+        "short_sha": "eb56b17",
+        "date": "2024-08-01",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-7: Python/FFmpeg separation orchestration and A/B exports.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/eb56b17c39778cb0e6f942d2d4465f0045123fca"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s1/ab_exports/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "scripts/separation_orchestrate.py",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "assets/s1/orchestration_manifest.json",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-8",
+      "sprint": "S1",
+      "test_ids": [
+        "TS-02"
+      ],
+      "commit": {
+        "ticket": "AVL-8",
+        "sha": "f36a97ce4cfe824c9e82d4169d66f01578567eb7",
+        "short_sha": "f36a97c",
+        "date": "2024-08-05",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-8: Log S1 separation failure-mode library.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f36a97ce4cfe824c9e82d4169d66f01578567eb7"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s1/separation-failure-mode-library.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s1/failure-mode-library.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-9",
+      "sprint": "S2",
+      "test_ids": [
+        "TS-03"
+      ],
+      "commit": {
+        "ticket": "AVL-9",
+        "sha": "08f87423f19be8b5ad2e92cde3e0e40589d6761a",
+        "short_sha": "08f8742",
+        "date": "2024-08-26",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-9: Test centre-channel subtraction EQ gating recombination.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/08f87423f19be8b5ad2e92cde3e0e40589d6761a"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s2/recon/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "docs/s2/centre-channel-eq-gate-recombine.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-10",
+      "sprint": "S2",
+      "test_ids": [
+        "TS-03"
+      ],
+      "commit": {
+        "ticket": "AVL-10",
+        "sha": "2710aa72c3b9463788fb63a9698a3e25e0082040",
+        "short_sha": "2710aa7",
+        "date": "2024-08-28",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-10: Compare bed damage vs residual French intelligibility.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/2710aa72c3b9463788fb63a9698a3e25e0082040"
+      },
+      "artifacts": [
+        {
+          "path": "assets/s2/avl10_ab/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "assets/s2/avl10_metrics.json",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "docs/s2/bed-damage-vs-residual-french.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-11",
+      "sprint": "S2",
+      "test_ids": [
+        "TS-03"
+      ],
+      "commit": {
+        "ticket": "AVL-11",
+        "sha": "f17a86fef264baec107b4c8babbea948e7a7bc3c",
+        "short_sha": "f17a86f",
+        "date": "2024-09-01",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-11: Consolidate structured separation iteration log.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f17a86fef264baec107b4c8babbea948e7a7bc3c"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s2/separation-iteration-log.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s2/separation-iteration-log.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-12",
+      "sprint": "S2",
+      "test_ids": [
+        "TS-03"
+      ],
+      "commit": {
+        "ticket": "AVL-12",
+        "sha": "fc26f9b23a10661db120a3a5e3e6983e046780aa",
+        "short_sha": "fc26f9b",
+        "date": "2024-09-03",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-12: U1 decision record alternate-track delivery path.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/fc26f9b23a10661db120a3a5e3e6983e046780aa"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s2/u1-decision-alternate-track.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-13",
+      "sprint": "S2",
+      "test_ids": [
+        "TS-03"
+      ],
+      "commit": {
+        "ticket": "AVL-13",
+        "sha": "ffba1e9556115b2e1cad0855fce3328d60ffa10a",
+        "short_sha": "ffba1e9",
+        "date": "2024-09-05",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-13: Evidence Gate Separation pack index.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ffba1e9556115b2e1cad0855fce3328d60ffa10a"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s2/separation-pack-evidence-gate.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s2/separation-pack-index.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-14",
+      "sprint": "S3",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-14",
+        "sha": "9ec0cfe0f50ef560364e5e0ed8866d626532ecfa",
+        "short_sha": "9ec0cfe",
+        "date": "2024-09-23",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-14 Triage and fix bugs found in S1-S2 separation work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/9ec0cfe0f50ef560364e5e0ed8866d626532ecfa"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s3/s1-s2-separation-bug-triage.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-15",
+      "sprint": "S3",
+      "test_ids": [
+        "TS-04"
+      ],
+      "commit": {
+        "ticket": "AVL-15",
+        "sha": "190d75f1dcbeb0aed114312255937d9f9d2538a1",
+        "short_sha": "190d75f",
+        "date": "2024-09-24",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-15 Run gpt-4o-transcribe-diarize primary ASR pass.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/190d75f1dcbeb0aed114312255937d9f9d2538a1"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s3/gpt4o-transcribe-diarize-primary-pass.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/v1_raw_asr/",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-16",
+      "sprint": "S3",
+      "test_ids": [
+        "TS-04"
+      ],
+      "commit": {
+        "ticket": "AVL-16",
+        "sha": "869e23891538c3da98f96e4b38b668cb6ad11915",
+        "short_sha": "869e238",
+        "date": "2024-09-26",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-16 Whisper large-v3 comparison on representative clips.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/869e23891538c3da98f96e4b38b668cb6ad11915"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s3/whisper-large-v3-comparison.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s3/asr/whisper_large_v3_comparison_summary.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-17",
+      "sprint": "S3",
+      "test_ids": [
+        "TS-05"
+      ],
+      "commit": {
+        "ticket": "AVL-17",
+        "sha": "545ae73b9ddd7f43f07af9e9ab374e871369370e",
+        "short_sha": "545ae73",
+        "date": "2024-09-30",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-17 Build Québécois ASR error taxonomy.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/545ae73b9ddd7f43f07af9e9ab374e871369370e"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s3/quebecois-asr-error-taxonomy.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-18",
+      "sprint": "S3",
+      "test_ids": [
+        "TS-04"
+      ],
+      "commit": {
+        "ticket": "AVL-18",
+        "sha": "8fbe41c60aa92bc1a8d98924ee31f58941d7ca3c",
+        "short_sha": "8fbe41c",
+        "date": "2024-10-02",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-18 Build ASR/SRT parse drift and review export scripts.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/8fbe41c60aa92bc1a8d98924ee31f58941d7ca3c"
+      },
+      "artifacts": [
+        {
+          "path": "scripts/asr_srt_tools.py",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/export_asr_review.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-19",
+      "sprint": "S3",
+      "test_ids": [
+        "TS-06"
+      ],
+      "commit": {
+        "ticket": "AVL-19",
+        "sha": "e51ffe4cbdffa77abd813a426cda08eacf1134f6",
+        "short_sha": "e51ffe4",
+        "date": "2024-10-03",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-19 Define corpus iteration plan versions 1-4.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/e51ffe4cbdffa77abd813a426cda08eacf1134f6"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s4/corpus-iteration-plan.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-20",
+      "sprint": "S4",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-20",
+        "sha": "cf68e06d61faeb12f7e2e244e1f844a8f1c8f7ff",
+        "short_sha": "cf68e06",
+        "date": "2024-10-21",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-20 Triage and fix bugs found in S3 ASR work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/cf68e06d61faeb12f7e2e244e1f844a8f1c8f7ff"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s4/s3-asr-bug-triage.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-21",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-06"
+      ],
+      "commit": {
+        "ticket": "AVL-21",
+        "sha": "b9b897d8325d66fa6d6f88524e26034d1be3db17",
+        "short_sha": "b9b897d",
+        "date": "2024-10-22",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-21 Transcript iteration 2 language correction.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/b9b897d8325d66fa6d6f88524e26034d1be3db17"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/v2_language_correction/",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-22",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-06"
+      ],
+      "commit": {
+        "ticket": "AVL-22",
+        "sha": "35a16ea5e517adf48d4e8f149d04708506046fe5",
+        "short_sha": "35a16ea",
+        "date": "2024-10-23",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-22 Transcript iteration 3 speaker reassignment and splits.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/35a16ea5e517adf48d4e8f149d04708506046fe5"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/v3_speaker_split_correction/",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-23",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-06"
+      ],
+      "commit": {
+        "ticket": "AVL-23",
+        "sha": "c374a8b995d9d5004e6ee031698e0306755f9508",
+        "short_sha": "c374a8b",
+        "date": "2024-10-24",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-23 Transcript iteration 4 boundary and timing correction.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c374a8b995d9d5004e6ee031698e0306755f9508"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/v4_timing_boundary_correction/",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/v4_timing_boundary_correction/timing_windows.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-24",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-06"
+      ],
+      "commit": {
+        "ticket": "AVL-24",
+        "sha": "908d28598a1ef67b22acd531c284e17c05afb11b",
+        "short_sha": "908d285",
+        "date": "2024-10-25",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-24 Produce French SRT v1 and v2 (270 blocks).",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/908d28598a1ef67b22acd531c284e17c05afb11b"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/srt/fr_v1_2024-10-25.srt",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/srt/fr_v2_2024-10-25.srt",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-25",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-07"
+      ],
+      "commit": {
+        "ticket": "AVL-25",
+        "sha": "7217d1c96006a9a125bac39237f299155f840b74",
+        "short_sha": "7217d1c",
+        "date": "2024-10-28",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-25 Build validated 270-row speaker table for ten speakers.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/7217d1c96006a9a125bac39237f299155f840b74"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-26",
+      "sprint": "S4",
+      "test_ids": [
+        "TS-06",
+        "TS-07"
+      ],
+      "commit": {
+        "ticket": "AVL-26",
+        "sha": "ed229128834ba76897194031068634a53e482f7a",
+        "short_sha": "ed22912",
+        "date": "2024-10-30",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-26 Evidence Gate Corpus pack and TTS rule lock.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ed229128834ba76897194031068634a53e482f7a"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s4/corpus-pack-evidence-gate.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/TTS_RULE_LOCK.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s4/corpus-pack-index.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-27",
+      "sprint": "S5",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-27",
+        "sha": "f42843ce155711de4cc5b0d9ef181133db2b25ce",
+        "short_sha": "f42843c",
+        "date": "2024-11-18",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-27 Triage and fix bugs found in S4 corpus work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f42843ce155711de4cc5b0d9ef181133db2b25ce"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s5/s4-corpus-bug-triage.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-28",
+      "sprint": "S5",
+      "test_ids": [
+        "TS-08a"
+      ],
+      "commit": {
+        "ticket": "AVL-28",
+        "sha": "5b98b4bc93b08ac62edb372e41852eb4935fba15",
+        "short_sha": "5b98b4b",
+        "date": "2024-11-19",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-28 Prepare English script and corrected English SRT (269).",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/5b98b4bc93b08ac62edb372e41852eb4935fba15"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/en/en_script_v1_2024-11-19.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/srt/en_v1_2024-11-19.srt",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-29",
+      "sprint": "S5",
+      "test_ids": [
+        "TS-08a"
+      ],
+      "commit": {
+        "ticket": "AVL-29",
+        "sha": "b056bb667ee646a8de9e2035305336fe8a0a1402",
+        "short_sha": "b056bb6",
+        "date": "2024-11-20",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-29 Linguistic Reviewer sign-off on English translations.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/b056bb667ee646a8de9e2035305336fe8a0a1402"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/en/linguistic_signoff_2024-11-20.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s5/linguistic-reviewer-en-signoff.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-30",
+      "sprint": "S5",
+      "test_ids": [
+        "TS-08"
+      ],
+      "commit": {
+        "ticket": "AVL-30",
+        "sha": "3c32bf7a7ca05fea555a1e71488d728c42be4c31",
+        "short_sha": "3c32bf7",
+        "date": "2024-11-21",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-30 Configure speaker-to-voice mapping nova sage echo.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/3c32bf7a7ca05fea555a1e71488d728c42be4c31"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/speaker_voice_map_2024-11-21.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/build_speaker_voice_map.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-31",
+      "sprint": "S5",
+      "test_ids": [
+        "TS-08"
+      ],
+      "commit": {
+        "ticket": "AVL-31",
+        "sha": "12b4abcbeb4f3dabb9c2265043af9004521f9673",
+        "short_sha": "12b4abc",
+        "date": "2024-11-22",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-31 Generate 264 tts-1-hd audio clips with lineage.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/12b4abcbeb4f3dabb9c2265043af9004521f9673"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/clips_lineage_264_2024-11-22.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "assets/s5/tts/clips_v1_2024-11-22/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "scripts/generate_tts_clips.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-32",
+      "sprint": "S5",
+      "test_ids": [
+        "TS-09",
+        "TS-10"
+      ],
+      "commit": {
+        "ticket": "AVL-32",
+        "sha": "d8ae8b1aed8eae645683b445693eeb551f55d15c",
+        "short_sha": "d8ae8b1",
+        "date": "2024-11-25",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-32 Measure initial timing overflow before adaptive rates.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/d8ae8b1aed8eae645683b445693eeb551f55d15c"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/initial_overflow_set_2024-11-25.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s5/timing-overflow-initial.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/measure_timing_overflow.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-33",
+      "sprint": "S6",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-33",
+        "sha": "87a2162fd44f05edbaf05a2c5f46f2df9229f7cf",
+        "short_sha": "87a2162",
+        "date": "2024-12-09",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-33 Triage and fix bugs found in S5 TTS work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/87a2162fd44f05edbaf05a2c5f46f2df9229f7cf"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s6/s5-tts-bug-triage.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_adaptive_ready.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-34",
+      "sprint": "S6",
+      "test_ids": [
+        "TS-11"
+      ],
+      "commit": {
+        "ticket": "AVL-34",
+        "sha": "5ca10fc7311488f736a1f76881c39a67ae3649cd",
+        "short_sha": "5ca10fc",
+        "date": "2024-12-10",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-34 Implement block-level adaptive rate algorithm 1.0-1.25.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/5ca10fc7311488f736a1f76881c39a67ae3649cd"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/adaptive_rates_latest.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/adaptive_rate.py",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s6/adaptive-rate-algorithm.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-35",
+      "sprint": "S6",
+      "test_ids": [
+        "TS-11"
+      ],
+      "commit": {
+        "ticket": "AVL-35",
+        "sha": "53bf561398ad808f6b483b9d960308c0dfa47743",
+        "short_sha": "53bf561",
+        "date": "2024-12-11",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-35 Listening grid tests through 1.35x rate cap validation.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/53bf561398ad808f6b483b9d960308c0dfa47743"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/rate_cap_lock_latest.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/listening_grid_1_35.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-36",
+      "sprint": "S6",
+      "test_ids": [
+        "TS-13"
+      ],
+      "commit": {
+        "ticket": "AVL-36",
+        "sha": "9d374409a71c6e20e8c0f720cc770f148e295d0d",
+        "short_sha": "9d37440",
+        "date": "2024-12-12",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-36 Test overflow fallbacks translation split silence alt voice.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/9d374409a71c6e20e8c0f720cc770f148e295d0d"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/overflow_fallback_tests_latest.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s6/overflow-fallback-tests.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-37",
+      "sprint": "S6",
+      "test_ids": [
+        "TS-12",
+        "TS-13"
+      ],
+      "commit": {
+        "ticket": "AVL-37",
+        "sha": "f92768f8bc30e9cddb2d4d8f18ca9bf4ac60d371",
+        "short_sha": "f92768f",
+        "date": "2024-12-13",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-37 Produce block rate log with 13 overflow flags.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f92768f8bc30e9cddb2d4d8f18ca9bf4ac60d371"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/tts/block_rate_log_264_latest.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/tts/accepted_overflow_13_latest.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-38",
+      "sprint": "S6",
+      "test_ids": [
+        "TS-11",
+        "TS-12",
+        "TS-13"
+      ],
+      "commit": {
+        "ticket": "AVL-38",
+        "sha": "ca7d550c62eccef65ff66ca1e2413ab1517ecc81",
+        "short_sha": "ca7d550",
+        "date": "2024-12-16",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-38 Evidence Gate Timing pack and U3 status update.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ca7d550c62eccef65ff66ca1e2413ab1517ecc81"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s6/timing-pack-evidence-gate.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s6/timing-pack-index.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-39",
+      "sprint": "S7",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-39",
+        "sha": "c9b2daed3bbcd452b9120b12f3317060e40346f5",
+        "short_sha": "c9b2dae",
+        "date": "2025-01-13",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-39 Triage and fix bugs found in S6 timing work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c9b2daed3bbcd452b9120b12f3317060e40346f5"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s7/s6-timing-bug-triage.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_assembly_ready.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-40",
+      "sprint": "S7",
+      "test_ids": [
+        "TS-14"
+      ],
+      "commit": {
+        "ticket": "AVL-40",
+        "sha": "515fbc706baff908b69c8ae301e0eb69b67c0d95",
+        "short_sha": "515fbc7",
+        "date": "2025-01-14",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-40 Assemble English alternate track over French mix.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/515fbc706baff908b69c8ae301e0eb69b67c0d95"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/assembly/alternate_track_assembly_2025-01-14.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "assets/s7/assembly/alternate_track_2025-01-14/",
+          "present": true,
+          "note": "local/vault (may be gitignored)"
+        },
+        {
+          "path": "scripts/assemble_alternate_track.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-41",
+      "sprint": "S7",
+      "test_ids": [
+        "TS-15"
+      ],
+      "commit": {
+        "ticket": "AVL-41",
+        "sha": "ea5e75323e4bcd7db48bbbe9854297ac69ea5765",
+        "short_sha": "ea5e753",
+        "date": "2025-01-15",
+        "author": "Emilie",
+        "email": "emilie@leo.studio",
+        "subject": "AVL-41 System-only QC drift gain crossfades residual French.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ea5e75323e4bcd7db48bbbe9854297ac69ea5765"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/assembly/system_qc_2025-01-15.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/system_qc_assembly.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-42",
+      "sprint": "S7",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-42",
+        "sha": "d6e4830d0bd14556ed0f28d0208ca23b1013dcc4",
+        "short_sha": "d6e4830",
+        "date": "2025-01-16",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-42 Freeze Advancements 1-3 knowledge statements.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/d6e4830d0bd14556ed0f28d0208ca23b1013dcc4"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s7/advancements-1-3-knowledge-freeze.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-43",
+      "sprint": "S7",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-43",
+        "sha": "cf9c2df54d50422f700eac3925ec82c023027a16",
+        "short_sha": "cf9c2df",
+        "date": "2025-01-17",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-43 Update uncertainty board U1 Open U2 U3 Partial.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/cf9c2df54d50422f700eac3925ec82c023027a16"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s7/uncertainty-board-period-status.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-44",
+      "sprint": "S7",
+      "test_ids": [
+        "TS-14"
+      ],
+      "commit": {
+        "ticket": "AVL-44",
+        "sha": "ce7723eb97ab8b8f98ac047f49996b296ed6ac9c",
+        "short_sha": "ce7723e",
+        "date": "2025-01-20",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-44 Archive assembly lineage QC package.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ce7723eb97ab8b8f98ac047f49996b296ed6ac9c"
+      },
+      "artifacts": [
+        {
+          "path": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "docs/s7/assembly-lineage-qc-archive.md",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-45",
+      "sprint": "S8",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-45",
+        "sha": "952b2e7ea7838fa2aa484398c023272f3b62b40d",
+        "short_sha": "952b2e7",
+        "date": "2025-02-10",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/s7-assembly-bug-triage.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_evidence_ready.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-46",
+      "sprint": "S8",
+      "test_ids": [
+        "TS-16"
+      ],
+      "commit": {
+        "ticket": "AVL-46",
+        "sha": "aa8bd2ff4f2c31b0ff5d8f2fc698b4b322719e15",
+        "short_sha": "aa8bd2f",
+        "date": "2025-02-11",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-46 Complete project documentation checklist index.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/aa8bd2ff4f2c31b0ff5d8f2fc698b4b322719e15"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/project-documentation-checklist.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/evidence/project_docs_checklist_2025-02-11.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-47",
+      "sprint": "S8",
+      "test_ids": [
+        "TS-16"
+      ],
+      "commit": {
+        "ticket": "AVL-47",
+        "sha": "40db523fbfec4d3273f410fedf8b8638d9fd0a9f",
+        "short_sha": "40db523",
+        "date": "2025-02-12",
+        "author": "Marie-Philippe Poulin Samson",
+        "email": "marie-philippe@leo.studio",
+        "subject": "AVL-47 Assumptions Register sweep A-xx validation status.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/40db523fbfec4d3273f410fedf8b8638d9fd0a9f"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/assumptions-register-sweep.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/evidence/assumptions_register_sweep_2025-02-12.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-48",
+      "sprint": "S8",
+      "test_ids": [
+        "TS-16"
+      ],
+      "commit": {
+        "ticket": "AVL-48",
+        "sha": null,
+        "short_sha": "pending_commit",
+        "date": "2025-02-13",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-48 Index Gitea commits and experiment artifact paths (pending operator commit)",
+        "url": null,
+        "note": "Indexed at working tree; SHA filled after Daphne commit/push"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/gitea-commit-artifact-index.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/evidence/gitea_commit_artifact_index_2025-02-13.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    }
+  ],
+  "test_id_to_tickets": {
+    "TS-01": [
+      "AVL-2"
+    ],
+    "TS-02": [
+      "AVL-4",
+      "AVL-5",
+      "AVL-6",
+      "AVL-7",
+      "AVL-8"
+    ],
+    "TS-03": [
+      "AVL-9",
+      "AVL-10",
+      "AVL-11",
+      "AVL-12",
+      "AVL-13"
+    ],
+    "TS-04": [
+      "AVL-15",
+      "AVL-16",
+      "AVL-18"
+    ],
+    "TS-05": [
+      "AVL-17"
+    ],
+    "TS-06": [
+      "AVL-19",
+      "AVL-21",
+      "AVL-22",
+      "AVL-23",
+      "AVL-24",
+      "AVL-26"
+    ],
+    "TS-07": [
+      "AVL-25",
+      "AVL-26"
+    ],
+    "TS-08": [
+      "AVL-30",
+      "AVL-31"
+    ],
+    "TS-08a": [
+      "AVL-28",
+      "AVL-29"
+    ],
+    "TS-09": [
+      "AVL-32"
+    ],
+    "TS-10": [
+      "AVL-32"
+    ],
+    "TS-11": [
+      "AVL-34",
+      "AVL-35",
+      "AVL-38"
+    ],
+    "TS-12": [
+      "AVL-37",
+      "AVL-38"
+    ],
+    "TS-13": [
+      "AVL-36",
+      "AVL-37",
+      "AVL-38"
+    ],
+    "TS-14": [
+      "AVL-40",
+      "AVL-44"
+    ],
+    "TS-15": [
+      "AVL-41"
+    ],
+    "TS-16": [
+      "AVL-46",
+      "AVL-47",
+      "AVL-48"
+    ]
+  },
+  "script_tips": [
+    {
+      "path": "scripts/separation_orchestrate.py",
+      "present": true,
+      "tip_short_sha": "9ec0cfe",
+      "tip_subject": "AVL-14 Triage and fix bugs found in S1-S2 separation work.",
+      "tip_date": "2024-09-23",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/9ec0cfe0f50ef560364e5e0ed8866d626532ecfa"
+    },
+    {
+      "path": "scripts/asr_srt_tools.py",
+      "present": true,
+      "tip_short_sha": "f42843c",
+      "tip_subject": "AVL-27 Triage and fix bugs found in S4 corpus work.",
+      "tip_date": "2024-11-18",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f42843ce155711de4cc5b0d9ef181133db2b25ce"
+    },
+    {
+      "path": "scripts/export_asr_review.py",
+      "present": true,
+      "tip_short_sha": "cf68e06",
+      "tip_subject": "AVL-20 Triage and fix bugs found in S3 ASR work.",
+      "tip_date": "2024-10-21",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/cf68e06d61faeb12f7e2e244e1f844a8f1c8f7ff"
+    },
+    {
+      "path": "scripts/build_fr_srt_v1_v2.py",
+      "present": true,
+      "tip_short_sha": "f42843c",
+      "tip_subject": "AVL-27 Triage and fix bugs found in S4 corpus work.",
+      "tip_date": "2024-11-18",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/f42843ce155711de4cc5b0d9ef181133db2b25ce"
+    },
+    {
+      "path": "scripts/build_speaker_table_270.py",
+      "present": true,
+      "tip_short_sha": "7217d1c",
+      "tip_subject": "AVL-25 Build validated 270-row speaker table for ten speakers.",
+      "tip_date": "2024-10-28",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/7217d1c96006a9a125bac39237f299155f840b74"
+    },
+    {
+      "path": "scripts/build_en_script_srt.py",
+      "present": true,
+      "tip_short_sha": "5b98b4b",
+      "tip_subject": "AVL-28 Prepare English script and corrected English SRT (269).",
+      "tip_date": "2024-11-19",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/5b98b4bc93b08ac62edb372e41852eb4935fba15"
+    },
+    {
+      "path": "scripts/build_speaker_voice_map.py",
+      "present": true,
+      "tip_short_sha": "3c32bf7",
+      "tip_subject": "AVL-30 Configure speaker-to-voice mapping nova sage echo.",
+      "tip_date": "2024-11-21",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/3c32bf7a7ca05fea555a1e71488d728c42be4c31"
+    },
+    {
+      "path": "scripts/generate_tts_clips.py",
+      "present": true,
+      "tip_short_sha": "87a2162",
+      "tip_subject": "AVL-33 Triage and fix bugs found in S5 TTS work.",
+      "tip_date": "2024-12-09",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/87a2162fd44f05edbaf05a2c5f46f2df9229f7cf"
+    },
+    {
+      "path": "scripts/measure_timing_overflow.py",
+      "present": true,
+      "tip_short_sha": "87a2162",
+      "tip_subject": "AVL-33 Triage and fix bugs found in S5 TTS work.",
+      "tip_date": "2024-12-09",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/87a2162fd44f05edbaf05a2c5f46f2df9229f7cf"
+    },
+    {
+      "path": "scripts/adaptive_rate.py",
+      "present": true,
+      "tip_short_sha": "c9b2dae",
+      "tip_subject": "AVL-39 Triage and fix bugs found in S6 timing work.",
+      "tip_date": "2025-01-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c9b2daed3bbcd452b9120b12f3317060e40346f5"
+    },
+    {
+      "path": "scripts/listening_grid_1_35.py",
+      "present": true,
+      "tip_short_sha": "53bf561",
+      "tip_subject": "AVL-35 Listening grid tests through 1.35x rate cap validation.",
+      "tip_date": "2024-12-11",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/53bf561398ad808f6b483b9d960308c0dfa47743"
+    },
+    {
+      "path": "scripts/test_overflow_fallbacks.py",
+      "present": true,
+      "tip_short_sha": "9d37440",
+      "tip_subject": "AVL-36 Test overflow fallbacks translation split silence alt voice.",
+      "tip_date": "2024-12-12",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/9d374409a71c6e20e8c0f720cc770f148e295d0d"
+    },
+    {
+      "path": "scripts/build_block_rate_log.py",
+      "present": true,
+      "tip_short_sha": "c9b2dae",
+      "tip_subject": "AVL-39 Triage and fix bugs found in S6 timing work.",
+      "tip_date": "2025-01-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c9b2daed3bbcd452b9120b12f3317060e40346f5"
+    },
+    {
+      "path": "scripts/check_timing_pack.py",
+      "present": true,
+      "tip_short_sha": "c9b2dae",
+      "tip_subject": "AVL-39 Triage and fix bugs found in S6 timing work.",
+      "tip_date": "2025-01-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c9b2daed3bbcd452b9120b12f3317060e40346f5"
+    },
+    {
+      "path": "scripts/check_assembly_ready.py",
+      "present": true,
+      "tip_short_sha": "c9b2dae",
+      "tip_subject": "AVL-39 Triage and fix bugs found in S6 timing work.",
+      "tip_date": "2025-01-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/c9b2daed3bbcd452b9120b12f3317060e40346f5"
+    },
+    {
+      "path": "scripts/assemble_alternate_track.py",
+      "present": true,
+      "tip_short_sha": "952b2e7",
+      "tip_subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
+      "tip_date": "2025-02-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+    },
+    {
+      "path": "scripts/system_qc_assembly.py",
+      "present": true,
+      "tip_short_sha": "ea5e753",
+      "tip_subject": "AVL-41 System-only QC drift gain crossfades residual French.",
+      "tip_date": "2025-01-15",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ea5e75323e4bcd7db48bbbe9854297ac69ea5765"
+    },
+    {
+      "path": "scripts/archive_assembly_lineage_qc.py",
+      "present": true,
+      "tip_short_sha": "952b2e7",
+      "tip_subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
+      "tip_date": "2025-02-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+    },
+    {
+      "path": "scripts/check_assembly_package.py",
+      "present": true,
+      "tip_short_sha": "952b2e7",
+      "tip_subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
+      "tip_date": "2025-02-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+    },
+    {
+      "path": "scripts/check_evidence_ready.py",
+      "present": true,
+      "tip_short_sha": "952b2e7",
+      "tip_subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
+      "tip_date": "2025-02-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+    },
+    {
+      "path": "scripts/build_project_docs_checklist.py",
+      "present": true,
+      "tip_short_sha": "aa8bd2f",
+      "tip_subject": "AVL-46 Complete project documentation checklist index.",
+      "tip_date": "2025-02-11",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/aa8bd2ff4f2c31b0ff5d8f2fc698b4b322719e15"
+    },
+    {
+      "path": "scripts/index_gitea_commits_artifacts.py",
+      "present": true,
+      "tip_short_sha": null,
+      "tip_subject": null,
+      "tip_date": null,
+      "tip_url": null
+    }
+  ],
+  "vault_paths": [
+    {
+      "role": "source_proxy",
+      "path": "assets/source/proxy_fr_youtube_short_story.mp4",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "separation_clips",
+      "path": "assets/s1/clips/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "demucs_stems",
+      "path": "assets/s1/demucs/htdemucs/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "uvr_stems",
+      "path": "assets/s1/uvr_mdx/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "s1_ab_exports",
+      "path": "assets/s1/ab_exports/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "s2_recon",
+      "path": "assets/s2/recon/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "s2_avl10_ab",
+      "path": "assets/s2/avl10_ab/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "tts_clips",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "alternate_track_deliverable",
+      "path": "assets/s7/assembly/alternate_track_2025-01-14/",
+      "media": true,
+      "present": true
+    },
+    {
+      "role": "corpus_root",
+      "path": "corpus/",
+      "media": false,
+      "present": true
+    },
+    {
+      "role": "docs_root",
+      "path": "docs/",
+      "media": false,
+      "present": true
+    },
+    {
+      "role": "evidence_index_dir",
+      "path": "corpus/evidence/",
+      "media": false,
+      "present": true
+    }
+  ],
+  "missing_commit_tickets": [],
+  "summary": {
+    "tickets_indexed": 47,
+    "commits_found": 46,
+    "commits_pending": 1,
+    "scripts_tipped": 21,
+    "vault_paths_present": 12
+  },
+  "honesty": {
+    "media_may_be_gitignored": true,
+    "proxy_not_leo_master": true,
+    "avl1_note": "AVL-1 not present as a discrete commit subject in this clone log at index time"
+  }
+}

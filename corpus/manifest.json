@@ -103,5 +103,7 @@
   "selected_project_docs_checklist": "corpus/evidence/project_docs_checklist_2025-02-11.json",
   "selected_project_docs_checklist_id": "project_docs_checklist_2025-02-11",
   "selected_assumptions_register_sweep": "corpus/evidence/assumptions_register_sweep_2025-02-12.json",
-  "selected_assumptions_register_sweep_id": "assumptions_register_sweep_2025-02-12"
+  "selected_assumptions_register_sweep_id": "assumptions_register_sweep_2025-02-12",
+  "selected_gitea_commit_artifact_index": "corpus/evidence/gitea_commit_artifact_index_2025-02-13.json",
+  "selected_gitea_commit_artifact_index_id": "gitea_commit_artifact_index_2025-02-13"
 }
