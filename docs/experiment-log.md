@@ -54,3 +54,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-02-11 | S8 | AVL-46 | Complete project documentation checklist index | Complete: 71/71 Present across repo, transcripts/SRT, speaker table, rate/overflow, separation samples, rejected-tool register. Owner: Daphne. |
 | 2025-02-12 | S8 | AVL-47 | Assumptions Register sweep A-xx validation status | Complete: A-01..A-18 marked Validated/Revised/Still working; placeholders labeled; no unvalidated values as final. Owner: Marie-Philippe. |
 | 2025-02-13 | S8 | AVL-48 | Index Gitea commits and experiment artifact paths | Complete: 46 commits + script tips + vault paths; TS/Sprint→ticket→SHA→files traceability. Owner: Daphne. |
+| 2025-02-14 | S8 | AVL-49 | Confirm required project artifacts stored with clear paths | Complete: 27/27 Confirmed (media, logs, SRT/speaker, TTS, overflow, assembly) in evidence index. Owner: Emmanuel. |

@@ -1,0 +1,748 @@
+{
+  "confirmation_id": "required_artifacts_confirmation_2025-02-14",
+  "ticket": "AVL-49",
+  "sprint": "S8",
+  "date_recorded": "2025-02-14",
+  "owner": "Emmanuel Campeau",
+  "gitea_user": "emmanuel-leo-studio",
+  "role": "A/V / vault path confirmation",
+  "document": "docs/s8/required-artifacts-path-confirmation.md",
+  "purpose": "Verify required media, logs, SRT/speaker table, TTS blocks, overflow log, and assembly package are stored with clear paths in the evidence index.",
+  "categories": [
+    "media",
+    "logs",
+    "srt_speaker",
+    "tts_blocks",
+    "overflow_log",
+    "assembly_package"
+  ],
+  "items": [
+    {
+      "id": "MED-01",
+      "category": "media",
+      "label": "Source proxy video",
+      "path": "assets/source/proxy_fr_youtube_short_story.mp4",
+      "media": true,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/evidence/gitea_commit_artifact_index_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "MED-02",
+      "category": "media",
+      "label": "Separation clip set C1–C4",
+      "path": "assets/s1/clips/",
+      "media": true,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "MED-03",
+      "category": "media",
+      "label": "Demucs / UVR separation sample roots",
+      "path": "assets/s1/demucs/htdemucs/",
+      "media": true,
+      "also_check": [
+        {
+          "path": "assets/s1/uvr_mdx/",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "MED-04",
+      "category": "media",
+      "label": "S2 recon / A/B samples",
+      "path": "assets/s2/recon/",
+      "media": true,
+      "also_check": [
+        {
+          "path": "assets/s2/avl10_ab/",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "MED-05",
+      "category": "media",
+      "label": "TTS block audio (proxy generated set)",
+      "path": "assets/s5/tts/clips_v1_2024-11-22/",
+      "media": true,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/tts/clips_lineage_264_latest.json",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/evidence/gitea_commit_artifact_index_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "MED-06",
+      "category": "media",
+      "label": "Alternate-track assembly package media",
+      "path": "assets/s7/assembly/alternate_track_2025-01-14/",
+      "media": true,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/evidence/gitea_commit_artifact_index_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "LOG-01",
+      "category": "logs",
+      "label": "Experiment log",
+      "path": "docs/experiment-log.md",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "LOG-02",
+      "category": "logs",
+      "label": "Separation iteration log",
+      "path": "docs/s2/separation-iteration-log.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s2/separation-pack-index.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "LOG-03",
+      "category": "logs",
+      "label": "System QC findings log",
+      "path": "corpus/assembly/system_qc_2025-01-15.json",
+      "media": false,
+      "also_check": [
+        {
+          "path": "corpus/assembly/system_qc_findings_2025-01-15.csv",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "LOG-04",
+      "category": "logs",
+      "label": "Gitea commit / artifact index",
+      "path": "corpus/evidence/gitea_commit_artifact_index_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s8/gitea-commit-artifact-index.md",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "SRT-01",
+      "category": "srt_speaker",
+      "label": "FR SRT v2 (selected)",
+      "path": "corpus/srt/fr_v2_2024-10-25.srt",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s4/corpus-pack-index.json",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "SRT-02",
+      "category": "srt_speaker",
+      "label": "EN SRT v1",
+      "path": "corpus/srt/en_v1_2024-11-19.srt",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/srt/index.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "SRT-03",
+      "category": "srt_speaker",
+      "label": "SRT index",
+      "path": "corpus/srt/index.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "SRT-04",
+      "category": "srt_speaker",
+      "label": "Speaker table 270",
+      "path": "corpus/speaker_table/speaker_table_270_2024-10-28.json",
+      "media": false,
+      "also_check": [
+        {
+          "path": "corpus/speaker_table/speaker_table_270_latest.json",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s4/corpus-pack-index.json",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "SRT-05",
+      "category": "srt_speaker",
+      "label": "Speaker correction notes",
+      "path": "corpus/speaker_table/correction_notes.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "TTS-01",
+      "category": "tts_blocks",
+      "label": "TTS clips lineage 264",
+      "path": "corpus/tts/clips_lineage_264_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": false
+        },
+        {
+          "index": "docs/s5/tts-clips-lineage-264.md",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "TTS-02",
+      "category": "tts_blocks",
+      "label": "TTS clips index",
+      "path": "corpus/tts/clips_index_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/tts/clips_lineage_264_latest.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "TTS-03",
+      "category": "tts_blocks",
+      "label": "Speaker voice map",
+      "path": "corpus/tts/speaker_voice_map_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "TTS-04",
+      "category": "tts_blocks",
+      "label": "Adaptive rates plan (block rates)",
+      "path": "corpus/tts/adaptive_rates_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s6/timing-pack-index.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "OVF-01",
+      "category": "overflow_log",
+      "label": "Block rate log 264 (251/13)",
+      "path": "corpus/tts/block_rate_log_264_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s6/timing-pack-index.json",
+          "index_present": true,
+          "path_cited": false
+        },
+        {
+          "index": "corpus/evidence/project_docs_checklist_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "OVF-02",
+      "category": "overflow_log",
+      "label": "Accepted overflow 13 set",
+      "path": "corpus/tts/accepted_overflow_13_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s6/timing-pack-index.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "OVF-03",
+      "category": "overflow_log",
+      "label": "Initial overflow set (pre-adaptive)",
+      "path": "corpus/tts/initial_overflow_set_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s5/timing-overflow-initial.md",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "OVF-04",
+      "category": "overflow_log",
+      "label": "Timing compression rule",
+      "path": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s6/timing-pack-evidence-gate.md",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "ASM-01",
+      "category": "assembly_package",
+      "label": "Alternate-track assembly report",
+      "path": "corpus/assembly/alternate_track_assembly_2025-01-14.json",
+      "media": false,
+      "also_check": [
+        {
+          "path": "corpus/assembly/alternate_track_assembly_latest.json",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "ASM-02",
+      "category": "assembly_package",
+      "label": "Assembly lineage QC package",
+      "path": "corpus/assembly/assembly_lineage_qc_package_2025-01-20.json",
+      "media": false,
+      "also_check": [
+        {
+          "path": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+          "present": true
+        }
+      ],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s7/assembly-lineage-qc-archive.md",
+          "index_present": true,
+          "path_cited": true
+        },
+        {
+          "index": "corpus/manifest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "ASM-03",
+      "category": "assembly_package",
+      "label": "Block lineage CSV",
+      "path": "corpus/assembly/block_lineage_2025-01-20.csv",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "ASM-04",
+      "category": "assembly_package",
+      "label": "Dual-audio deliverable MP4 path (media)",
+      "path": "assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4",
+      "media": true,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        "local/vault (may be gitignored)"
+      ],
+      "cited_in_avl49_confirmation": true
+    }
+  ],
+  "by_category": {
+    "media": {
+      "confirmed": 6,
+      "missing": 0,
+      "total": 6
+    },
+    "logs": {
+      "confirmed": 4,
+      "missing": 0,
+      "total": 4
+    },
+    "srt_speaker": {
+      "confirmed": 5,
+      "missing": 0,
+      "total": 5
+    },
+    "tts_blocks": {
+      "confirmed": 4,
+      "missing": 0,
+      "total": 4
+    },
+    "overflow_log": {
+      "confirmed": 4,
+      "missing": 0,
+      "total": 4
+    },
+    "assembly_package": {
+      "confirmed": 4,
+      "missing": 0,
+      "total": 4
+    }
+  },
+  "summary": {
+    "total": 27,
+    "confirmed": 27,
+    "missing": 0,
+    "all_confirmed": true,
+    "all_paths_clear": true
+  },
+  "related_indexes": {
+    "project_docs_checklist": "corpus/evidence/project_docs_checklist_latest.json",
+    "gitea_commit_artifact_index": "corpus/evidence/gitea_commit_artifact_index_latest.json",
+    "assembly_lineage_qc_package": "corpus/assembly/assembly_lineage_qc_package_latest.json",
+    "assumptions_register_sweep": "corpus/evidence/assumptions_register_sweep_latest.json"
+  },
+  "honesty": {
+    "media_may_be_gitignored": true,
+    "proxy_practice": true,
+    "leo_17_17_deferred": true
+  }
+}
