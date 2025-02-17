@@ -108,5 +108,10 @@
   "selected_gitea_commit_artifact_index_id": "gitea_commit_artifact_index_2025-02-13",
   "selected_required_artifacts_confirmation": "corpus/evidence/required_artifacts_confirmation_2025-02-14.json",
   "selected_required_artifacts_confirmation_id": "required_artifacts_confirmation_2025-02-14",
-  "required_artifacts_paths_confirmed": true
+  "required_artifacts_paths_confirmed": true,
+  "selected_track_a_evidence_pack": "corpus/evidence/track_a_evidence_pack_s0_s7_2025-02-17.json",
+  "selected_track_a_evidence_pack_id": "track_a_evidence_pack_s0_s7_2025-02-17",
+  "track_a_package_accepted": true,
+  "track_a_package_accepted_date": "2025-02-17",
+  "track_a_accepted_by": "Olivier Gingras-Audet"
 }

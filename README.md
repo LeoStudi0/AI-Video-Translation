@@ -87,10 +87,11 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-43 uncertainty board period status](docs/s7/uncertainty-board-period-status.md) — 2025-01-17 (Olivier)
 - [AVL-44 assembly lineage QC archive](docs/s7/assembly-lineage-qc-archive.md) — 2025-01-20 (Emmanuel)
 
-## Sprint 8 (in progress — local)
+## Sprint 8 (complete — local)
 
 - [AVL-45 S7 assembly bug triage](docs/s8/s7-assembly-bug-triage.md) — 2025-02-10 (Emmanuel)
 - [AVL-46 project documentation checklist](docs/s8/project-documentation-checklist.md) — 2025-02-11 (Daphne)
 - [AVL-47 Assumptions Register sweep](docs/s8/assumptions-register-sweep.md) — 2025-02-12 (Marie-Philippe)
 - [AVL-48 Gitea commit / artifact index](docs/s8/gitea-commit-artifact-index.md) — 2025-02-13 (Daphne)
 - [AVL-49 required artifacts path confirmation](docs/s8/required-artifacts-path-confirmation.md) — 2025-02-14 (Emmanuel)
+- [AVL-50 Track A package acceptance](docs/s8/track-a-package-acceptance.md) — 2025-02-17 (Olivier)

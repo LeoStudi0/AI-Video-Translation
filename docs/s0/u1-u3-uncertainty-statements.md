@@ -62,6 +62,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 
 **S7 uncertainty board (AVL-43, 2025-01-17):** Period status recorded: **U1 Open**; **U2 Partially resolved**; **U3 Partially resolved**. Next hypotheses noted for **S9** (U1) and **S10** (U2/U3). See `docs/s7/uncertainty-board-period-status.md`.
 
+**S8 Evidence Gate (AVL-50, 2025-02-17):** Technical Direction (Olivier) **accepted** Track A core experiment evidence pack `track_a_evidence_pack_s0_s7_2025-02-17` for S0–S7 outcomes (separation decision, corpus, timing, assembly). Working statuses **unchanged**: U1 Open / U2 Partial / U3 Partial. See `docs/s8/track-a-package-acceptance.md`.
+
 ---
 
 ## Prioritization
@@ -69,6 +71,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 **U1 → U2 → U3 → system integration → evidence pack**
 
 **Continuity (after S7 board):** S9 → U1 hypotheses; S10 → U2/U3 hypotheses (board AVL-43).
+
+**Track A acceptance (AVL-50):** S0–S7 evidence pack accepted; S9/S10 must not rewrite accepted Track A negative/partial findings.
 
 ## Technical Direction acceptance
 
