@@ -96,11 +96,53 @@
           "path": "docs/experiment-log.md",
           "status": "Present",
           "location": "docs/experiment-log.md (Repo: gitea…/leo-studio/ai-video)"
+        },
+        {
+          "id": "REPO-13",
+          "label": "Assumptions Register sweep (AVL-47)",
+          "path": "docs/s8/assumptions-register-sweep.md",
+          "status": "Present",
+          "location": "docs/s8/assumptions-register-sweep.md"
+        },
+        {
+          "id": "REPO-14",
+          "label": "Gitea commit/artifact index (AVL-48)",
+          "path": "docs/s8/gitea-commit-artifact-index.md",
+          "status": "Present",
+          "location": "docs/s8/gitea-commit-artifact-index.md"
+        },
+        {
+          "id": "REPO-15",
+          "label": "Required artifacts path confirmation (AVL-49)",
+          "path": "docs/s8/required-artifacts-path-confirmation.md",
+          "status": "Present",
+          "location": "docs/s8/required-artifacts-path-confirmation.md"
+        },
+        {
+          "id": "REPO-16",
+          "label": "Track A package acceptance (AVL-50)",
+          "path": "docs/s8/track-a-package-acceptance.md",
+          "status": "Present",
+          "location": "docs/s8/track-a-package-acceptance.md"
+        },
+        {
+          "id": "REPO-17",
+          "label": "Track A evidence pack JSON",
+          "path": "corpus/evidence/track_a_evidence_pack_latest.json",
+          "status": "Present",
+          "location": "corpus/evidence/track_a_evidence_pack_latest.json"
+        },
+        {
+          "id": "REPO-18",
+          "label": "U1 continuity readiness gate",
+          "path": "scripts/check_u1_continuity_ready.py",
+          "status": "Present",
+          "location": "scripts/check_u1_continuity_ready.py"
         }
       ],
       "counts": {
-        "total": 12,
-        "present": 12,
+        "total": 18,
+        "present": 18,
         "missing": 0
       }
     },
@@ -586,8 +628,8 @@
     }
   ],
   "summary": {
-    "items_total": 71,
-    "present": 71,
+    "items_total": 77,
+    "present": 77,
     "missing": 0,
     "all_required_present": true,
     "run_date_iso": "2026-07-24",

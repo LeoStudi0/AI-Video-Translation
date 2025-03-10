@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025; S9 = 10–21 Mar 2025
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -56,3 +56,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-02-13 | S8 | AVL-48 | Index Gitea commits and experiment artifact paths | Complete: 46 commits + script tips + vault paths; TS/Sprint→ticket→SHA→files traceability. Owner: Daphne. |
 | 2025-02-14 | S8 | AVL-49 | Confirm required project artifacts stored with clear paths | Complete: 27/27 Confirmed (media, logs, SRT/speaker, TTS, overflow, assembly) in evidence index. Owner: Emmanuel. |
 | 2025-02-17 | S8 | AVL-50 | Track A package acceptance for core experiments | Accepted: S0–S7 evidence pack (separation, corpus, timing, assembly); U1 Open / U2–U3 Partial unchanged. Owner: Olivier. |
+| 2025-03-10 | S9 | AVL-51 | Triage and fix bugs from S8 evidence work | Complete: immutable dated snapshots; Track A in evidence gate; U1 continuity gate; Bugs EVD-01..06. Owner: Daphne. |

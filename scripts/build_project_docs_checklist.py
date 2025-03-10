@@ -11,8 +11,12 @@ from __future__ import annotations
 import json
 from datetime import date
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
+
 DATE = "2025-02-11"
 OUT_DOCS = ROOT / "docs" / "s8"
 OUT_CORPUS = ROOT / "corpus" / "evidence"
@@ -82,6 +86,12 @@ def main() -> int:
         {"id": "REPO-10", "label": "Evidence readiness gate script", **status_for(ROOT / "scripts" / "check_evidence_ready.py")},
         {"id": "REPO-11", "label": ".env.example (no secrets)", **status_for(ROOT / ".env.example")},
         {"id": "REPO-12", "label": "Gitea remote recorded in README/experiment log", **status_for(ROOT / "docs" / "experiment-log.md")},
+        {"id": "REPO-13", "label": "Assumptions Register sweep (AVL-47)", **status_for(ROOT / "docs" / "s8" / "assumptions-register-sweep.md")},
+        {"id": "REPO-14", "label": "Gitea commit/artifact index (AVL-48)", **status_for(ROOT / "docs" / "s8" / "gitea-commit-artifact-index.md")},
+        {"id": "REPO-15", "label": "Required artifacts path confirmation (AVL-49)", **status_for(ROOT / "docs" / "s8" / "required-artifacts-path-confirmation.md")},
+        {"id": "REPO-16", "label": "Track A package acceptance (AVL-50)", **status_for(ROOT / "docs" / "s8" / "track-a-package-acceptance.md")},
+        {"id": "REPO-17", "label": "Track A evidence pack JSON", **status_for(ROOT / "corpus" / "evidence" / "track_a_evidence_pack_latest.json")},
+        {"id": "REPO-18", "label": "U1 continuity readiness gate", **status_for(ROOT / "scripts" / "check_u1_continuity_ready.py")},
     ]
     # annotate Gitea
     for it in repo_items:
@@ -234,16 +244,15 @@ def main() -> int:
     json_path = OUT_CORPUS / f"project_docs_checklist_{DATE}.json"
     latest = OUT_CORPUS / "project_docs_checklist_latest.json"
     payload = json.dumps(checklist, indent=2, ensure_ascii=False) + "\n"
-    json_path.write_text(payload, encoding="utf-8")
-    latest.write_text(payload, encoding="utf-8")
-
-    # Also write docs/s8 JSON twin for easy browse
-    (OUT_DOCS / f"project_docs_checklist_{DATE}.json").write_text(payload, encoding="utf-8")
+    twin = OUT_DOCS / f"project_docs_checklist_{DATE}.json"
+    meta = write_dated_immutable(json_path, latest, payload, twins=[twin])
+    if meta["dated_kept_immutable"]:
+        print(f"KEEP dated snapshot (immutable): {json_path.relative_to(ROOT)}")
 
     man_path = ROOT / "corpus" / "manifest.json"
     if man_path.exists():
         man = json.loads(man_path.read_text(encoding="utf-8"))
-        man["selected_project_docs_checklist"] = str(json_path.relative_to(ROOT)).replace("\\", "/")
+        man["selected_project_docs_checklist"] = str(latest.relative_to(ROOT)).replace("\\", "/")
         man["selected_project_docs_checklist_id"] = checklist["checklist_id"]
         man_path.write_text(json.dumps(man, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -255,7 +264,7 @@ def main() -> int:
         for i in s["items"]:
             if i["status"] == "Missing":
                 print(f"    MISSING {i['id']} {i['label']} -> {i['path']}")
-    print(f"Wrote {json_path.relative_to(ROOT)}")
+    print(f"Latest: {latest.relative_to(ROOT)}")
     return 0 if checklist["summary"]["missing"] == 0 else 0  # index always succeeds; missing is recorded
 
 

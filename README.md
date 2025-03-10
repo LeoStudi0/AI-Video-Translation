@@ -95,3 +95,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-48 Gitea commit / artifact index](docs/s8/gitea-commit-artifact-index.md) — 2025-02-13 (Daphne)
 - [AVL-49 required artifacts path confirmation](docs/s8/required-artifacts-path-confirmation.md) — 2025-02-14 (Emmanuel)
 - [AVL-50 Track A package acceptance](docs/s8/track-a-package-acceptance.md) — 2025-02-17 (Olivier)
+
+## Sprint 9 (in progress — local)
+
+- [AVL-51 S8 evidence bug triage](docs/s9/s8-evidence-bug-triage.md) — 2025-03-10 (Daphne)

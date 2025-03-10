@@ -51,6 +51,9 @@ def main() -> int:
     voice_map = ROOT / "corpus" / "tts" / "speaker_voice_map_latest.json"
     voice_lookup = ROOT / "corpus" / "tts" / "voice_lookup_latest.json"
     pkg_path = ROOT / "corpus" / "assembly" / "assembly_lineage_qc_package_latest.json"
+    track_a = ROOT / "corpus" / "evidence" / "track_a_evidence_pack_latest.json"
+    track_a_doc = ROOT / "docs" / "s8" / "track-a-package-acceptance.md"
+    path_confirm = ROOT / "corpus" / "evidence" / "required_artifacts_confirmation_latest.json"
 
     for label, path in (
         ("assembly_latest", asm_path),
@@ -58,9 +61,19 @@ def main() -> int:
         ("speaker_voice_map", voice_map),
         ("voice_lookup", voice_lookup),
         ("assembly_package", pkg_path),
+        ("track_a_evidence_pack", track_a),
+        ("track_a_acceptance_doc", track_a_doc),
+        ("required_artifacts_confirmation", path_confirm),
     ):
         if not path.exists():
             errors.append(f"missing {label}: {path.relative_to(ROOT).as_posix()}")
+
+    if track_a.exists():
+        ta = load_json(track_a)
+        if ta.get("decision") != "Accepted":
+            errors.append(f"Track A pack decision is {ta.get('decision')!r}, expected Accepted")
+        if ta.get("package_id") is None:
+            errors.append("Track A pack missing package_id")
 
     if asm_path.exists():
         asm = load_json(asm_path)

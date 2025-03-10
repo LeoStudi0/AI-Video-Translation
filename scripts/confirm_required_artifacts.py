@@ -10,8 +10,12 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
+
 DATE = "2025-02-14"
 OUT_EV = ROOT / "corpus" / "evidence"
 OUT_DOCS = ROOT / "docs" / "s8"
@@ -399,19 +403,17 @@ def main() -> int:
     OUT_DOCS.mkdir(parents=True, exist_ok=True)
     payload = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
     dated = OUT_EV / f"required_artifacts_confirmation_{DATE}.json"
-    dated.write_text(payload, encoding="utf-8")
-    (OUT_EV / "required_artifacts_confirmation_latest.json").write_text(
-        payload, encoding="utf-8"
-    )
-    (OUT_DOCS / f"required_artifacts_confirmation_{DATE}.json").write_text(
-        payload, encoding="utf-8"
-    )
+    latest = OUT_EV / "required_artifacts_confirmation_latest.json"
+    twin = OUT_DOCS / f"required_artifacts_confirmation_{DATE}.json"
+    meta = write_dated_immutable(dated, latest, payload, twins=[twin])
+    if meta["dated_kept_immutable"]:
+        print(f"KEEP dated snapshot (immutable): {dated.relative_to(ROOT)}")
 
     man = ROOT / "corpus" / "manifest.json"
     if man.exists():
         m = json.loads(man.read_text(encoding="utf-8"))
         m["selected_required_artifacts_confirmation"] = str(
-            dated.relative_to(ROOT)
+            latest.relative_to(ROOT)
         ).replace("\\", "/")
         m["selected_required_artifacts_confirmation_id"] = report["confirmation_id"]
         m["required_artifacts_paths_confirmed"] = bool(report["summary"]["all_confirmed"])
@@ -427,7 +429,7 @@ def main() -> int:
     for r in rows:
         if r["status"] != "Confirmed":
             print(f"  MISSING {r['id']} {r['path']}")
-    print(f"Wrote {dated.relative_to(ROOT)}")
+    print(f"Latest: {latest.relative_to(ROOT)}")
     return 0 if report["summary"]["all_confirmed"] else 1
 
 

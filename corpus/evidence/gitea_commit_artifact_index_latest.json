@@ -10,9 +10,9 @@
   "gitea": {
     "repo_url": "https://gitea.personalsoftware.space/leo-studio/ai-video",
     "clone_https": "https://gitea.personalsoftware.space/leo-studio/ai-video.git",
-    "head_sha": "40db523fbfec4d3273f410fedf8b8638d9fd0a9f",
-    "head_short_sha": "40db523",
-    "head_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/40db523fbfec4d3273f410fedf8b8638d9fd0a9f"
+    "head_sha": "864681fa6301492dc1c957608117fd72bd7c8f88",
+    "head_short_sha": "864681f",
+    "head_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/864681fa6301492dc1c957608117fd72bd7c8f88"
   },
   "purpose": "Index relevant Gitea commits, script tip versions, and vault paths so evidence is traceable from Sprint/Test IDs to stored files.",
   "entries": [
@@ -1320,14 +1320,13 @@
       ],
       "commit": {
         "ticket": "AVL-48",
-        "sha": null,
-        "short_sha": "pending_commit",
+        "sha": "84094fa0d7473cb148b49dafc56354e495a81bb7",
+        "short_sha": "84094fa",
         "date": "2025-02-13",
         "author": "Daphne Messier",
         "email": "daphne@leo.studio",
-        "subject": "AVL-48 Index Gitea commits and experiment artifact paths (pending operator commit)",
-        "url": null,
-        "note": "Indexed at working tree; SHA filled after Daphne commit/push"
+        "subject": "AVL-48 Index Gitea commits and experiment artifact paths.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/84094fa0d7473cb148b49dafc56354e495a81bb7"
       },
       "artifacts": [
         {
@@ -1337,6 +1336,92 @@
         },
         {
           "path": "corpus/evidence/gitea_commit_artifact_index_2025-02-13.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-49",
+      "sprint": "S8",
+      "test_ids": [
+        "TS-16"
+      ],
+      "commit": {
+        "ticket": "AVL-49",
+        "sha": "b3078fc15ff991daf0a45dacb41a3823256170f4",
+        "short_sha": "b3078fc",
+        "date": "2025-02-14",
+        "author": "Emmanuel Campeau",
+        "email": "emmanuel@leo.studio",
+        "subject": "AVL-49 Confirm required project artifacts stored with clear paths.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/b3078fc15ff991daf0a45dacb41a3823256170f4"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/required-artifacts-path-confirmation.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/evidence/required_artifacts_confirmation_2025-02-14.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-50",
+      "sprint": "S8",
+      "test_ids": [
+        "TS-16"
+      ],
+      "commit": {
+        "ticket": "AVL-50",
+        "sha": "864681fa6301492dc1c957608117fd72bd7c8f88",
+        "short_sha": "864681f",
+        "date": "2025-02-17",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-50 Track A package acceptance for core experiments.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/864681fa6301492dc1c957608117fd72bd7c8f88"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s8/track-a-package-acceptance.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/evidence/track_a_evidence_pack_s0_s7_2025-02-17.json",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-51",
+      "sprint": "S9",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-51",
+        "sha": null,
+        "short_sha": "pending_commit",
+        "date": "2025-03-10",
+        "author": "Daphne Messier",
+        "email": "daphne@leo.studio",
+        "subject": "AVL-51 Triage and fix bugs found in S8 evidence work (pending operator commit)",
+        "url": null,
+        "note": "Indexed at working tree; SHA filled after Daphne commit/push"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s9/s8-evidence-bug-triage.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_u1_continuity_ready.py",
           "present": true,
           "note": null
         }
@@ -1419,7 +1504,9 @@
     "TS-16": [
       "AVL-46",
       "AVL-47",
-      "AVL-48"
+      "AVL-48",
+      "AVL-49",
+      "AVL-50"
     ]
   },
   "script_tips": [
@@ -1594,6 +1681,30 @@
     {
       "path": "scripts/index_gitea_commits_artifacts.py",
       "present": true,
+      "tip_short_sha": "84094fa",
+      "tip_subject": "AVL-48 Index Gitea commits and experiment artifact paths.",
+      "tip_date": "2025-02-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/84094fa0d7473cb148b49dafc56354e495a81bb7"
+    },
+    {
+      "path": "scripts/confirm_required_artifacts.py",
+      "present": true,
+      "tip_short_sha": "b3078fc",
+      "tip_subject": "AVL-49 Confirm required project artifacts stored with clear paths.",
+      "tip_date": "2025-02-14",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/b3078fc15ff991daf0a45dacb41a3823256170f4"
+    },
+    {
+      "path": "scripts/check_u1_continuity_ready.py",
+      "present": true,
+      "tip_short_sha": null,
+      "tip_subject": null,
+      "tip_date": null,
+      "tip_url": null
+    },
+    {
+      "path": "scripts/evidence_io.py",
+      "present": true,
       "tip_short_sha": null,
       "tip_subject": null,
       "tip_date": null,
@@ -1676,10 +1787,10 @@
   ],
   "missing_commit_tickets": [],
   "summary": {
-    "tickets_indexed": 47,
-    "commits_found": 46,
+    "tickets_indexed": 50,
+    "commits_found": 49,
     "commits_pending": 1,
-    "scripts_tipped": 21,
+    "scripts_tipped": 23,
     "vault_paths_present": 12
   },
   "honesty": {

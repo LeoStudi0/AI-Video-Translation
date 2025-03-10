@@ -1,0 +1,57 @@
+{
+  "ticket": "AVL-51",
+  "sprint": "S9",
+  "date_recorded": "2025-03-10",
+  "owner": "Daphne Messier",
+  "gitea_user": "daphne-leo-studio",
+  "document": "docs/s9/s8-evidence-bug-triage.md",
+  "bugs": [
+    {
+      "id": "BUG-EVD-01",
+      "title": "[EVD] Evidence scanners overwrite dated S8 freeze JSON on re-run",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-EVD-02",
+      "title": "[EVD] Evidence readiness gate skipped Track A package acceptance",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-EVD-03",
+      "title": "[EVD] No U1 continuity readiness gate before S9 stereo/stem tests",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-EVD-04",
+      "title": "[EVD] Project docs checklist missing Track A / S8 acceptance artifacts",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-EVD-05",
+      "title": "[EVD] Gitea commit index incomplete for AVL-49/50",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-EVD-06",
+      "title": "[EVD] Prior QC abrupt joins / overflow spill retained",
+      "severity": "deferred",
+      "state": "deferred",
+      "youtrack_type": "Bug"
+    }
+  ],
+  "gates": {
+    "check_evidence_ready": "scripts/check_evidence_ready.py",
+    "check_u1_continuity_ready": "scripts/check_u1_continuity_ready.py",
+    "status": "pass"
+  }
+}

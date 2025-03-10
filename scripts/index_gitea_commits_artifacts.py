@@ -9,9 +9,13 @@ from __future__ import annotations
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
+
 DATE = "2025-02-13"
 GITEA = "https://gitea.personalsoftware.space/leo-studio/ai-video"
 COMMIT_URL = GITEA + "/commit/{sha}"
@@ -65,6 +69,9 @@ TICKET_META: dict[str, dict] = {
     "AVL-46": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/project-documentation-checklist.md", "corpus/evidence/project_docs_checklist_2025-02-11.json"]},
     "AVL-47": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/assumptions-register-sweep.md", "corpus/evidence/assumptions_register_sweep_2025-02-12.json"]},
     "AVL-48": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/gitea-commit-artifact-index.md", "corpus/evidence/gitea_commit_artifact_index_2025-02-13.json"]},
+    "AVL-49": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/required-artifacts-path-confirmation.md", "corpus/evidence/required_artifacts_confirmation_2025-02-14.json"]},
+    "AVL-50": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/track-a-package-acceptance.md", "corpus/evidence/track_a_evidence_pack_s0_s7_2025-02-17.json"]},
+    "AVL-51": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/s8-evidence-bug-triage.md", "scripts/check_u1_continuity_ready.py"]},
 }
 
 KEY_SCRIPTS = [
@@ -90,6 +97,9 @@ KEY_SCRIPTS = [
     "scripts/check_evidence_ready.py",
     "scripts/build_project_docs_checklist.py",
     "scripts/index_gitea_commits_artifacts.py",
+    "scripts/confirm_required_artifacts.py",
+    "scripts/check_u1_continuity_ready.py",
+    "scripts/evidence_io.py",
 ]
 
 VAULT_PATHS = [
@@ -206,24 +216,37 @@ def main() -> int:
             "commit": c,
             "artifacts": art,
         }
-        if not c and ticket != "AVL-48":
+        if not c and ticket not in ("AVL-48", "AVL-51"):
             missing_commits.append(ticket)
         entries.append(entry)
 
-    # AVL-48: this index may be uncommitted at build time
+    # Pending operator commit placeholders for in-progress index tickets
     for e in entries:
-        if e["ticket"] == "AVL-48" and e["commit"] is None:
-            e["commit"] = {
-                "ticket": "AVL-48",
-                "sha": None,
-                "short_sha": "pending_commit",
-                "date": DATE,
-                "author": "Daphne Messier",
-                "email": "daphne@leo.studio",
-                "subject": "AVL-48 Index Gitea commits and experiment artifact paths (pending operator commit)",
-                "url": None,
-                "note": "Indexed at working tree; SHA filled after Daphne commit/push",
-            }
+        if e["ticket"] in ("AVL-48", "AVL-51") and e["commit"] is None:
+            if e["ticket"] == "AVL-48":
+                e["commit"] = {
+                    "ticket": "AVL-48",
+                    "sha": None,
+                    "short_sha": "pending_commit",
+                    "date": DATE,
+                    "author": "Daphne Messier",
+                    "email": "daphne@leo.studio",
+                    "subject": "AVL-48 Index Gitea commits and experiment artifact paths (pending operator commit)",
+                    "url": None,
+                    "note": "Indexed at working tree; SHA filled after Daphne commit/push",
+                }
+            else:
+                e["commit"] = {
+                    "ticket": "AVL-51",
+                    "sha": None,
+                    "short_sha": "pending_commit",
+                    "date": "2025-03-10",
+                    "author": "Daphne Messier",
+                    "email": "daphne@leo.studio",
+                    "subject": "AVL-51 Triage and fix bugs found in S8 evidence work (pending operator commit)",
+                    "url": None,
+                    "note": "Indexed at working tree; SHA filled after Daphne commit/push",
+                }
 
     scripts = [script_tip(s) for s in KEY_SCRIPTS]
     vault = []
@@ -287,14 +310,16 @@ def main() -> int:
     out_ev.mkdir(parents=True, exist_ok=True)
     payload = json.dumps(index, indent=2, ensure_ascii=False) + "\n"
     dated = out_ev / f"gitea_commit_artifact_index_{DATE}.json"
-    dated.write_text(payload, encoding="utf-8")
-    (out_ev / "gitea_commit_artifact_index_latest.json").write_text(payload, encoding="utf-8")
-    (out_docs / f"gitea_commit_artifact_index_{DATE}.json").write_text(payload, encoding="utf-8")
+    latest = out_ev / "gitea_commit_artifact_index_latest.json"
+    twin = out_docs / f"gitea_commit_artifact_index_{DATE}.json"
+    meta = write_dated_immutable(dated, latest, payload, twins=[twin])
+    if meta["dated_kept_immutable"]:
+        print(f"KEEP dated snapshot (immutable): {dated.relative_to(ROOT)}")
 
     man = ROOT / "corpus" / "manifest.json"
     if man.exists():
         m = json.loads(man.read_text(encoding="utf-8"))
-        m["selected_gitea_commit_artifact_index"] = str(dated.relative_to(ROOT)).replace("\\", "/")
+        m["selected_gitea_commit_artifact_index"] = str(latest.relative_to(ROOT)).replace("\\", "/")
         m["selected_gitea_commit_artifact_index_id"] = index["index_id"]
         man.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -304,7 +329,7 @@ def main() -> int:
     print(f"Scripts tipped: {index['summary']['scripts_tipped']}")
     if missing_commits:
         print("Missing discrete commits:", ", ".join(missing_commits))
-    print(f"Wrote {dated.relative_to(ROOT)}")
+    print(f"Latest: {latest.relative_to(ROOT)}")
     return 0
 
 
