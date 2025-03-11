@@ -113,5 +113,7 @@
   "selected_track_a_evidence_pack_id": "track_a_evidence_pack_s0_s7_2025-02-17",
   "track_a_package_accepted": true,
   "track_a_package_accepted_date": "2025-02-17",
-  "track_a_accepted_by": "Olivier Gingras-Audet"
+  "track_a_accepted_by": "Olivier Gingras-Audet",
+  "selected_u1_test_masters": "corpus/u1_continuity/u1_test_masters_2025-03-11.json",
+  "selected_u1_test_masters_id": "u1_test_masters_2025-03-11"
 }

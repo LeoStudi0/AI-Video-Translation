@@ -1,0 +1,163 @@
+{
+  "ticket": "AVL-52",
+  "sprint": "S9",
+  "date_recorded": "2025-03-11",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "document": "docs/s9/u1-higher-quality-test-masters.md",
+  "hypothesis_ids": [
+    "H-U1-S9-01",
+    "H-U1-S9-02",
+    "H-U1-S9-03"
+  ],
+  "mono_gate_preserved": true,
+  "avl12_rewrite_forbidden": true,
+  "masters": [
+    {
+      "master_id": "TM_BASE_MONO16",
+      "class": "leo_shaped_baseline",
+      "channels": 1,
+      "sample_rate_hz": 16000,
+      "stems_available": false,
+      "path": "assets/s9/u1_masters/TM_BASE_MONO16/proxy_leo_shaped_mono_16k.wav",
+      "probe": {
+        "codec": "pcm_s16le",
+        "sample_rate_hz": 16000,
+        "channels": 1,
+        "channel_layout": null,
+        "duration_s": 60.023563
+      },
+      "purpose": "Match Leo documentary shape (mono 16 kHz) for fair A/B vs higher-quality classes",
+      "rights": {
+        "status": "project_proxy_derivative",
+        "note": "Derived from proxy_fr_youtube_short_story.mp4 for internal R&D only. Not Leo documentary master. Not for external redistribution."
+      }
+    },
+    {
+      "master_id": "TM_STEREO_MIX",
+      "class": "stereo_mixed_no_stems",
+      "channels": 2,
+      "sample_rate_hz": 44100,
+      "stems_available": false,
+      "path": "assets/s9/u1_masters/TM_STEREO_MIX/proxy_stereo_44100.wav",
+      "source_mp4": "assets/source/proxy_fr_youtube_short_story.mp4",
+      "probe": {
+        "codec": "pcm_s16le",
+        "sample_rate_hz": 44100,
+        "channels": 2,
+        "channel_layout": null,
+        "duration_s": 60.023583
+      },
+      "purpose": "Stereo mixed master vs mono baseline (H-U1-S9-01 material class)",
+      "rights": {
+        "status": "project_proxy_practice",
+        "note": "YouTube French learner short used as S0–S8 proxy. Rights limited to internal project vault / R&D comparison. Not a claim of production license for commercial release."
+      }
+    },
+    {
+      "master_id": "TM_STEM_AVAILABLE",
+      "class": "stem_available_estimated",
+      "channels": "per_stem",
+      "sample_rate_hz": 44100,
+      "stems_available": true,
+      "path": "assets/s9/u1_masters/TM_STEM_AVAILABLE",
+      "clips": [
+        {
+          "clip_id": "01_isolated_speech",
+          "vocals": "assets/s9/u1_masters/TM_STEM_AVAILABLE/01_isolated_speech/stem_vocals.wav",
+          "instrumental_bed": "assets/s9/u1_masters/TM_STEM_AVAILABLE/01_isolated_speech/stem_instrumental_bed.wav",
+          "remix_stereo": "assets/s9/u1_masters/TM_STEM_AVAILABLE/01_isolated_speech/remix_stereo_from_stems.wav",
+          "stem_origin": "assets/s1/demucs/htdemucs/01_isolated_speech",
+          "stem_type": "algorithmic_demucs_htdemucs_estimate"
+        },
+        {
+          "clip_id": "02_speech_over_music",
+          "vocals": "assets/s9/u1_masters/TM_STEM_AVAILABLE/02_speech_over_music/stem_vocals.wav",
+          "instrumental_bed": "assets/s9/u1_masters/TM_STEM_AVAILABLE/02_speech_over_music/stem_instrumental_bed.wav",
+          "remix_stereo": "assets/s9/u1_masters/TM_STEM_AVAILABLE/02_speech_over_music/remix_stereo_from_stems.wav",
+          "stem_origin": "assets/s1/demucs/htdemucs/02_speech_over_music",
+          "stem_type": "algorithmic_demucs_htdemucs_estimate"
+        },
+        {
+          "clip_id": "03_overlapping_dialogue",
+          "vocals": "assets/s9/u1_masters/TM_STEM_AVAILABLE/03_overlapping_dialogue/stem_vocals.wav",
+          "instrumental_bed": "assets/s9/u1_masters/TM_STEM_AVAILABLE/03_overlapping_dialogue/stem_instrumental_bed.wav",
+          "remix_stereo": "assets/s9/u1_masters/TM_STEM_AVAILABLE/03_overlapping_dialogue/remix_stereo_from_stems.wav",
+          "stem_origin": "assets/s1/demucs/htdemucs/03_overlapping_dialogue",
+          "stem_type": "algorithmic_demucs_htdemucs_estimate"
+        },
+        {
+          "clip_id": "04_high_sfx",
+          "vocals": "assets/s9/u1_masters/TM_STEM_AVAILABLE/04_high_sfx/stem_vocals.wav",
+          "instrumental_bed": "assets/s9/u1_masters/TM_STEM_AVAILABLE/04_high_sfx/stem_instrumental_bed.wav",
+          "remix_stereo": "assets/s9/u1_masters/TM_STEM_AVAILABLE/04_high_sfx/remix_stereo_from_stems.wav",
+          "stem_origin": "assets/s1/demucs/htdemucs/04_high_sfx",
+          "stem_type": "algorithmic_demucs_htdemucs_estimate"
+        }
+      ],
+      "purpose": "Stem-available class for U1 continuity: vocals + instrumental bed from Demucs htdemucs (estimated). Compare bed preservation when stems exist.",
+      "rights": {
+        "status": "project_proxy_algorithmic_derivative",
+        "note": "Stems are Demucs estimates from the same proxy — not production stems from Leo documentary. Internal R&D comparison only."
+      },
+      "honesty": "Estimated stems ≠ clean production stems; still a different material class than mono-only."
+    },
+    {
+      "master_id": "TM_LEO_DOC_DEFERRED",
+      "class": "leo_documentary_master",
+      "channels": 1,
+      "sample_rate_hz": 16000,
+      "stems_available": false,
+      "path": null,
+      "status": "not_selected_this_card",
+      "purpose": "True Leo ~17:17 mono 16 kHz documentary — Track A baseline context only",
+      "rights": {
+        "status": "leo_studio_owned_deferred",
+        "note": "Leo documentary master remains the Track A negative-finding context. Not re-exported here; S9 uses proxy-derived higher-quality classes only."
+      }
+    }
+  ],
+  "source_differences": [
+    {
+      "vs": "TM_BASE_MONO16",
+      "field": "channels",
+      "baseline": 1,
+      "TM_STEREO_MIX": 2,
+      "TM_STEM_AVAILABLE": "stems + remix stereo",
+      "TM_LEO_DOC_DEFERRED": 1
+    },
+    {
+      "vs": "TM_BASE_MONO16",
+      "field": "sample_rate_hz",
+      "baseline": 16000,
+      "TM_STEREO_MIX": 44100,
+      "TM_STEM_AVAILABLE": 44100,
+      "TM_LEO_DOC_DEFERRED": 16000
+    },
+    {
+      "vs": "TM_BASE_MONO16",
+      "field": "stems_available",
+      "baseline": false,
+      "TM_STEREO_MIX": false,
+      "TM_STEM_AVAILABLE": true,
+      "TM_LEO_DOC_DEFERRED": false
+    },
+    {
+      "vs": "TM_BASE_MONO16",
+      "field": "centre_channel_cues",
+      "baseline": "none (mono)",
+      "TM_STEREO_MIX": "possible L/R / mid-side cues",
+      "TM_STEM_AVAILABLE": "explicit vocals vs bed stems",
+      "TM_LEO_DOC_DEFERRED": "none (mono combined)"
+    }
+  ],
+  "selected_for_s9_tests": [
+    "TM_BASE_MONO16",
+    "TM_STEREO_MIX",
+    "TM_STEM_AVAILABLE"
+  ],
+  "not_selected": [
+    "TM_LEO_DOC_DEFERRED"
+  ],
+  "note": "Higher-quality = stereo and/or stem-available relative to mono 16 kHz baseline. Does not reverse Track A mono separation failure."
+}

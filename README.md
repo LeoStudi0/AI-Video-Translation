@@ -99,3 +99,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 9 (in progress — local)
 
 - [AVL-51 S8 evidence bug triage](docs/s9/s8-evidence-bug-triage.md) — 2025-03-10 (Daphne)
+- [AVL-52 U1 higher-quality test masters](docs/s9/u1-higher-quality-test-masters.md) — 2025-03-11 (Olivier)
