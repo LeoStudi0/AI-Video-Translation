@@ -58,3 +58,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-02-17 | S8 | AVL-50 | Track A package acceptance for core experiments | Accepted: S0–S7 evidence pack (separation, corpus, timing, assembly); U1 Open / U2–U3 Partial unchanged. Owner: Olivier. |
 | 2025-03-10 | S9 | AVL-51 | Triage and fix bugs from S8 evidence work | Complete: immutable dated snapshots; Track A in evidence gate; U1 continuity gate; Bugs EVD-01..06. Owner: Daphne. |
 | 2025-03-11 | S9 | AVL-52 | Obtain/select higher-quality U1 test masters | Complete: TM_BASE_MONO16 + TM_STEREO_MIX + TM_STEM_AVAILABLE selected; rights + source diffs vs mono 16 kHz documented. Owner: Olivier. |
+| 2025-03-12 | S9 | AVL-53 | Compare stereo/stems vs mono baseline | Complete: Demucs C1–C4; bed ~2% all classes; stereo/stem Δbed +0.005 vs mono — no usable bed; AVL-12 preserved. Owner: Emil. |
