@@ -1,0 +1,1064 @@
+{
+  "ticket": "AVL-54",
+  "sprint": "S9",
+  "date_recorded": "2025-03-13",
+  "owner": "Emil Karachun",
+  "gitea_user": "emil-leo-studio",
+  "document": "docs/s9/best-prior-dialogue-conditioned-rerun.md",
+  "hypothesis_ids": [
+    "H-U1-S9-02",
+    "H-U1-S9-03"
+  ],
+  "settings_path": "assets/s9/u1_rerun/2025-03-13/settings.json",
+  "media_root": "assets/s9/u1_rerun/2025-03-13",
+  "dialogue_timing_source": "corpus/v4_timing_boundary_correction/timing_windows.json",
+  "per_run": [
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_demucs_htdemucs__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.001759,
+      "bed_preservation_ratio": 0.0245,
+      "residual_dialogue_ratio": 0.0213,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_demucs_htdemucs__TM_BASE_MONO16.wav",
+      "rms_mix": 0.071744,
+      "rms_bed": 0.000418,
+      "bed_preservation_ratio": 0.0058,
+      "residual_dialogue_ratio": 0.0024,
+      "sample_rate_hz": 16000,
+      "frames": 192000
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "stem_oracle_instrumental",
+      "family": "best_prior",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/01_isolated_speech/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_stem_oracle_instrumental__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.070727,
+      "rms_bed": 0.001672,
+      "bed_preservation_ratio": 0.0236,
+      "residual_dialogue_ratio": 0.0212,
+      "sample_rate_hz": 44100,
+      "frames": 527730
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_centre_sub_side_only",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_ffmpeg_centre_sub_side_only__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.000311,
+      "bed_preservation_ratio": 0.0043,
+      "residual_dialogue_ratio": 0.0028,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_ffmpeg_recombined_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.061903,
+      "bed_preservation_ratio": 0.861,
+      "residual_dialogue_ratio": 0.7453,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_ffmpeg_recombined_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.067583,
+      "bed_preservation_ratio": 0.94,
+      "residual_dialogue_ratio": 0.9345,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_ffmpeg_recombined_eq_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.057237,
+      "bed_preservation_ratio": 0.7961,
+      "residual_dialogue_ratio": 0.6951,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          4.22,
+          12.0,
+          "BLK_0001"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_window_duck__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.029092,
+      "bed_preservation_ratio": 0.4046,
+      "residual_dialogue_ratio": 0.4793,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          4.22,
+          12.0,
+          "BLK_0001"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_window_duck__TM_BASE_MONO16.wav",
+      "rms_mix": 0.071744,
+      "rms_bed": 0.028983,
+      "bed_preservation_ratio": 0.404,
+      "residual_dialogue_ratio": 0.4783,
+      "sample_rate_hz": 16000,
+      "frames": 192000
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_eq",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          4.22,
+          12.0,
+          "BLK_0001"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_window_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.064359,
+      "bed_preservation_ratio": 0.8952,
+      "residual_dialogue_ratio": 0.8136,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_activity_blend__TM_STEREO_MIX.wav",
+      "rms_mix": 0.071897,
+      "rms_bed": 0.043019,
+      "bed_preservation_ratio": 0.5983,
+      "residual_dialogue_ratio": 0.6091,
+      "sample_rate_hz": 44100,
+      "frames": 529200
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_activity_blend__TM_BASE_MONO16.wav",
+      "rms_mix": 0.071744,
+      "rms_bed": 0.065497,
+      "bed_preservation_ratio": 0.9129,
+      "residual_dialogue_ratio": 0.9189,
+      "sample_rate_hz": 16000,
+      "frames": 192000
+    },
+    {
+      "clip_id": "01_isolated_speech",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/01_isolated_speech/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/01_isolated_speech/after_dlg_cond_activity_blend__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.070727,
+      "rms_bed": 0.042964,
+      "bed_preservation_ratio": 0.6075,
+      "residual_dialogue_ratio": 0.6164,
+      "sample_rate_hz": 44100,
+      "frames": 527730
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_demucs_htdemucs__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.001871,
+      "bed_preservation_ratio": 0.02,
+      "residual_dialogue_ratio": 0.0163,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_demucs_htdemucs__TM_BASE_MONO16.wav",
+      "rms_mix": 0.093657,
+      "rms_bed": 0.001848,
+      "bed_preservation_ratio": 0.0197,
+      "residual_dialogue_ratio": 0.009,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "stem_oracle_instrumental",
+      "family": "best_prior",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/02_speech_over_music/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_stem_oracle_instrumental__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.094005,
+      "rms_bed": 0.001907,
+      "bed_preservation_ratio": 0.0203,
+      "residual_dialogue_ratio": 0.0164,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_centre_sub_side_only",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_ffmpeg_centre_sub_side_only__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 5.9e-05,
+      "bed_preservation_ratio": 0.0006,
+      "residual_dialogue_ratio": 0.0004,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_ffmpeg_recombined_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.080285,
+      "bed_preservation_ratio": 0.8561,
+      "residual_dialogue_ratio": 0.7532,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_ffmpeg_recombined_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.089994,
+      "bed_preservation_ratio": 0.9597,
+      "residual_dialogue_ratio": 0.9712,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_ffmpeg_recombined_eq_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.075985,
+      "bed_preservation_ratio": 0.8103,
+      "residual_dialogue_ratio": 0.7324,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          1.8800000000000008,
+          "BLK_0001"
+        ],
+        [
+          1.8800000000000008,
+          8.64,
+          "BLK_0002"
+        ],
+        [
+          8.64,
+          15.0,
+          "BLK_0003"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_window_duck__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.007853,
+      "bed_preservation_ratio": 0.0837,
+      "residual_dialogue_ratio": 0.0854,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          1.8800000000000008,
+          "BLK_0001"
+        ],
+        [
+          1.8800000000000008,
+          8.64,
+          "BLK_0002"
+        ],
+        [
+          8.64,
+          15.0,
+          "BLK_0003"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_window_duck__TM_BASE_MONO16.wav",
+      "rms_mix": 0.093657,
+      "rms_bed": 0.007849,
+      "bed_preservation_ratio": 0.0838,
+      "residual_dialogue_ratio": 0.0846,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_eq",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          1.8800000000000008,
+          "BLK_0001"
+        ],
+        [
+          1.8800000000000008,
+          8.64,
+          "BLK_0002"
+        ],
+        [
+          8.64,
+          15.0,
+          "BLK_0003"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_window_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.080369,
+      "bed_preservation_ratio": 0.857,
+      "residual_dialogue_ratio": 0.755,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_activity_blend__TM_STEREO_MIX.wav",
+      "rms_mix": 0.093776,
+      "rms_bed": 0.054525,
+      "bed_preservation_ratio": 0.5814,
+      "residual_dialogue_ratio": 0.5688,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_activity_blend__TM_BASE_MONO16.wav",
+      "rms_mix": 0.093657,
+      "rms_bed": 0.078862,
+      "bed_preservation_ratio": 0.842,
+      "residual_dialogue_ratio": 0.8506,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "02_speech_over_music",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/02_speech_over_music/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/02_speech_over_music/after_dlg_cond_activity_blend__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.094005,
+      "rms_bed": 0.054566,
+      "bed_preservation_ratio": 0.5805,
+      "residual_dialogue_ratio": 0.5674,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_demucs_htdemucs__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.001879,
+      "bed_preservation_ratio": 0.0232,
+      "residual_dialogue_ratio": 0.0213,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_demucs_htdemucs__TM_BASE_MONO16.wav",
+      "rms_mix": 0.081013,
+      "rms_bed": 0.002148,
+      "bed_preservation_ratio": 0.0265,
+      "residual_dialogue_ratio": 0.0139,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "stem_oracle_instrumental",
+      "family": "best_prior",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/03_overlapping_dialogue/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_stem_oracle_instrumental__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.080691,
+      "rms_bed": 0.001918,
+      "bed_preservation_ratio": 0.0238,
+      "residual_dialogue_ratio": 0.0216,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_centre_sub_side_only",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_ffmpeg_centre_sub_side_only__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 7.1e-05,
+      "bed_preservation_ratio": 0.0009,
+      "residual_dialogue_ratio": 0.0006,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_ffmpeg_recombined_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.072523,
+      "bed_preservation_ratio": 0.8944,
+      "residual_dialogue_ratio": 0.7773,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_ffmpeg_recombined_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.077644,
+      "bed_preservation_ratio": 0.9576,
+      "residual_dialogue_ratio": 0.9678,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_ffmpeg_recombined_eq_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.06868,
+      "bed_preservation_ratio": 0.847,
+      "residual_dialogue_ratio": 0.754,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          3.3599999999999994,
+          "BLK_0003"
+        ],
+        [
+          3.5199999999999996,
+          11.560000000000002,
+          "BLK_0004"
+        ],
+        [
+          12.659999999999997,
+          15.0,
+          "BLK_0005"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_window_duck__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.010711,
+      "bed_preservation_ratio": 0.1321,
+      "residual_dialogue_ratio": 0.1219,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          3.3599999999999994,
+          "BLK_0003"
+        ],
+        [
+          3.5199999999999996,
+          11.560000000000002,
+          "BLK_0004"
+        ],
+        [
+          12.659999999999997,
+          15.0,
+          "BLK_0005"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_window_duck__TM_BASE_MONO16.wav",
+      "rms_mix": 0.081013,
+      "rms_bed": 0.010704,
+      "bed_preservation_ratio": 0.1321,
+      "residual_dialogue_ratio": 0.1199,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_eq",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          3.3599999999999994,
+          "BLK_0003"
+        ],
+        [
+          3.5199999999999996,
+          11.560000000000002,
+          "BLK_0004"
+        ],
+        [
+          12.659999999999997,
+          15.0,
+          "BLK_0005"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_window_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.072653,
+      "bed_preservation_ratio": 0.896,
+      "residual_dialogue_ratio": 0.7809,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_activity_blend__TM_STEREO_MIX.wav",
+      "rms_mix": 0.081084,
+      "rms_bed": 0.046381,
+      "bed_preservation_ratio": 0.572,
+      "residual_dialogue_ratio": 0.5573,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_activity_blend__TM_BASE_MONO16.wav",
+      "rms_mix": 0.081013,
+      "rms_bed": 0.067315,
+      "bed_preservation_ratio": 0.8309,
+      "residual_dialogue_ratio": 0.8291,
+      "sample_rate_hz": 16000,
+      "frames": 240000
+    },
+    {
+      "clip_id": "03_overlapping_dialogue",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/03_overlapping_dialogue/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/03_overlapping_dialogue/after_dlg_cond_activity_blend__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.080691,
+      "rms_bed": 0.046326,
+      "bed_preservation_ratio": 0.5741,
+      "residual_dialogue_ratio": 0.5579,
+      "sample_rate_hz": 44100,
+      "frames": 661500
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_demucs_htdemucs__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.002036,
+      "bed_preservation_ratio": 0.0223,
+      "residual_dialogue_ratio": 0.0214,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "demucs_htdemucs_two_stems",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_demucs_htdemucs__TM_BASE_MONO16.wav",
+      "rms_mix": 0.09107,
+      "rms_bed": 0.001791,
+      "bed_preservation_ratio": 0.0197,
+      "residual_dialogue_ratio": 0.0108,
+      "sample_rate_hz": 16000,
+      "frames": 288377
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "stem_oracle_instrumental",
+      "family": "best_prior",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/04_high_sfx/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_stem_oracle_instrumental__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.090671,
+      "rms_bed": 0.002119,
+      "bed_preservation_ratio": 0.0234,
+      "residual_dialogue_ratio": 0.0221,
+      "sample_rate_hz": 44100,
+      "frames": 793800
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_centre_sub_side_only",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_ffmpeg_centre_sub_side_only__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 3.4e-05,
+      "bed_preservation_ratio": 0.0004,
+      "residual_dialogue_ratio": 0.0003,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_ffmpeg_recombined_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.08281,
+      "bed_preservation_ratio": 0.9082,
+      "residual_dialogue_ratio": 0.8125,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_ffmpeg_recombined_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.088176,
+      "bed_preservation_ratio": 0.9671,
+      "residual_dialogue_ratio": 0.9706,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "ffmpeg_recombined_eq_gate",
+      "family": "best_prior",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_ffmpeg_recombined_eq_gate__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.079812,
+      "bed_preservation_ratio": 0.8753,
+      "residual_dialogue_ratio": 0.7955,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          4.920000000000002,
+          "BLK_0005"
+        ],
+        [
+          5.939999999999998,
+          8.46,
+          "BLK_0006"
+        ],
+        [
+          9.020000000000003,
+          14.32,
+          "BLK_0007"
+        ],
+        [
+          15.060000000000002,
+          17.740000000000002,
+          "BLK_0008"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_window_duck__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.011777,
+      "bed_preservation_ratio": 0.1292,
+      "residual_dialogue_ratio": 0.1282,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_window_duck",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          4.920000000000002,
+          "BLK_0005"
+        ],
+        [
+          5.939999999999998,
+          8.46,
+          "BLK_0006"
+        ],
+        [
+          9.020000000000003,
+          14.32,
+          "BLK_0007"
+        ],
+        [
+          15.060000000000002,
+          17.740000000000002,
+          "BLK_0008"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_window_duck__TM_BASE_MONO16.wav",
+      "rms_mix": 0.09107,
+      "rms_bed": 0.011775,
+      "bed_preservation_ratio": 0.1293,
+      "residual_dialogue_ratio": 0.1283,
+      "sample_rate_hz": 16000,
+      "frames": 288377
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_window_eq",
+      "family": "dialogue_conditioned",
+      "dialogue_windows_local_s": [
+        [
+          0.0,
+          4.920000000000002,
+          "BLK_0005"
+        ],
+        [
+          5.939999999999998,
+          8.46,
+          "BLK_0006"
+        ],
+        [
+          9.020000000000003,
+          14.32,
+          "BLK_0007"
+        ],
+        [
+          15.060000000000002,
+          17.740000000000002,
+          "BLK_0008"
+        ]
+      ],
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_window_eq__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.08293,
+      "bed_preservation_ratio": 0.9095,
+      "residual_dialogue_ratio": 0.8158,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEREO_MIX",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_STEREO_MIX.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_activity_blend__TM_STEREO_MIX.wav",
+      "rms_mix": 0.091178,
+      "rms_bed": 0.056002,
+      "bed_preservation_ratio": 0.6142,
+      "residual_dialogue_ratio": 0.6099,
+      "sample_rate_hz": 44100,
+      "frames": 794840
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_BASE_MONO16",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/before_TM_BASE_MONO16.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_activity_blend__TM_BASE_MONO16.wav",
+      "rms_mix": 0.09107,
+      "rms_bed": 0.082041,
+      "bed_preservation_ratio": 0.9009,
+      "residual_dialogue_ratio": 0.9052,
+      "sample_rate_hz": 16000,
+      "frames": 288377
+    },
+    {
+      "clip_id": "04_high_sfx",
+      "master_id": "TM_STEM_AVAILABLE",
+      "config_id": "dlg_cond_activity_blend",
+      "family": "dialogue_conditioned",
+      "before": "assets/s9/u1_masters/TM_STEM_AVAILABLE/04_high_sfx/remix_stereo_from_stems.wav",
+      "after": "assets/s9/u1_rerun/2025-03-13/samples/04_high_sfx/after_dlg_cond_activity_blend__TM_STEM_AVAILABLE.wav",
+      "rms_mix": 0.090671,
+      "rms_bed": 0.056298,
+      "bed_preservation_ratio": 0.6209,
+      "residual_dialogue_ratio": 0.6152,
+      "sample_rate_hz": 44100,
+      "frames": 793800
+    }
+  ],
+  "summary_by_config": {
+    "demucs_htdemucs_two_stems": {
+      "family": "best_prior",
+      "n": 8,
+      "mean_bed_preservation_ratio": 0.0202,
+      "mean_residual_dialogue_ratio": 0.0145,
+      "any_usable_bed": false
+    },
+    "dlg_cond_activity_blend": {
+      "family": "dialogue_conditioned",
+      "n": 12,
+      "mean_bed_preservation_ratio": 0.6863,
+      "mean_residual_dialogue_ratio": 0.6838,
+      "any_usable_bed": false
+    },
+    "dlg_cond_window_duck": {
+      "family": "dialogue_conditioned",
+      "n": 8,
+      "mean_bed_preservation_ratio": 0.1874,
+      "mean_residual_dialogue_ratio": 0.2032,
+      "any_usable_bed": false
+    },
+    "dlg_cond_window_eq": {
+      "family": "dialogue_conditioned",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.8894,
+      "mean_residual_dialogue_ratio": 0.7913,
+      "any_usable_bed": false
+    },
+    "ffmpeg_centre_sub_side_only": {
+      "family": "best_prior",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.0015,
+      "mean_residual_dialogue_ratio": 0.001,
+      "any_usable_bed": false
+    },
+    "ffmpeg_recombined_eq": {
+      "family": "best_prior",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.8799,
+      "mean_residual_dialogue_ratio": 0.7721,
+      "any_usable_bed": false
+    },
+    "ffmpeg_recombined_eq_gate": {
+      "family": "best_prior",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.8322,
+      "mean_residual_dialogue_ratio": 0.7443,
+      "any_usable_bed": false
+    },
+    "ffmpeg_recombined_gate": {
+      "family": "best_prior",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.9561,
+      "mean_residual_dialogue_ratio": 0.961,
+      "any_usable_bed": false
+    },
+    "stem_oracle_instrumental": {
+      "family": "best_prior",
+      "n": 4,
+      "mean_bed_preservation_ratio": 0.0228,
+      "mean_residual_dialogue_ratio": 0.0203,
+      "any_usable_bed": false
+    }
+  },
+  "findings": {
+    "hypothesis": "H-U1-S9-02",
+    "ranked_by_bed_preservation": [
+      {
+        "config_id": "ffmpeg_recombined_gate",
+        "mean_bed_preservation_ratio": 0.9561,
+        "mean_residual_dialogue_ratio": 0.961,
+        "family": "best_prior"
+      },
+      {
+        "config_id": "dlg_cond_window_eq",
+        "mean_bed_preservation_ratio": 0.8894,
+        "mean_residual_dialogue_ratio": 0.7913,
+        "family": "dialogue_conditioned"
+      },
+      {
+        "config_id": "ffmpeg_recombined_eq",
+        "mean_bed_preservation_ratio": 0.8799,
+        "mean_residual_dialogue_ratio": 0.7721,
+        "family": "best_prior"
+      },
+      {
+        "config_id": "ffmpeg_recombined_eq_gate",
+        "mean_bed_preservation_ratio": 0.8322,
+        "mean_residual_dialogue_ratio": 0.7443,
+        "family": "best_prior"
+      },
+      {
+        "config_id": "dlg_cond_activity_blend",
+        "mean_bed_preservation_ratio": 0.6863,
+        "mean_residual_dialogue_ratio": 0.6838,
+        "family": "dialogue_conditioned"
+      },
+      {
+        "config_id": "dlg_cond_window_duck",
+        "mean_bed_preservation_ratio": 0.1874,
+        "mean_residual_dialogue_ratio": 0.2032,
+        "family": "dialogue_conditioned"
+      },
+      {
+        "config_id": "stem_oracle_instrumental",
+        "mean_bed_preservation_ratio": 0.0228,
+        "mean_residual_dialogue_ratio": 0.0203,
+        "family": "best_prior"
+      },
+      {
+        "config_id": "demucs_htdemucs_two_stems",
+        "mean_bed_preservation_ratio": 0.0202,
+        "mean_residual_dialogue_ratio": 0.0145,
+        "family": "best_prior"
+      },
+      {
+        "config_id": "ffmpeg_centre_sub_side_only",
+        "mean_bed_preservation_ratio": 0.0015,
+        "mean_residual_dialogue_ratio": 0.001,
+        "family": "best_prior"
+      }
+    ],
+    "any_config_usable_bed": false,
+    "avl12_mono_gate_preserved": true,
+    "u1_status_change": "none \u2014 Open remains; no accepted bed-replace config on new masters",
+    "interpretation": "Re-applied S1/S2 best-prior separators and new dialogue-conditioned options on AVL-52 masters. Dialogue-conditioned duck/EQ preserve more bed energy than always-on Demucs/centre-sub but leave residual dialogue high. Activity blend sits between empty Demucs beds and full-mix residual. No config clears usable-bed heuristic. UVR re-run deferred (models absent)."
+  },
+  "mono_gate_preserved": true,
+  "avl12_rewrite_forbidden": true
+}
