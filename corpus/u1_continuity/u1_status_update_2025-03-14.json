@@ -1,0 +1,63 @@
+{
+  "ticket": "AVL-55",
+  "sprint": "S9",
+  "date_recorded": "2025-03-14",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "document": "docs/s9/u1-continuity-status-update.md",
+  "hypothesis_ids": [
+    "H-U1-S9-01",
+    "H-U1-S9-02",
+    "H-U1-S9-03"
+  ],
+  "u1_status": "Open",
+  "u1_status_previous": "Open",
+  "partial_for_new_material_class": false,
+  "delivery_architecture": "english_alternate_track_over_original_french_mix",
+  "mono_gate_preserved": true,
+  "avl12_rewrite_forbidden": true,
+  "avl12_decision_path": "docs/s2/u1-decision-alternate-track.md",
+  "mono_16khz_negative_finding": {
+    "preserved": true,
+    "summary": "Acceptable automatic dialogue removal was not achieved on the mixed mono 16 kHz / no-stems class without material bed damage. Alternate-track delivery remains locked. U1 remains Open.",
+    "source_ticket": "AVL-12",
+    "source_date": "2024-09-03"
+  },
+  "hypothesis_outcomes": {
+    "H-U1-S9-01": {
+      "supported": false,
+      "evidence": "docs/s9/stereo-stems-vs-mono-baseline.md",
+      "metrics": "corpus/u1_continuity/u1_stereo_stems_vs_mono_2025-03-12.json"
+    },
+    "H-U1-S9-02": {
+      "supported": false,
+      "evidence": "docs/s9/best-prior-dialogue-conditioned-rerun.md",
+      "metrics": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_2025-03-13.json"
+    },
+    "H-U1-S9-03": {
+      "decision": "retain_Open",
+      "partial_granted": false,
+      "rationale": "Stereo and estimated-stem proxy classes did not produce usable bed-replace; insufficient evidence for Partial on a new material class."
+    }
+  },
+  "evidence_tickets": [
+    "AVL-51",
+    "AVL-52",
+    "AVL-53",
+    "AVL-54",
+    "AVL-55"
+  ],
+  "forbidden_claims": [
+    "mono_16khz_bed_replace_solved",
+    "rewrite_avl12",
+    "close_u1_from_s9_alone",
+    "treat_estimated_stems_as_production_me",
+    "labour_savings"
+  ],
+  "acceptance": {
+    "role": "Technical Direction",
+    "name": "Olivier Gingras-Audet",
+    "decision": "Record U1 Open; mono gate preserved; no Partial",
+    "date": "2025-03-14"
+  }
+}

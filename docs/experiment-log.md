@@ -60,3 +60,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-03-11 | S9 | AVL-52 | Obtain/select higher-quality U1 test masters | Complete: TM_BASE_MONO16 + TM_STEREO_MIX + TM_STEM_AVAILABLE selected; rights + source diffs vs mono 16 kHz documented. Owner: Olivier. |
 | 2025-03-12 | S9 | AVL-53 | Compare stereo/stems vs mono baseline | Complete: Demucs C1–C4; bed ~2% all classes; stereo/stem Δbed +0.005 vs mono — no usable bed; AVL-12 preserved. Owner: Emil. |
 | 2025-03-13 | S9 | AVL-54 | Re-run best prior + dialogue-conditioned options | Complete: Demucs/FFmpeg recon + window duck/EQ/activity blend on AVL-52 masters; no usable bed; samples+settings archived. Owner: Emil. |
+| 2025-03-14 | S9 | AVL-55 | Write U1 status update without rewriting S2 mono conclusion | Recorded: U1 remains Open; no Partial; AVL-12 mono 16 kHz gate preserved. Owner: Olivier. |
