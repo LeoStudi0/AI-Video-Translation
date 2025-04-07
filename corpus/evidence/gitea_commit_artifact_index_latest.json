@@ -10,9 +10,9 @@
   "gitea": {
     "repo_url": "https://gitea.personalsoftware.space/leo-studio/ai-video",
     "clone_https": "https://gitea.personalsoftware.space/leo-studio/ai-video.git",
-    "head_sha": "864681fa6301492dc1c957608117fd72bd7c8f88",
-    "head_short_sha": "864681f",
-    "head_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/864681fa6301492dc1c957608117fd72bd7c8f88"
+    "head_sha": "de9442daf2693c41cfcc2d454fce2428928aab38",
+    "head_short_sha": "de9442d",
+    "head_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/de9442daf2693c41cfcc2d454fce2428928aab38"
   },
   "purpose": "Index relevant Gitea commits, script tip versions, and vault paths so evidence is traceable from Sprint/Test IDs to stored files.",
   "entries": [
@@ -1405,14 +1405,13 @@
       "test_ids": [],
       "commit": {
         "ticket": "AVL-51",
-        "sha": null,
-        "short_sha": "pending_commit",
+        "sha": "db296a2fd5928de7cd2fa2f1d44e960af28ac2fe",
+        "short_sha": "db296a2",
         "date": "2025-03-10",
         "author": "Daphne Messier",
         "email": "daphne@leo.studio",
-        "subject": "AVL-51 Triage and fix bugs found in S8 evidence work (pending operator commit)",
-        "url": null,
-        "note": "Indexed at working tree; SHA filled after Daphne commit/push"
+        "subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
       },
       "artifacts": [
         {
@@ -1422,6 +1421,152 @@
         },
         {
           "path": "scripts/check_u1_continuity_ready.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-52",
+      "sprint": "S9",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-52",
+        "sha": "ab3e7f412d0e7dd56b755773df24b62b20db3c1f",
+        "short_sha": "ab3e7f4",
+        "date": "2025-03-11",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-52 Obtain or select higher-quality test masters for U1.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ab3e7f412d0e7dd56b755773df24b62b20db3c1f"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s9/u1-higher-quality-test-masters.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/u1_continuity/u1_test_masters_2025-03-11.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/prepare_u1_continuity_masters.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-53",
+      "sprint": "S9",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-53",
+        "sha": "a1faa1e463815c32668a6c57187f4a26a8ec05d2",
+        "short_sha": "a1faa1e",
+        "date": "2025-03-12",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-53 Compare stereo multichannel stems vs mono baseline.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/a1faa1e463815c32668a6c57187f4a26a8ec05d2"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s9/stereo-stems-vs-mono-baseline.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/u1_continuity/u1_stereo_stems_vs_mono_2025-03-12.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/compare_u1_stereo_stems_vs_mono.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-54",
+      "sprint": "S9",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-54",
+        "sha": "65838c90e5cb87bb60e7135137fdeb8608a4eab3",
+        "short_sha": "65838c9",
+        "date": "2025-03-13",
+        "author": "Emil Karachun",
+        "email": "emil@leo.studio",
+        "subject": "AVL-54 Re-run best prior configs plus dialogue-conditioned options.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/65838c90e5cb87bb60e7135137fdeb8608a4eab3"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s9/best-prior-dialogue-conditioned-rerun.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_2025-03-13.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/rerun_u1_best_prior_dlg_conditioned.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-55",
+      "sprint": "S9",
+      "test_ids": [],
+      "commit": {
+        "ticket": "AVL-55",
+        "sha": "de9442daf2693c41cfcc2d454fce2428928aab38",
+        "short_sha": "de9442d",
+        "date": "2025-03-14",
+        "author": "Olivier Gingras-Audet",
+        "email": "olivier@leo.studio",
+        "subject": "AVL-55 Write U1 status update without rewriting S2 mono conclusion.",
+        "url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/de9442daf2693c41cfcc2d454fce2428928aab38"
+      },
+      "artifacts": [
+        {
+          "path": "docs/s9/u1-continuity-status-update.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "corpus/u1_continuity/u1_status_update_2025-03-14.json",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_u1_continuity_status.py",
+          "present": true,
+          "note": null
+        }
+      ]
+    },
+    {
+      "ticket": "AVL-56",
+      "sprint": "S10",
+      "test_ids": [],
+      "commit": null,
+      "artifacts": [
+        {
+          "path": "docs/s10/s9-u1-continuity-bug-triage.md",
+          "present": true,
+          "note": null
+        },
+        {
+          "path": "scripts/check_u2_u3_continuity_ready.py",
           "present": true,
           "note": null
         }
@@ -1665,50 +1810,90 @@
     {
       "path": "scripts/check_evidence_ready.py",
       "present": true,
-      "tip_short_sha": "952b2e7",
-      "tip_subject": "AVL-45 Triage and fix bugs found in S7 assembly work.",
-      "tip_date": "2025-02-10",
-      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/952b2e7ea7838fa2aa484398c023272f3b62b40d"
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
     },
     {
       "path": "scripts/build_project_docs_checklist.py",
       "present": true,
-      "tip_short_sha": "aa8bd2f",
-      "tip_subject": "AVL-46 Complete project documentation checklist index.",
-      "tip_date": "2025-02-11",
-      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/aa8bd2ff4f2c31b0ff5d8f2fc698b4b322719e15"
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
     },
     {
       "path": "scripts/index_gitea_commits_artifacts.py",
       "present": true,
-      "tip_short_sha": "84094fa",
-      "tip_subject": "AVL-48 Index Gitea commits and experiment artifact paths.",
-      "tip_date": "2025-02-13",
-      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/84094fa0d7473cb148b49dafc56354e495a81bb7"
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
     },
     {
       "path": "scripts/confirm_required_artifacts.py",
       "present": true,
-      "tip_short_sha": "b3078fc",
-      "tip_subject": "AVL-49 Confirm required project artifacts stored with clear paths.",
-      "tip_date": "2025-02-14",
-      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/b3078fc15ff991daf0a45dacb41a3823256170f4"
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
     },
     {
       "path": "scripts/check_u1_continuity_ready.py",
       "present": true,
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
+    },
+    {
+      "path": "scripts/check_u1_continuity_status.py",
+      "present": true,
+      "tip_short_sha": "de9442d",
+      "tip_subject": "AVL-55 Write U1 status update without rewriting S2 mono conclusion.",
+      "tip_date": "2025-03-14",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/de9442daf2693c41cfcc2d454fce2428928aab38"
+    },
+    {
+      "path": "scripts/check_u2_u3_continuity_ready.py",
+      "present": true,
       "tip_short_sha": null,
       "tip_subject": null,
       "tip_date": null,
       "tip_url": null
     },
     {
+      "path": "scripts/prepare_u1_continuity_masters.py",
+      "present": true,
+      "tip_short_sha": "ab3e7f4",
+      "tip_subject": "AVL-52 Obtain or select higher-quality test masters for U1.",
+      "tip_date": "2025-03-11",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/ab3e7f412d0e7dd56b755773df24b62b20db3c1f"
+    },
+    {
+      "path": "scripts/compare_u1_stereo_stems_vs_mono.py",
+      "present": true,
+      "tip_short_sha": "a1faa1e",
+      "tip_subject": "AVL-53 Compare stereo multichannel stems vs mono baseline.",
+      "tip_date": "2025-03-12",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/a1faa1e463815c32668a6c57187f4a26a8ec05d2"
+    },
+    {
+      "path": "scripts/rerun_u1_best_prior_dlg_conditioned.py",
+      "present": true,
+      "tip_short_sha": "65838c9",
+      "tip_subject": "AVL-54 Re-run best prior configs plus dialogue-conditioned options.",
+      "tip_date": "2025-03-13",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/65838c90e5cb87bb60e7135137fdeb8608a4eab3"
+    },
+    {
       "path": "scripts/evidence_io.py",
       "present": true,
-      "tip_short_sha": null,
-      "tip_subject": null,
-      "tip_date": null,
-      "tip_url": null
+      "tip_short_sha": "db296a2",
+      "tip_subject": "AVL-51 Triage and fix bugs found in S8 evidence work.",
+      "tip_date": "2025-03-10",
+      "tip_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/commit/db296a2fd5928de7cd2fa2f1d44e960af28ac2fe"
     }
   ],
   "vault_paths": [
@@ -1783,15 +1968,29 @@
       "path": "corpus/evidence/",
       "media": false,
       "present": true
+    },
+    {
+      "role": "u1_continuity_corpus",
+      "path": "corpus/u1_continuity/",
+      "media": false,
+      "present": true
+    },
+    {
+      "role": "u1_masters",
+      "path": "assets/s9/u1_masters/",
+      "media": true,
+      "present": true
     }
   ],
-  "missing_commit_tickets": [],
+  "missing_commit_tickets": [
+    "AVL-56"
+  ],
   "summary": {
-    "tickets_indexed": 50,
-    "commits_found": 49,
-    "commits_pending": 1,
-    "scripts_tipped": 23,
-    "vault_paths_present": 12
+    "tickets_indexed": 55,
+    "commits_found": 54,
+    "commits_pending": 0,
+    "scripts_tipped": 29,
+    "vault_paths_present": 14
   },
   "honesty": {
     "media_may_be_gitignored": true,

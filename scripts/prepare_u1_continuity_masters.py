@@ -11,9 +11,12 @@ from __future__ import annotations
 import json
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
 DATE = "2025-03-11"
 OUT = ROOT / "assets" / "s9" / "u1_masters"
 CORPUS = ROOT / "corpus" / "u1_continuity"
@@ -121,8 +124,10 @@ def main() -> int:
         vocals = src / "vocals.wav"
         bed = src / "no_vocals.wav"
         if not vocals.exists() or not bed.exists():
-            print(f"WARN: missing Demucs stems for {clip}")
-            continue
+            raise SystemExit(
+                f"missing Demucs stems for {clip} under {src} "
+                "(fail closed — TM_STEM_AVAILABLE requires C1–C4)"
+            )
         dest = stem_dir / clip
         dest.mkdir(parents=True, exist_ok=True)
         v_out = dest / "stem_vocals.wav"
@@ -295,11 +300,15 @@ def main() -> int:
         ),
     }
 
+    if len(stem_clips) < len(CLIPS):
+        raise SystemExit(
+            f"stem pack incomplete: got {len(stem_clips)} / {len(CLIPS)} clips"
+        )
+
     out_json = CORPUS / f"u1_test_masters_{DATE}.json"
-    out_json.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    (CORPUS / "u1_test_masters_latest.json").write_text(
-        json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    latest = CORPUS / "u1_test_masters_latest.json"
+    payload = json.dumps(report, indent=2, ensure_ascii=False) + "\n"
+    meta = write_dated_immutable(out_json, latest, payload)
 
     man = ROOT / "corpus" / "manifest.json"
     if man.exists():
@@ -312,7 +321,7 @@ def main() -> int:
     print(f"Mono baseline: {mono_wav.relative_to(ROOT)}")
     print(f"Stereo mix: {stereo_wav.relative_to(ROOT)}")
     print(f"Stem clips: {len(stem_clips)}")
-    print(f"Wrote {out_json.relative_to(ROOT)}")
+    print(f"Wrote {out_json.relative_to(ROOT)} (dated_kept={meta['dated_kept_immutable']})")
     return 0
 
 

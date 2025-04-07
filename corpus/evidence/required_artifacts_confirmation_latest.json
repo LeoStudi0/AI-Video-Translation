@@ -14,7 +14,8 @@
     "srt_speaker",
     "tts_blocks",
     "overflow_log",
-    "assembly_package"
+    "assembly_package",
+    "u1_continuity"
   ],
   "items": [
     {
@@ -693,6 +694,138 @@
         "local/vault (may be gitignored)"
       ],
       "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-01",
+      "category": "u1_continuity",
+      "label": "U1 test masters registry",
+      "path": "corpus/u1_continuity/u1_test_masters_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/u1_continuity/u1_status_update_latest.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-02",
+      "category": "u1_continuity",
+      "label": "Stereo/stems vs mono comparison metrics",
+      "path": "corpus/u1_continuity/u1_stereo_stems_vs_mono_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/u1_continuity/u1_status_update_latest.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-03",
+      "category": "u1_continuity",
+      "label": "Best prior + dialogue-conditioned rerun metrics",
+      "path": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/u1_continuity/u1_status_update_latest.json",
+          "index_present": true,
+          "path_cited": false
+        }
+      ],
+      "cited_in_prior_index": false,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": "(None,); cited in AVL-49 required-artifacts confirmation",
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-04",
+      "category": "u1_continuity",
+      "label": "U1 continuity status update JSON",
+      "path": "corpus/u1_continuity/u1_status_update_latest.json",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s9/u1-continuity-status-update.md",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-05",
+      "category": "u1_continuity",
+      "label": "U1 continuity status update doc",
+      "path": "docs/s9/u1-continuity-status-update.md",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "corpus/u1_continuity/u1_status_update_latest.json",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
+    },
+    {
+      "id": "U1C-06",
+      "category": "u1_continuity",
+      "label": "S10 U2/U3 continuity readiness gate",
+      "path": "scripts/check_u2_u3_continuity_ready.py",
+      "media": false,
+      "also_check": [],
+      "artifact_present": true,
+      "evidence_index_hits": [
+        {
+          "index": "docs/s10/s9-u1-continuity-bug-triage.md",
+          "index_present": true,
+          "path_cited": true
+        }
+      ],
+      "cited_in_prior_index": true,
+      "path_clear": true,
+      "status": "Confirmed",
+      "note": [
+        null
+      ],
+      "cited_in_avl49_confirmation": true
     }
   ],
   "by_category": {
@@ -725,11 +858,16 @@
       "confirmed": 4,
       "missing": 0,
       "total": 4
+    },
+    "u1_continuity": {
+      "confirmed": 6,
+      "missing": 0,
+      "total": 6
     }
   },
   "summary": {
-    "total": 27,
-    "confirmed": 27,
+    "total": 33,
+    "confirmed": 33,
     "missing": 0,
     "all_confirmed": true,
     "all_paths_clear": true

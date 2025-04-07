@@ -138,11 +138,67 @@
           "path": "scripts/check_u1_continuity_ready.py",
           "status": "Present",
           "location": "scripts/check_u1_continuity_ready.py"
+        },
+        {
+          "id": "REPO-19",
+          "label": "U1 continuity status update (AVL-55)",
+          "path": "docs/s9/u1-continuity-status-update.md",
+          "status": "Present",
+          "location": "docs/s9/u1-continuity-status-update.md"
+        },
+        {
+          "id": "REPO-20",
+          "label": "U1 continuity status gate",
+          "path": "scripts/check_u1_continuity_status.py",
+          "status": "Present",
+          "location": "scripts/check_u1_continuity_status.py"
+        },
+        {
+          "id": "REPO-21",
+          "label": "U1 status update JSON",
+          "path": "corpus/u1_continuity/u1_status_update_latest.json",
+          "status": "Present",
+          "location": "corpus/u1_continuity/u1_status_update_latest.json"
+        },
+        {
+          "id": "REPO-22",
+          "label": "U1 test masters registry",
+          "path": "corpus/u1_continuity/u1_test_masters_latest.json",
+          "status": "Present",
+          "location": "corpus/u1_continuity/u1_test_masters_latest.json"
+        },
+        {
+          "id": "REPO-23",
+          "label": "Stereo/stems vs mono metrics",
+          "path": "corpus/u1_continuity/u1_stereo_stems_vs_mono_latest.json",
+          "status": "Present",
+          "location": "corpus/u1_continuity/u1_stereo_stems_vs_mono_latest.json"
+        },
+        {
+          "id": "REPO-24",
+          "label": "Best prior / dlg-cond rerun metrics",
+          "path": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_latest.json",
+          "status": "Present",
+          "location": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_latest.json"
+        },
+        {
+          "id": "REPO-25",
+          "label": "S10 U2/U3 continuity readiness gate",
+          "path": "scripts/check_u2_u3_continuity_ready.py",
+          "status": "Present",
+          "location": "scripts/check_u2_u3_continuity_ready.py"
+        },
+        {
+          "id": "REPO-26",
+          "label": "S9 U1 continuity bug triage (AVL-56)",
+          "path": "docs/s10/s9-u1-continuity-bug-triage.md",
+          "status": "Present",
+          "location": "docs/s10/s9-u1-continuity-bug-triage.md"
         }
       ],
       "counts": {
-        "total": 18,
-        "present": 18,
+        "total": 26,
+        "present": 26,
         "missing": 0
       }
     },
@@ -628,8 +684,8 @@
     }
   ],
   "summary": {
-    "items_total": 77,
-    "present": 77,
+    "items_total": 85,
+    "present": 85,
     "missing": 0,
     "all_required_present": true,
     "run_date_iso": "2026-07-24",

@@ -72,6 +72,11 @@ TICKET_META: dict[str, dict] = {
     "AVL-49": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/required-artifacts-path-confirmation.md", "corpus/evidence/required_artifacts_confirmation_2025-02-14.json"]},
     "AVL-50": {"sprint": "S8", "ts": ["TS-16"], "artifacts": ["docs/s8/track-a-package-acceptance.md", "corpus/evidence/track_a_evidence_pack_s0_s7_2025-02-17.json"]},
     "AVL-51": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/s8-evidence-bug-triage.md", "scripts/check_u1_continuity_ready.py"]},
+    "AVL-52": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/u1-higher-quality-test-masters.md", "corpus/u1_continuity/u1_test_masters_2025-03-11.json", "scripts/prepare_u1_continuity_masters.py"]},
+    "AVL-53": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/stereo-stems-vs-mono-baseline.md", "corpus/u1_continuity/u1_stereo_stems_vs_mono_2025-03-12.json", "scripts/compare_u1_stereo_stems_vs_mono.py"]},
+    "AVL-54": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/best-prior-dialogue-conditioned-rerun.md", "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_2025-03-13.json", "scripts/rerun_u1_best_prior_dlg_conditioned.py"]},
+    "AVL-55": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/u1-continuity-status-update.md", "corpus/u1_continuity/u1_status_update_2025-03-14.json", "scripts/check_u1_continuity_status.py"]},
+    "AVL-56": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/s9-u1-continuity-bug-triage.md", "scripts/check_u2_u3_continuity_ready.py"]},
 }
 
 KEY_SCRIPTS = [
@@ -99,6 +104,11 @@ KEY_SCRIPTS = [
     "scripts/index_gitea_commits_artifacts.py",
     "scripts/confirm_required_artifacts.py",
     "scripts/check_u1_continuity_ready.py",
+    "scripts/check_u1_continuity_status.py",
+    "scripts/check_u2_u3_continuity_ready.py",
+    "scripts/prepare_u1_continuity_masters.py",
+    "scripts/compare_u1_stereo_stems_vs_mono.py",
+    "scripts/rerun_u1_best_prior_dlg_conditioned.py",
     "scripts/evidence_io.py",
 ]
 
@@ -115,6 +125,8 @@ VAULT_PATHS = [
     {"role": "corpus_root", "path": "corpus/", "media": False},
     {"role": "docs_root", "path": "docs/", "media": False},
     {"role": "evidence_index_dir", "path": "corpus/evidence/", "media": False},
+    {"role": "u1_continuity_corpus", "path": "corpus/u1_continuity/", "media": False},
+    {"role": "u1_masters", "path": "assets/s9/u1_masters/", "media": True},
 ]
 
 

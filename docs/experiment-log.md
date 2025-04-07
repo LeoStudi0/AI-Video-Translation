@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025; S9 = 10–21 Mar 2025
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025; S9 = 10–21 Mar 2025; S10 = 7–18 Apr 2025
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -61,3 +61,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-03-12 | S9 | AVL-53 | Compare stereo/stems vs mono baseline | Complete: Demucs C1–C4; bed ~2% all classes; stereo/stem Δbed +0.005 vs mono — no usable bed; AVL-12 preserved. Owner: Emil. |
 | 2025-03-13 | S9 | AVL-54 | Re-run best prior + dialogue-conditioned options | Complete: Demucs/FFmpeg recon + window duck/EQ/activity blend on AVL-52 masters; no usable bed; samples+settings archived. Owner: Emil. |
 | 2025-03-14 | S9 | AVL-55 | Write U1 status update without rewriting S2 mono conclusion | Recorded: U1 remains Open; no Partial; AVL-12 mono 16 kHz gate preserved. Owner: Olivier. |
+| 2025-04-07 | S10 | AVL-56 | Triage and fix bugs from S9 U1 continuity work | Complete: immutable S9 JSON; S10 entry gate; stem fail-closed; Bugs U1C-01..14. Owner: Emil. |

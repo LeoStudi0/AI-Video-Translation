@@ -6,6 +6,8 @@
 **Owner / Technical Direction:** Olivier Gingras-Audet (`olivier-leo-studio`)  
 **Status:** **Recorded** — U1 remains **Open**; no Partial move  
 **Machine snapshot:** `corpus/u1_continuity/u1_status_update_2025-03-14.json`  
+**Latest pointer:** `corpus/u1_continuity/u1_status_update_latest.json`  
+**Verify:** `python scripts/check_u1_continuity_status.py`  
 **Constraint:** Does **not** rewrite the S2 mono 16 kHz negative finding (AVL-12)
 
 ## Purpose
@@ -94,5 +96,7 @@ YouTrack: Comment `Recorded: U1 continuity status Open; mono 16 kHz gate preserv
 |----------|------|
 | This report | `docs/s9/u1-continuity-status-update.md` |
 | Machine snapshot | `corpus/u1_continuity/u1_status_update_2025-03-14.json` |
+| Latest pointer | `corpus/u1_continuity/u1_status_update_latest.json` |
+| Status gate | `scripts/check_u1_continuity_status.py` |
 | S2 mono decision (unchanged) | `docs/s2/u1-decision-alternate-track.md` |
 | S9 evidence | AVL-52 / AVL-53 / AVL-54 notes under `docs/s9/` |

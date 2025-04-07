@@ -115,5 +115,11 @@
   "track_a_package_accepted_date": "2025-02-17",
   "track_a_accepted_by": "Olivier Gingras-Audet",
   "selected_u1_test_masters": "corpus/u1_continuity/u1_test_masters_2025-03-11.json",
-  "selected_u1_test_masters_id": "u1_test_masters_2025-03-11"
+  "selected_u1_test_masters_id": "u1_test_masters_2025-03-11",
+  "selected_u1_stereo_stems_vs_mono": "corpus/u1_continuity/u1_stereo_stems_vs_mono_2025-03-12.json",
+  "selected_u1_stereo_stems_vs_mono_id": "u1_stereo_stems_vs_mono_2025-03-12",
+  "selected_u1_best_prior_dlg_cond_rerun": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_2025-03-13.json",
+  "selected_u1_best_prior_dlg_cond_rerun_id": "u1_best_prior_dlg_cond_rerun_2025-03-13",
+  "selected_u1_status_update": "corpus/u1_continuity/u1_status_update_2025-03-14.json",
+  "selected_u1_status_update_id": "u1_status_update_2025-03-14"
 }

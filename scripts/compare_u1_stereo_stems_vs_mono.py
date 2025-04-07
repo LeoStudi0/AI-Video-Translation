@@ -16,6 +16,8 @@ from array import array
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
 DATE = "2025-03-12"
 TICKET = "AVL-53"
 
@@ -423,11 +425,16 @@ def main() -> int:
     dated = OUT_CORPUS / f"u1_stereo_stems_vs_mono_{DATE}.json"
     latest = OUT_CORPUS / "u1_stereo_stems_vs_mono_latest.json"
     text = json.dumps(payload, indent=2) + "\n"
-    dated.write_text(text, encoding="utf-8")
-    latest.write_text(text, encoding="utf-8")
+    meta = write_dated_immutable(dated, latest, text)
+    man = ROOT / "corpus" / "manifest.json"
+    if man.exists():
+        m = json.loads(man.read_text(encoding="utf-8"))
+        m["selected_u1_stereo_stems_vs_mono"] = str(dated.relative_to(ROOT)).replace("\\", "/")
+        m["selected_u1_stereo_stems_vs_mono_id"] = f"u1_stereo_stems_vs_mono_{DATE}"
+        man.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
     print(json.dumps(findings, indent=2))
-    print(f"wrote {dated.relative_to(ROOT)}")
+    print(f"wrote {dated.relative_to(ROOT)} (dated_kept={meta['dated_kept_immutable']})")
     return 0
 
 

@@ -1,0 +1,114 @@
+{
+  "ticket": "AVL-56",
+  "sprint": "S10",
+  "date_recorded": "2025-04-07",
+  "owner": "Emil Karachun",
+  "gitea_user": "emil-leo-studio",
+  "document": "docs/s10/s9-u1-continuity-bug-triage.md",
+  "bugs": [
+    {
+      "id": "BUG-U1C-01",
+      "title": "[U1C] S9 continuity writers overwrite dated freeze JSON on re-run",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-02",
+      "title": "[U1C] U1 status gate skipped S9 exit artifact set",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-03",
+      "title": "[U1C] No S10 U2/U3 continuity readiness gate",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-04",
+      "title": "[U1C] Stem-available master pack could register with missing Demucs stems",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-05",
+      "title": "[U1C] Status gate undocumented / unlinked",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-06",
+      "title": "[U1C] Gitea index incomplete for AVL-52…56",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-07",
+      "title": "[U1C] Docs checklist / path confirmation omit S9 exit",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-08",
+      "title": "[U1C] README missing S10; S9 still in progress",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-09",
+      "title": "[U1C] Sprint calendar / experiment-log missing S10 dates",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-10",
+      "title": "[U1C] Dialog-conditioned rerun hides FFmpeg stderr",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-11",
+      "title": "[U1C] Manifest missing AVL-53/54/55 pointers",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-12",
+      "title": "[U1C] C4 clip end hardcoded 60.0 vs None",
+      "severity": "low",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-13",
+      "title": "[U1C] Weak U1 Closed detection in status gate",
+      "severity": "low",
+      "state": "fixed",
+      "youtrack_type": "Bug"
+    },
+    {
+      "id": "BUG-U1C-14",
+      "title": "[U1C] assets/s9 media gitignored — vault sync manual",
+      "severity": "deferred",
+      "state": "deferred",
+      "youtrack_type": "Bug"
+    }
+  ],
+  "gates": {
+    "check_u1_continuity_ready": "scripts/check_u1_continuity_ready.py",
+    "check_u1_continuity_status": "scripts/check_u1_continuity_status.py",
+    "check_u2_u3_continuity_ready": "scripts/check_u2_u3_continuity_ready.py",
+    "status": "pass"
+  }
+}

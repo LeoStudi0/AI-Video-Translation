@@ -92,6 +92,14 @@ def main() -> int:
         {"id": "REPO-16", "label": "Track A package acceptance (AVL-50)", **status_for(ROOT / "docs" / "s8" / "track-a-package-acceptance.md")},
         {"id": "REPO-17", "label": "Track A evidence pack JSON", **status_for(ROOT / "corpus" / "evidence" / "track_a_evidence_pack_latest.json")},
         {"id": "REPO-18", "label": "U1 continuity readiness gate", **status_for(ROOT / "scripts" / "check_u1_continuity_ready.py")},
+        {"id": "REPO-19", "label": "U1 continuity status update (AVL-55)", **status_for(ROOT / "docs" / "s9" / "u1-continuity-status-update.md")},
+        {"id": "REPO-20", "label": "U1 continuity status gate", **status_for(ROOT / "scripts" / "check_u1_continuity_status.py")},
+        {"id": "REPO-21", "label": "U1 status update JSON", **status_for(ROOT / "corpus" / "u1_continuity" / "u1_status_update_latest.json")},
+        {"id": "REPO-22", "label": "U1 test masters registry", **status_for(ROOT / "corpus" / "u1_continuity" / "u1_test_masters_latest.json")},
+        {"id": "REPO-23", "label": "Stereo/stems vs mono metrics", **status_for(ROOT / "corpus" / "u1_continuity" / "u1_stereo_stems_vs_mono_latest.json")},
+        {"id": "REPO-24", "label": "Best prior / dlg-cond rerun metrics", **status_for(ROOT / "corpus" / "u1_continuity" / "u1_best_prior_dlg_cond_rerun_latest.json")},
+        {"id": "REPO-25", "label": "S10 U2/U3 continuity readiness gate", **status_for(ROOT / "scripts" / "check_u2_u3_continuity_ready.py")},
+        {"id": "REPO-26", "label": "S9 U1 continuity bug triage (AVL-56)", **status_for(ROOT / "docs" / "s10" / "s9-u1-continuity-bug-triage.md")},
     ]
     # annotate Gitea
     for it in repo_items:

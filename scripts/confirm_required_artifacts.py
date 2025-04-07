@@ -265,6 +265,55 @@ REQUIRED: list[dict] = [
         "media": True,
         "evidence_index_refs": ["corpus/assembly/assembly_lineage_qc_package_latest.json"],
     },
+    # --- U1 continuity (S9 exit / S10 entry) ---
+    {
+        "id": "U1C-01",
+        "category": "u1_continuity",
+        "label": "U1 test masters registry",
+        "path": "corpus/u1_continuity/u1_test_masters_latest.json",
+        "media": False,
+        "evidence_index_refs": ["corpus/u1_continuity/u1_status_update_latest.json"],
+    },
+    {
+        "id": "U1C-02",
+        "category": "u1_continuity",
+        "label": "Stereo/stems vs mono comparison metrics",
+        "path": "corpus/u1_continuity/u1_stereo_stems_vs_mono_latest.json",
+        "media": False,
+        "evidence_index_refs": ["corpus/u1_continuity/u1_status_update_latest.json"],
+    },
+    {
+        "id": "U1C-03",
+        "category": "u1_continuity",
+        "label": "Best prior + dialogue-conditioned rerun metrics",
+        "path": "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_latest.json",
+        "media": False,
+        "evidence_index_refs": ["corpus/u1_continuity/u1_status_update_latest.json"],
+    },
+    {
+        "id": "U1C-04",
+        "category": "u1_continuity",
+        "label": "U1 continuity status update JSON",
+        "path": "corpus/u1_continuity/u1_status_update_latest.json",
+        "media": False,
+        "evidence_index_refs": ["docs/s9/u1-continuity-status-update.md"],
+    },
+    {
+        "id": "U1C-05",
+        "category": "u1_continuity",
+        "label": "U1 continuity status update doc",
+        "path": "docs/s9/u1-continuity-status-update.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/u1_continuity/u1_status_update_latest.json"],
+    },
+    {
+        "id": "U1C-06",
+        "category": "u1_continuity",
+        "label": "S10 U2/U3 continuity readiness gate",
+        "path": "scripts/check_u2_u3_continuity_ready.py",
+        "media": False,
+        "evidence_index_refs": ["docs/s10/s9-u1-continuity-bug-triage.md"],
+    },
 ]
 
 
@@ -376,6 +425,7 @@ def main() -> int:
             "tts_blocks",
             "overflow_log",
             "assembly_package",
+            "u1_continuity",
         ],
         "items": rows,
         "by_category": by_cat,

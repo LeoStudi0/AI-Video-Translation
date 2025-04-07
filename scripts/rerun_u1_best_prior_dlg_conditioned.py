@@ -16,6 +16,8 @@ from array import array
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from evidence_io import write_dated_immutable  # noqa: E402
 DATE = "2025-03-13"
 TICKET = "AVL-54"
 
@@ -28,7 +30,7 @@ CLIP_WINDOWS = [
     ("01_isolated_speech", 0.0, 12.0),
     ("02_speech_over_music", 12.0, 27.0),
     ("03_overlapping_dialogue", 27.0, 42.0),
-    ("04_high_sfx", 42.0, 60.0),
+    ("04_high_sfx", 42.0, None),  # to end — align with AVL-53
 ]
 SPEECH_LO_HZ = 300.0
 SPEECH_HI_HZ = 3400.0
@@ -54,7 +56,12 @@ def ffmpeg_bin() -> str:
 
 
 def run_ff(cmd: list[str]) -> None:
-    subprocess.check_call(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        subprocess.check_call(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    except subprocess.CalledProcessError as e:
+        err = (e.stderr or b"").decode("utf-8", errors="replace")
+        print(err[-2000:] if err else "(no stderr)", file=sys.stderr)
+        raise
 
 
 def read_wav_mono(path: Path) -> tuple[list[float], int]:
@@ -343,7 +350,8 @@ def main() -> int:
     rows: list[dict] = []
 
     for clip_id, c0, c1 in CLIP_WINDOWS:
-        local_wins = clip_local_windows(abs_wins, c0, c1)
+        clip_end = c1 if c1 is not None else 999.0
+        local_wins = clip_local_windows(abs_wins, c0, clip_end)
         clip_out = OUT / "samples" / clip_id
         clip_out.mkdir(parents=True, exist_ok=True)
 
@@ -649,11 +657,18 @@ def main() -> int:
     dated = OUT_CORPUS / f"u1_best_prior_dlg_cond_rerun_{DATE}.json"
     latest = OUT_CORPUS / "u1_best_prior_dlg_cond_rerun_latest.json"
     text = json.dumps(payload, indent=2) + "\n"
-    dated.write_text(text, encoding="utf-8")
-    latest.write_text(text, encoding="utf-8")
+    meta = write_dated_immutable(dated, latest, text)
+    man = ROOT / "corpus" / "manifest.json"
+    if man.exists():
+        m = json.loads(man.read_text(encoding="utf-8"))
+        m["selected_u1_best_prior_dlg_cond_rerun"] = str(dated.relative_to(ROOT)).replace(
+            "\\", "/"
+        )
+        m["selected_u1_best_prior_dlg_cond_rerun_id"] = f"u1_best_prior_dlg_cond_rerun_{DATE}"
+        man.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
     print(json.dumps(findings, indent=2))
-    print(f"wrote {dated.relative_to(ROOT)}")
+    print(f"wrote {dated.relative_to(ROOT)} (dated_kept={meta['dated_kept_immutable']})")
     return 0
 
 

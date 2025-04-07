@@ -96,10 +96,14 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-49 required artifacts path confirmation](docs/s8/required-artifacts-path-confirmation.md) — 2025-02-14 (Emmanuel)
 - [AVL-50 Track A package acceptance](docs/s8/track-a-package-acceptance.md) — 2025-02-17 (Olivier)
 
-## Sprint 9 (in progress — local)
+## Sprint 9 (complete — local)
 
 - [AVL-51 S8 evidence bug triage](docs/s9/s8-evidence-bug-triage.md) — 2025-03-10 (Daphne)
 - [AVL-52 U1 higher-quality test masters](docs/s9/u1-higher-quality-test-masters.md) — 2025-03-11 (Olivier)
 - [AVL-53 stereo/stems vs mono baseline](docs/s9/stereo-stems-vs-mono-baseline.md) — 2025-03-12 (Emil)
 - [AVL-54 best prior + dialogue-conditioned re-run](docs/s9/best-prior-dialogue-conditioned-rerun.md) — 2025-03-13 (Emil)
 - [AVL-55 U1 continuity status update](docs/s9/u1-continuity-status-update.md) — 2025-03-14 (Olivier)
+
+## Sprint 10 (in progress — local)
+
+- [AVL-56 S9 U1 continuity bug triage](docs/s10/s9-u1-continuity-bug-triage.md) — 2025-04-07 (Emil)
