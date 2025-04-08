@@ -107,3 +107,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 ## Sprint 10 (in progress — local)
 
 - [AVL-56 S9 U1 continuity bug triage](docs/s10/s9-u1-continuity-bug-triage.md) — 2025-04-07 (Emil)
+- [AVL-57 speaker embeddings + dialect prompts](docs/s10/speaker-embeddings-dialect-prompts.md) — 2025-04-08 (Marie-Philippe)

@@ -1,0 +1,511 @@
+{
+  "ticket": "AVL-57",
+  "sprint": "S10",
+  "date_recorded": "2025-04-08",
+  "owner": "Marie-Philippe Poulin Samson",
+  "gitea_user": "marie-philippe-leo-studio",
+  "role": "Linguistic Reviewer / corpus continuity",
+  "document": "docs/s10/speaker-embeddings-dialect-prompts.md",
+  "hypothesis_ids": [
+    "H-U2-S10-01"
+  ],
+  "scope": "proxy_practice",
+  "validated_corpus_pack_id": "corpus_pack_proxy_2024-10-30",
+  "gold_source": "corpus/v4_timing_boundary_correction/segments.json",
+  "project_baseline": {
+    "pack_id": "corpus_pack_proxy_2024-10-30",
+    "gold_blocks": 8,
+    "gold_speakers": [
+      "SPEAKER_00",
+      "SPEAKER_01"
+    ],
+    "hitl_text_corrections_v2": 5,
+    "hitl_text_classes": [
+      "EC-CE",
+      "EC-OR"
+    ],
+    "hitl_speaker_ops_v3": 8,
+    "hitl_speaker_split_reassign_ops": 8,
+    "automation_primary_avl15_speakers": 1,
+    "note": "Project baseline = AVL-26 HITL trail on proxy (v2 text corrections + v3 speaker ops) plus AVL-15 automation (single-speaker collapse). Not Leo 270-block WER."
+  },
+  "settings": {
+    "whisper_model": "small",
+    "language": "fr",
+    "beam_size": 5,
+    "dialect_prompt": "Transcription en français (registre québécois / français canadien possible). Noms propres: Lucas. Contexte bancaire: euros, virement, banquier. Orthographe française standard.",
+    "reference_enrollment": {
+      "SPEAKER_00": {
+        "enroll_block": "BLK_0001",
+        "window_s": [
+          4.22,
+          13.88
+        ]
+      },
+      "SPEAKER_01": {
+        "enroll_block": "BLK_0007",
+        "window_s": [
+          51.02,
+          56.32
+        ]
+      }
+    },
+    "embedding": "librosa_mfcc_mean_std_40d"
+  },
+  "media_root": "assets/s10/u2_embeddings_dialect/2025-04-08",
+  "conditions": {
+    "A0_baseline_no_prompt_unconstrained": {
+      "family": "baseline",
+      "prompt_used": false,
+      "diarization": "mfcc_agglomerative_unconstrained",
+      "n_asr_segments": 7,
+      "speakers_found": [
+        "SPEAKER_00"
+      ],
+      "speaker_count": 1,
+      "mean_cer_vs_gold_v4": 1.3717,
+      "speaker_accuracy_vs_gold_v4": 0.875,
+      "blk0007_speaker_pred": "SPEAKER_00",
+      "blk0007_correct_employee": false,
+      "known_text_error_flags": {
+        "luca_not_lucas": 1,
+        "numeral_spacing_miss": 1,
+        "habituelles_not_habituels": 1,
+        "banquiers_plural": 2
+      },
+      "remaining_known_text_flag_count": 5,
+      "aligned_blocks": [
+        {
+          "block_id": "BLK_0001",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Bonjour. Ça va ? Je m'appelle Luca et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "speaker_match": true,
+          "cer": 0.0122
+        },
+        {
+          "block_id": "BLK_0002",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "speaker_match": true,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0003",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "1050 euros au lieu de mes 50 euros habituelles. 1000 euros sont apparus pendant la nuit. D'abord,",
+          "speaker_match": true,
+          "cer": 0.0426
+        },
+        {
+          "block_id": "BLK_0004",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "speaker_match": true,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0005",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur",
+          "speaker_match": true,
+          "cer": 0.6545
+        },
+        {
+          "block_id": "BLK_0006",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Il vérifie sur son ordinateur.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": true,
+          "cer": 5.2069
+        },
+        {
+          "block_id": "BLK_0007",
+          "gold_speaker": "SPEAKER_01",
+          "gold_text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": false,
+          "cer": 0.2676
+        },
+        {
+          "block_id": "BLK_0008",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Un virement ? De qui ?",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "virement ? De qui ? son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": true,
+          "cer": 4.7895
+        }
+      ],
+      "asr_meta": {
+        "language": "fr",
+        "language_probability": 1.0,
+        "duration": 60.024,
+        "initial_prompt": null
+      }
+    },
+    "A1_dialect_prompt_unconstrained": {
+      "family": "dialect_prompt",
+      "prompt_used": true,
+      "diarization": "mfcc_agglomerative_unconstrained",
+      "n_asr_segments": 15,
+      "speakers_found": [
+        "SPEAKER_00"
+      ],
+      "speaker_count": 1,
+      "mean_cer_vs_gold_v4": 0.5317,
+      "speaker_accuracy_vs_gold_v4": 0.875,
+      "blk0007_speaker_pred": "SPEAKER_00",
+      "blk0007_correct_employee": false,
+      "known_text_error_flags": {
+        "luca_not_lucas": 0,
+        "numeral_spacing_miss": 2,
+        "habituelles_not_habituels": 2,
+        "banquiers_plural": 1
+      },
+      "remaining_known_text_flag_count": 5,
+      "aligned_blocks": [
+        {
+          "block_id": "BLK_0001",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je regarde mon téléphone.",
+          "speaker_match": true,
+          "cer": 0.2683
+        },
+        {
+          "block_id": "BLK_0002",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Mais quelque chose est différent. Mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituelles. Ce matin, comme tous les matins, je regarde mon téléphone.",
+          "speaker_match": true,
+          "cer": 1.4878
+        },
+        {
+          "block_id": "BLK_0003",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituelles. 1000 euros sont apparus pendant la nuit. D'abord, je panique.",
+          "speaker_match": true,
+          "cer": 0.4468
+        },
+        {
+          "block_id": "BLK_0004",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Je cours à la banque pour parler avec un employé. Peut-être que c'est une erreur. D'abord, je panique.",
+          "speaker_match": true,
+          "cer": 0.8132
+        },
+        {
+          "block_id": "BLK_0005",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte.",
+          "speaker_match": true,
+          "cer": 0.3818
+        },
+        {
+          "block_id": "BLK_0006",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Il vérifie sur son ordinateur.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Il vérifie sur son ordinateur.",
+          "speaker_match": true,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0007",
+          "gold_speaker": "SPEAKER_01",
+          "gold_text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Vous avez reçu un virement de 1000 euros. Non, monsieur, tout est correct.",
+          "speaker_match": false,
+          "cer": 0.8028
+        },
+        {
+          "block_id": "BLK_0008",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Un virement ? De qui ?",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Un virement de qui ?",
+          "speaker_match": true,
+          "cer": 0.0526
+        }
+      ],
+      "asr_meta": {
+        "language": "fr",
+        "language_probability": 1.0,
+        "duration": 60.024,
+        "initial_prompt": "Transcription en français (registre québécois / français canadien possible). Noms propres: Lucas. Contexte bancaire: euros, virement, banquier. Orthographe française standard."
+      }
+    },
+    "A2_no_prompt_speaker_ref_embeddings": {
+      "family": "speaker_ref_embeddings",
+      "prompt_used": false,
+      "diarization": "mfcc_reference_enrollment_cosine",
+      "n_asr_segments": 7,
+      "speakers_found": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ],
+      "speaker_count": 2,
+      "mean_cer_vs_gold_v4": 1.3717,
+      "speaker_accuracy_vs_gold_v4": 0.75,
+      "blk0007_speaker_pred": "SPEAKER_01",
+      "blk0007_correct_employee": true,
+      "known_text_error_flags": {
+        "luca_not_lucas": 1,
+        "numeral_spacing_miss": 1,
+        "habituelles_not_habituels": 1,
+        "banquiers_plural": 2
+      },
+      "remaining_known_text_flag_count": 5,
+      "aligned_blocks": [
+        {
+          "block_id": "BLK_0001",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Bonjour. Ça va ? Je m'appelle Luca et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "speaker_match": true,
+          "cer": 0.0122
+        },
+        {
+          "block_id": "BLK_0002",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "speaker_match": false,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0003",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "1050 euros au lieu de mes 50 euros habituelles. 1000 euros sont apparus pendant la nuit. D'abord,",
+          "speaker_match": false,
+          "cer": 0.0426
+        },
+        {
+          "block_id": "BLK_0004",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "speaker_match": true,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0005",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur",
+          "speaker_match": true,
+          "cer": 0.6545
+        },
+        {
+          "block_id": "BLK_0006",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Il vérifie sur son ordinateur.",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte. Il vérifie sur son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": true,
+          "cer": 5.2069
+        },
+        {
+          "block_id": "BLK_0007",
+          "gold_speaker": "SPEAKER_01",
+          "gold_text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": true,
+          "cer": 0.2676
+        },
+        {
+          "block_id": "BLK_0008",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Un virement ? De qui ?",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "virement ? De qui ? son ordinateur. Non, monsieur, tout est correct. Vous avez reçu un virement de 1000 euros. Un",
+          "speaker_match": true,
+          "cer": 4.7895
+        }
+      ],
+      "asr_meta": {
+        "language": "fr",
+        "language_probability": 1.0,
+        "duration": 60.024,
+        "initial_prompt": null
+      }
+    },
+    "A3_dialect_prompt_plus_speaker_ref_embeddings": {
+      "family": "combined",
+      "prompt_used": true,
+      "diarization": "mfcc_reference_enrollment_cosine",
+      "n_asr_segments": 15,
+      "speakers_found": [
+        "SPEAKER_00",
+        "SPEAKER_01"
+      ],
+      "speaker_count": 2,
+      "mean_cer_vs_gold_v4": 0.5317,
+      "speaker_accuracy_vs_gold_v4": 0.375,
+      "blk0007_speaker_pred": "SPEAKER_01",
+      "blk0007_correct_employee": true,
+      "known_text_error_flags": {
+        "luca_not_lucas": 0,
+        "numeral_spacing_miss": 2,
+        "habituelles_not_habituels": 2,
+        "banquiers_plural": 1
+      },
+      "remaining_known_text_flag_count": 5,
+      "aligned_blocks": [
+        {
+          "block_id": "BLK_0001",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Bonjour. Ça va ? Je m'appelle Lucas et j'ai 25 ans. Ce matin, comme tous les matins, je regarde mon téléphone.",
+          "speaker_match": true,
+          "cer": 0.2683
+        },
+        {
+          "block_id": "BLK_0002",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "regarde mon téléphone. Mais quelque chose est différent. Mon compte bancaire affiche",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Mais quelque chose est différent. Mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituelles. Ce matin, comme tous les matins, je regarde mon téléphone.",
+          "speaker_match": false,
+          "cer": 1.4878
+        },
+        {
+          "block_id": "BLK_0003",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "1 050 euros au lieu de mes 50 euros habituels. 1 000 euros sont apparus pendant la nuit. D'abord,",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Mon compte bancaire affiche 1050 euros au lieu de mes 50 euros habituelles. 1000 euros sont apparus pendant la nuit. D'abord, je panique.",
+          "speaker_match": false,
+          "cer": 0.4468
+        },
+        {
+          "block_id": "BLK_0004",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "je panique. Peut-être que c'est une erreur ? Je cours à la banque pour parler avec un employé.",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Je cours à la banque pour parler avec un employé. Peut-être que c'est une erreur. D'abord, je panique.",
+          "speaker_match": false,
+          "cer": 0.8132
+        },
+        {
+          "block_id": "BLK_0005",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Excusez-moi, monsieur. Il y a un problème avec mon compte.",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Excusez-moi, monsieur, je dis aux banquiers. Il y a un problème avec mon compte.",
+          "speaker_match": false,
+          "cer": 0.3818
+        },
+        {
+          "block_id": "BLK_0006",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Il vérifie sur son ordinateur.",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Il vérifie sur son ordinateur.",
+          "speaker_match": false,
+          "cer": 0.0
+        },
+        {
+          "block_id": "BLK_0007",
+          "gold_speaker": "SPEAKER_01",
+          "gold_text": "Non, monsieur, tout est correct. Vous avez reçu un virement de 1 000 euros.",
+          "pred_speaker": "SPEAKER_01",
+          "pred_text": "Vous avez reçu un virement de 1000 euros. Non, monsieur, tout est correct.",
+          "speaker_match": true,
+          "cer": 0.8028
+        },
+        {
+          "block_id": "BLK_0008",
+          "gold_speaker": "SPEAKER_00",
+          "gold_text": "Un virement ? De qui ?",
+          "pred_speaker": "SPEAKER_00",
+          "pred_text": "Un virement de qui ?",
+          "speaker_match": true,
+          "cer": 0.0526
+        }
+      ],
+      "asr_meta": {
+        "language": "fr",
+        "language_probability": 1.0,
+        "duration": 60.024,
+        "initial_prompt": "Transcription en français (registre québécois / français canadien possible). Noms propres: Lucas. Contexte bancaire: euros, virement, banquier. Orthographe française standard."
+      }
+    }
+  },
+  "deltas_vs_A0": {
+    "A1_dialect_prompt_unconstrained": {
+      "delta_mean_cer_vs_A0": -0.84,
+      "delta_speaker_accuracy_vs_A0": 0.0,
+      "delta_remaining_text_flags_vs_A0": 0,
+      "blk0007_fixed_vs_A0": false
+    },
+    "A2_no_prompt_speaker_ref_embeddings": {
+      "delta_mean_cer_vs_A0": 0.0,
+      "delta_speaker_accuracy_vs_A0": -0.125,
+      "delta_remaining_text_flags_vs_A0": 0,
+      "blk0007_fixed_vs_A0": true
+    },
+    "A3_dialect_prompt_plus_speaker_ref_embeddings": {
+      "delta_mean_cer_vs_A0": -0.84,
+      "delta_speaker_accuracy_vs_A0": -0.5,
+      "delta_remaining_text_flags_vs_A0": 0,
+      "blk0007_fixed_vs_A0": true
+    }
+  },
+  "human_approval_gates": {
+    "approved_pack_id_unchanged": true,
+    "linguistic_signoff_status": "approved",
+    "linguistic_signoff_retained": true,
+    "tts_rule_lock_present": true,
+    "check_tts_gate_exit_code": 0,
+    "check_tts_gate_ok": true,
+    "policy": "Automation trials must not auto-promote to validated corpus or bulk TTS. HITL pack + AVL-29 EN sign-off remain required."
+  },
+  "findings": {
+    "hypothesis": "H-U2-S10-01",
+    "supported_on_proxy": true,
+    "best_speaker_condition": "A0_baseline_no_prompt_unconstrained",
+    "best_text_condition": "A1_dialect_prompt_unconstrained",
+    "speaker_accuracy_improved_vs_A0": false,
+    "text_cer_improved_vs_A0": true,
+    "automation_safe_without_hitl": false,
+    "perfect_automation": false,
+    "u2_status_change": "none — remains Partially resolved; HITL gates retained",
+    "interpretation": "Speaker-reference MFCC embeddings and/or dialect-register prompts were trialed against the AVL-26 validated proxy corpus (v4 gold). Correction delta is reported vs A0 automation and vs HITL baseline correction counts. Human approval gates (pack lock + linguistic sign-off + check_tts_gate) remain enforced."
+  },
+  "forbidden_claims": [
+    "leo_270_block_reliability",
+    "close_u2",
+    "skip_hitl_for_bulk_tts",
+    "joual_proven_on_this_proxy"
+  ]
+}
