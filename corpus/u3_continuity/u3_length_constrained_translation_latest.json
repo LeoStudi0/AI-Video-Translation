@@ -1,0 +1,517 @@
+{
+  "ticket": "AVL-58",
+  "sprint": "S10",
+  "date_recorded": "2025-04-09",
+  "owner": "Marie-Philippe Poulin Samson",
+  "gitea_user": "marie-philippe-leo-studio",
+  "role": "Linguistic Reviewer",
+  "document": "docs/s10/length-constrained-translation-window-budgets.md",
+  "hypothesis_ids": [
+    "H-U3-S10-01"
+  ],
+  "scope": "proxy_practice_plus_overflow_class_budgets",
+  "settings": {
+    "safety_margin": 0.02,
+    "rate_max_automatic": 1.25,
+    "compression_unreliable_above": 0.25,
+    "calibration": {
+      "samples": 8,
+      "chars_per_ms_mean": 0.009648,
+      "chars_per_ms_median": 0.010135,
+      "chars_per_ms_budget": 0.009324,
+      "note": "Calibrated from proxy measured TTS durations vs locked EN script chars."
+    },
+    "formula": {
+      "available_window_ms": "tts_window_ms * (1 - safety_margin)",
+      "target_chars_fit_1x": "floor(available_window_ms * chars_per_ms_budget)",
+      "target_chars_fit_at_1_25_cap": "floor(available_window_ms * rate_max * chars_per_ms_budget)"
+    }
+  },
+  "sources": {
+    "timing_windows": "corpus/v4_timing_boundary_correction/timing_windows.json",
+    "en_script": "corpus/en/en_script_v1_latest.json",
+    "adaptive_rates": "corpus/tts/adaptive_rates_latest.json",
+    "accepted_overflow_13": "corpus/tts/accepted_overflow_13_latest.json"
+  },
+  "budgets": [
+    {
+      "block_id": "BLK_0001",
+      "tts_window_ms": 9660.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 9466.8,
+      "max_generated_duration_ms_at_1_25": 11833.5,
+      "target_chars_fit_1x": 88,
+      "target_chars_fit_at_1_25_cap": 110,
+      "baseline_en_chars": 94,
+      "baseline_en_words": 19,
+      "chars_over_1x_budget": 6,
+      "chars_over_1_25_budget": -16,
+      "risk_class": "ok",
+      "adaptive_path": "adaptive_in_band",
+      "adaptive_rate_raw": 1.01407,
+      "required_compression": 0.013875
+    },
+    {
+      "block_id": "BLK_0002",
+      "tts_window_ms": 6760.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 6624.8,
+      "max_generated_duration_ms_at_1_25": 8281.0,
+      "target_chars_fit_1x": 61,
+      "target_chars_fit_at_1_25_cap": 77,
+      "baseline_en_chars": 67,
+      "baseline_en_words": 12,
+      "chars_over_1x_budget": 6,
+      "chars_over_1_25_budget": -10,
+      "risk_class": "ok",
+      "adaptive_path": "underfill_hold_1x",
+      "adaptive_rate_raw": 0.967274,
+      "required_compression": 0.0
+    },
+    {
+      "block_id": "BLK_0003",
+      "tts_window_ms": 9720.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 9525.6,
+      "max_generated_duration_ms_at_1_25": 11907.0,
+      "target_chars_fit_1x": 88,
+      "target_chars_fit_at_1_25_cap": 111,
+      "baseline_en_chars": 83,
+      "baseline_en_words": 14,
+      "chars_over_1x_budget": -5,
+      "chars_over_1_25_budget": -28,
+      "risk_class": "ok",
+      "adaptive_path": "underfill_hold_1x",
+      "adaptive_rate_raw": 0.952381,
+      "required_compression": 0.0
+    },
+    {
+      "block_id": "BLK_0004",
+      "tts_window_ms": 8040.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 7879.2,
+      "max_generated_duration_ms_at_1_25": 9849.0,
+      "target_chars_fit_1x": 73,
+      "target_chars_fit_at_1_25_cap": 91,
+      "baseline_en_chars": 72,
+      "baseline_en_words": 16,
+      "chars_over_1x_budget": -1,
+      "chars_over_1_25_budget": -19,
+      "risk_class": "ok",
+      "adaptive_path": "underfill_hold_1x",
+      "adaptive_rate_raw": 0.901614,
+      "required_compression": 0.0
+    },
+    {
+      "block_id": "BLK_0005",
+      "tts_window_ms": 7260.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 7114.8,
+      "max_generated_duration_ms_at_1_25": 8893.5,
+      "target_chars_fit_1x": 66,
+      "target_chars_fit_at_1_25_cap": 82,
+      "baseline_en_chars": 50,
+      "baseline_en_words": 9,
+      "chars_over_1x_budget": -16,
+      "chars_over_1_25_budget": -32,
+      "risk_class": "ok",
+      "adaptive_path": "underfill_hold_1x",
+      "adaptive_rate_raw": 0.701636,
+      "required_compression": 0.0
+    },
+    {
+      "block_id": "BLK_0006",
+      "tts_window_ms": 2520.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 2469.6,
+      "max_generated_duration_ms_at_1_25": 3087.0,
+      "target_chars_fit_1x": 23,
+      "target_chars_fit_at_1_25_cap": 28,
+      "baseline_en_chars": 26,
+      "baseline_en_words": 5,
+      "chars_over_1x_budget": 3,
+      "chars_over_1_25_budget": -2,
+      "risk_class": "ok",
+      "adaptive_path": "adaptive_in_band",
+      "adaptive_rate_raw": 1.000972,
+      "required_compression": 0.000971
+    },
+    {
+      "block_id": "BLK_0007",
+      "tts_window_ms": 5300.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 5194.0,
+      "max_generated_duration_ms_at_1_25": 6492.5,
+      "target_chars_fit_1x": 48,
+      "target_chars_fit_at_1_25_cap": 60,
+      "baseline_en_chars": 71,
+      "baseline_en_words": 12,
+      "chars_over_1x_budget": 23,
+      "chars_over_1_25_budget": 11,
+      "risk_class": "overflow_class",
+      "adaptive_path": "overflow_fallback",
+      "adaptive_rate_raw": 1.261456,
+      "required_compression": 0.207265
+    },
+    {
+      "block_id": "BLK_0008",
+      "tts_window_ms": 2680.0,
+      "safety_margin": 0.02,
+      "available_window_ms": 2626.4,
+      "max_generated_duration_ms_at_1_25": 3283.0,
+      "target_chars_fit_1x": 24,
+      "target_chars_fit_at_1_25_cap": 30,
+      "baseline_en_chars": 22,
+      "baseline_en_words": 4,
+      "chars_over_1x_budget": -2,
+      "chars_over_1_25_budget": -8,
+      "risk_class": "overflow_class",
+      "adaptive_path": "overflow_fallback",
+      "adaptive_rate_raw": 1.334146,
+      "required_compression": 0.250457
+    },
+    {
+      "block_id": "BLK_0024",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0041",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0063",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0088",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0112",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0137",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0159",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0184",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0207",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0231",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    },
+    {
+      "block_id": "BLK_0255",
+      "risk_class": "overflow_class",
+      "deferred": true,
+      "reason": "no_timing_window_on_proxy_pack — Leo evidence slot only",
+      "source": "leo_evidence_slot"
+    }
+  ],
+  "high_risk_or_overflow_proxy_blocks": [
+    "BLK_0007",
+    "BLK_0008"
+  ],
+  "variants_and_linguistic_review": [
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_tight",
+      "en_text": "No sir, all correct. A 1,000-euro transfer.",
+      "char_count": 43,
+      "within_1x_char_budget": true,
+      "within_1_25_char_budget": true,
+      "criteria": {
+        "accuracy": "pass",
+        "tone": "pass",
+        "cultural_fit": "pass",
+        "meaning_preserved": true
+      },
+      "decision": "approve_candidate",
+      "notes": "AVL-36 shorter_translation; bank meaning retained.",
+      "measured": {
+        "tts_attempted": true,
+        "voice": "en-US-EricNeural",
+        "audio_path": "assets/s10/u3_length_constrained/2025-04-09/BLK_0007_lc_tight.mp3",
+        "generated_duration_ms": 5424.0,
+        "available_window_ms": 5194.0,
+        "rate_raw": 1.044282,
+        "rate_applied": 1.044282,
+        "path": "adaptive_in_band",
+        "required_compression": 0.042404,
+        "compression_unreliable": false,
+        "overflow_after_cap": false,
+        "residual_vs_available_ms": -0.001,
+        "fits_within_1_25_cap": true,
+        "baseline_rate_raw": 1.261456,
+        "baseline_path": "overflow_fallback",
+        "delta_rate_raw_vs_baseline": -0.217174
+      }
+    },
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_ultra",
+      "en_text": "All correct, sir. One-thousand-euro transfer.",
+      "char_count": 45,
+      "within_1x_char_budget": true,
+      "within_1_25_char_budget": true,
+      "criteria": {
+        "accuracy": "pass",
+        "tone": "pass",
+        "cultural_fit": "pass",
+        "meaning_preserved": true
+      },
+      "decision": "approve_candidate",
+      "notes": "Tighter for 1.0× headroom; euros retained; register slightly flatter.",
+      "measured": {
+        "tts_attempted": true,
+        "voice": "en-US-EricNeural",
+        "audio_path": "assets/s10/u3_length_constrained/2025-04-09/BLK_0007_lc_ultra.mp3",
+        "generated_duration_ms": 5136.0,
+        "available_window_ms": 5194.0,
+        "rate_raw": 0.988833,
+        "rate_applied": 1.0,
+        "path": "underfill_hold_1x",
+        "required_compression": 0.0,
+        "compression_unreliable": false,
+        "overflow_after_cap": false,
+        "residual_vs_available_ms": -58.0,
+        "fits_within_1_25_cap": true,
+        "baseline_rate_raw": 1.261456,
+        "baseline_path": "overflow_fallback",
+        "delta_rate_raw_vs_baseline": -0.272623
+      }
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_tight",
+      "en_text": "Transfer? Who?",
+      "char_count": 14,
+      "within_1x_char_budget": true,
+      "within_1_25_char_budget": true,
+      "criteria": {
+        "accuracy": "pass",
+        "tone": "pass",
+        "cultural_fit": "pass",
+        "meaning_preserved": true
+      },
+      "decision": "approve_candidate",
+      "notes": "AVL-36 shorter_translation; question retained.",
+      "measured": {
+        "tts_attempted": true,
+        "voice": "en-US-GuyNeural",
+        "audio_path": "assets/s10/u3_length_constrained/2025-04-09/BLK_0008_lc_tight.mp3",
+        "generated_duration_ms": 3000.0,
+        "available_window_ms": 2626.4,
+        "rate_raw": 1.142248,
+        "rate_applied": 1.142248,
+        "path": "adaptive_in_band",
+        "required_compression": 0.124533,
+        "compression_unreliable": false,
+        "overflow_after_cap": false,
+        "residual_vs_available_ms": 0.0,
+        "fits_within_1_25_cap": true,
+        "baseline_rate_raw": 1.334146,
+        "baseline_path": "overflow_fallback",
+        "delta_rate_raw_vs_baseline": -0.191898
+      }
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_ultra",
+      "en_text": "A transfer? Who from?",
+      "char_count": 21,
+      "within_1x_char_budget": true,
+      "within_1_25_char_budget": true,
+      "criteria": {
+        "accuracy": "pass",
+        "tone": "pass",
+        "cultural_fit": "pass",
+        "meaning_preserved": true
+      },
+      "decision": "approve_candidate",
+      "notes": "Slightly clearer agent; still under budget.",
+      "measured": {
+        "tts_attempted": true,
+        "voice": "en-US-GuyNeural",
+        "audio_path": "assets/s10/u3_length_constrained/2025-04-09/BLK_0008_lc_ultra.mp3",
+        "generated_duration_ms": 3408.0,
+        "available_window_ms": 2626.4,
+        "rate_raw": 1.297594,
+        "rate_applied": 1.25,
+        "path": "overflow_fallback",
+        "required_compression": 0.229343,
+        "compression_unreliable": false,
+        "overflow_after_cap": true,
+        "residual_vs_available_ms": 100.0,
+        "fits_within_1_25_cap": false,
+        "baseline_rate_raw": 1.334146,
+        "baseline_path": "overflow_fallback",
+        "delta_rate_raw_vs_baseline": -0.036552
+      }
+    }
+  ],
+  "measured_summary": [
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_tight",
+      "baseline_en": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+      "constrained_en": "No sir, all correct. A 1,000-euro transfer.",
+      "char_baseline": 71,
+      "char_constrained": 43,
+      "char_budget_1x": 48,
+      "char_budget_1_25": 60,
+      "decision": "approve_candidate",
+      "fits_within_1_25_cap": true,
+      "rate_raw": 1.044282,
+      "delta_rate_raw_vs_baseline": -0.217174,
+      "path": "adaptive_in_band"
+    },
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_ultra",
+      "baseline_en": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+      "constrained_en": "All correct, sir. One-thousand-euro transfer.",
+      "char_baseline": 71,
+      "char_constrained": 45,
+      "char_budget_1x": 48,
+      "char_budget_1_25": 60,
+      "decision": "approve_candidate",
+      "fits_within_1_25_cap": true,
+      "rate_raw": 0.988833,
+      "delta_rate_raw_vs_baseline": -0.272623,
+      "path": "underfill_hold_1x"
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_tight",
+      "baseline_en": "A transfer? From whom?",
+      "constrained_en": "Transfer? Who?",
+      "char_baseline": 22,
+      "char_constrained": 14,
+      "char_budget_1x": 24,
+      "char_budget_1_25": 30,
+      "decision": "approve_candidate",
+      "fits_within_1_25_cap": true,
+      "rate_raw": 1.142248,
+      "delta_rate_raw_vs_baseline": -0.191898,
+      "path": "adaptive_in_band"
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_ultra",
+      "baseline_en": "A transfer? From whom?",
+      "constrained_en": "A transfer? Who from?",
+      "char_baseline": 22,
+      "char_constrained": 21,
+      "char_budget_1x": 24,
+      "char_budget_1_25": 30,
+      "decision": "approve_candidate",
+      "fits_within_1_25_cap": false,
+      "rate_raw": 1.297594,
+      "delta_rate_raw_vs_baseline": -0.036552,
+      "path": "overflow_fallback"
+    }
+  ],
+  "approved_candidates": [
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_tight",
+      "en_text": "No sir, all correct. A 1,000-euro transfer."
+    },
+    {
+      "block_id": "BLK_0007",
+      "variant_id": "lc_ultra",
+      "en_text": "All correct, sir. One-thousand-euro transfer."
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_tight",
+      "en_text": "Transfer? Who?"
+    },
+    {
+      "block_id": "BLK_0008",
+      "variant_id": "lc_ultra",
+      "en_text": "A transfer? Who from?"
+    }
+  ],
+  "human_approval_gates": {
+    "approved_pack_id": "corpus_pack_proxy_2024-10-30",
+    "baseline_linguistic_signoff_status": "approved",
+    "baseline_signoff_retained": true,
+    "constrained_variants_auto_promote_forbidden": true,
+    "re_signoff_required_before_bulk_tts_with_new_en": true,
+    "policy": "Length-constrained candidates are reviewed for meaning/fit only. They do not replace corpus/en/en_script_v1 until a new linguistic sign-off."
+  },
+  "findings": {
+    "hypothesis": "H-U3-S10-01",
+    "supported_on_proxy": true,
+    "proxy_overflow_blocks_addressed": [
+      "BLK_0007",
+      "BLK_0008"
+    ],
+    "leo_overflow_slots_deferred": [
+      "BLK_0024",
+      "BLK_0041",
+      "BLK_0063",
+      "BLK_0088",
+      "BLK_0112",
+      "BLK_0137",
+      "BLK_0159",
+      "BLK_0184",
+      "BLK_0207",
+      "BLK_0231",
+      "BLK_0255"
+    ],
+    "length_constrained_reduces_required_compression": true,
+    "u3_status_change": "none — remains Partially resolved; rate cap + overflow path unchanged",
+    "locked_en_script_unchanged": true,
+    "interpretation": "Per-block translation length targets were derived from timing windows (available_window × calibrated chars/ms). Length-constrained EN variants for proxy overflow-class blocks were produced and linguistically reviewed. Adopting into the locked script still requires AVL-29-class re-sign-off. Leo 13-class evidence slots receive budgets only (no EN yet)."
+  },
+  "media_root": "assets/s10/u3_length_constrained/2025-04-09",
+  "forbidden_claims": [
+    "replace_locked_en_without_resignoff",
+    "leo_zero_overflow",
+    "close_u3",
+    "silent_truncation"
+  ]
+}

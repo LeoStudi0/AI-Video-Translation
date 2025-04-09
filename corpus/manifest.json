@@ -123,5 +123,7 @@
   "selected_u1_status_update": "corpus/u1_continuity/u1_status_update_2025-03-14.json",
   "selected_u1_status_update_id": "u1_status_update_2025-03-14",
   "selected_u2_embeddings_dialect_trial": "corpus/u2_continuity/u2_embeddings_dialect_trial_2025-04-08.json",
-  "selected_u2_embeddings_dialect_trial_id": "u2_embeddings_dialect_trial_2025-04-08"
+  "selected_u2_embeddings_dialect_trial_id": "u2_embeddings_dialect_trial_2025-04-08",
+  "selected_u3_length_constrained_translation": "corpus/u3_continuity/u3_length_constrained_translation_2025-04-09.json",
+  "selected_u3_length_constrained_translation_id": "u3_length_constrained_translation_2025-04-09"
 }
