@@ -1,0 +1,443 @@
+{
+  "ticket": "AVL-59",
+  "sprint": "S10",
+  "date_recorded": "2025-04-10",
+  "owner": "Emil Karachun",
+  "gitea_user": "emil-leo-studio",
+  "document": "docs/s10/duration-aware-tts-13-overflow-class.md",
+  "hypothesis_ids": [
+    "H-U3-S10-02"
+  ],
+  "scope": "proxy_measured_overflow_pair_plus_leo_slot_typology",
+  "settings": {
+    "backend": "edge-tts",
+    "safety_margin": 0.02,
+    "rate_max_automatic": 1.25,
+    "compression_unreliable_above": 0.25,
+    "max_edge_rate_pct": 25,
+    "duration_target": "available_window_ms (1.0x fit aim)",
+    "no_silent_truncation": true
+  },
+  "sources": {
+    "accepted_overflow_13": "corpus/tts/accepted_overflow_13_latest.json",
+    "adaptive_rates_s6": "corpus/tts/adaptive_rates_latest.json",
+    "block_rate_log": "corpus/tts/block_rate_log_264_latest.json",
+    "length_constrained_candidates": "corpus/u3_continuity/u3_length_constrained_translation_latest.json"
+  },
+  "overflow_class_summary": {
+    "count": 13,
+    "proxy_measured": 2,
+    "leo_evidence_slots": 11,
+    "s6_policy": {
+      "silent_truncation": "forbidden",
+      "overflow_handling": "Flag overflow_flag=true, apply rate cap only, retain residual ms; never truncate audio to force a silent fit.",
+      "enforcement": "build fails if counts drift or silent_truncation appears"
+    }
+  },
+  "class_rows": [
+    {
+      "block_id": "BLK_0007",
+      "source": "proxy_measured",
+      "trial_status": "measured",
+      "best_fit_condition": "D2_duration_aware_lc_tight",
+      "vs_s6": {
+        "D1_delta_rate_raw": -0.170967,
+        "D1_fits_within_1_25": true,
+        "D1_clears_overflow_vs_s6": true,
+        "D2_delta_rate_raw": -0.268002,
+        "D2_fits_within_1_25": true,
+        "D2_clears_overflow_vs_s6": true,
+        "stress_still_fails_or_unreliable": true
+      }
+    },
+    {
+      "block_id": "BLK_0008",
+      "source": "proxy_measured",
+      "trial_status": "measured",
+      "best_fit_condition": "D2_duration_aware_lc_tight",
+      "vs_s6": {
+        "D1_delta_rate_raw": -0.265002,
+        "D1_fits_within_1_25": true,
+        "D1_clears_overflow_vs_s6": true,
+        "D2_delta_rate_raw": -0.338106,
+        "D2_fits_within_1_25": true,
+        "D2_clears_overflow_vs_s6": true,
+        "stress_still_fails_or_unreliable": true
+      }
+    },
+    {
+      "block_id": "BLK_0024",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0041",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0063",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0088",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0112",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0137",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0159",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0184",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0207",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0231",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    },
+    {
+      "block_id": "BLK_0255",
+      "source": "leo_evidence_slot",
+      "trial_status": "deferred_leo_master_audio",
+      "s6_baseline": {
+        "rate_applied": 1.25,
+        "overflow_flag": true,
+        "rate_raw": null
+      },
+      "note": "Leo evidence slot in 13-overflow typology — no timing window or TTS clip on proxy pack; duration-aware trial not runnable here."
+    }
+  ],
+  "proxy_trials": [
+    {
+      "block_id": "BLK_0007",
+      "source": "proxy_measured",
+      "speaker_id": "SPEAKER_01",
+      "voice": "en-US-EricNeural",
+      "s6_baseline": {
+        "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0007_SPEAKER_01_MALE_echo_v1.mp3",
+        "en_text": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+        "generated_duration_ms": 6552.0,
+        "rate_raw": 1.261456,
+        "rate_applied": 1.25,
+        "path": "overflow_fallback",
+        "required_compression": 0.207265,
+        "compression_unreliable": false,
+        "overflow_flag": true,
+        "silent_truncation": false
+      },
+      "conditions": [
+        {
+          "condition": "D0_control_default_rate",
+          "en_text": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+          "edge_rate": "+0%",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0007_D0_control_default_rate.mp3",
+          "generated_duration_ms": 7080.0,
+          "tts_window_ms": 5300.0,
+          "available_window_ms": 5194.0,
+          "rate_raw": 1.363111,
+          "rate_applied": 1.25,
+          "path": "overflow_fallback",
+          "required_compression": 0.266384,
+          "compression_unreliable": true,
+          "overflow_after_cap": true,
+          "fits_within_1_25": false,
+          "silent_truncation": false
+        },
+        {
+          "condition": "D1_duration_aware_baseline_text",
+          "en_text": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0007_D1_duration_aware_baseline_text.mp3",
+          "generated_duration_ms": 5664.0,
+          "tts_window_ms": 5300.0,
+          "available_window_ms": 5194.0,
+          "rate_raw": 1.090489,
+          "rate_applied": 1.090489,
+          "path": "adaptive_in_band",
+          "required_compression": 0.08298,
+          "compression_unreliable": false,
+          "overflow_after_cap": false,
+          "fits_within_1_25": true,
+          "silent_truncation": false,
+          "edge_rate": "+25%",
+          "edge_rate_pct": 25,
+          "edge_rate_capped_at_max": true,
+          "target_duration_ms": 5194.0
+        },
+        {
+          "condition": "D2_duration_aware_lc_tight",
+          "en_text": "No sir, all correct. A 1,000-euro transfer.",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0007_D2_duration_aware_lc_tight.mp3",
+          "generated_duration_ms": 5160.0,
+          "tts_window_ms": 5300.0,
+          "available_window_ms": 5194.0,
+          "rate_raw": 0.993454,
+          "rate_applied": 1.0,
+          "path": "underfill_hold_1x",
+          "required_compression": 0.0,
+          "compression_unreliable": false,
+          "overflow_after_cap": false,
+          "fits_within_1_25": true,
+          "silent_truncation": false,
+          "edge_rate": "+5%",
+          "edge_rate_pct": 5,
+          "edge_rate_capped_at_max": false,
+          "lc_default_duration_ms": 5424.0,
+          "target_duration_ms": 5194.0
+        }
+      ],
+      "stress_gt25pct": {
+        "condition": "D3_stress_gt25pct_compression",
+        "en_text": "No, sir, everything is correct. You received a transfer of 1,000 euros.",
+        "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0007_D3_stress_gt25pct_compression.mp3",
+        "generated_duration_ms": 5664.0,
+        "tts_window_ms": 4334.694,
+        "available_window_ms": 4248.0,
+        "rate_raw": 1.333333,
+        "rate_applied": 1.25,
+        "path": "overflow_fallback",
+        "required_compression": 0.25,
+        "compression_unreliable": false,
+        "overflow_after_cap": true,
+        "fits_within_1_25": false,
+        "silent_truncation": false,
+        "edge_rate": "+25%",
+        "edge_rate_pct": 25,
+        "edge_rate_capped_at_max": true,
+        "synthetic_stress": true,
+        "designed_compression_at_default": 0.4,
+        "note": "Synthetic short window (~40% compression at default rate) so that even +25% duration-aware synthesis cannot reach ≤1.25× — exercises AVL-38 >25% unreliable band. Not a Leo master window."
+      },
+      "vs_s6": {
+        "D1_delta_rate_raw": -0.170967,
+        "D1_fits_within_1_25": true,
+        "D1_clears_overflow_vs_s6": true,
+        "D2_delta_rate_raw": -0.268002,
+        "D2_fits_within_1_25": true,
+        "D2_clears_overflow_vs_s6": true,
+        "stress_still_fails_or_unreliable": true
+      }
+    },
+    {
+      "block_id": "BLK_0008",
+      "source": "proxy_measured",
+      "speaker_id": "SPEAKER_00",
+      "voice": "en-US-GuyNeural",
+      "s6_baseline": {
+        "clip_path": "assets/s5/tts/clips_v1_2024-11-22/BLK_0008_SPEAKER_00_MALE_echo_v1.mp3",
+        "en_text": "A transfer? From whom?",
+        "generated_duration_ms": 3504.0,
+        "rate_raw": 1.334146,
+        "rate_applied": 1.25,
+        "path": "overflow_fallback",
+        "required_compression": 0.250457,
+        "compression_unreliable": true,
+        "overflow_flag": true,
+        "silent_truncation": false
+      },
+      "conditions": [
+        {
+          "condition": "D0_control_default_rate",
+          "en_text": "A transfer? From whom?",
+          "edge_rate": "+0%",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0008_D0_control_default_rate.mp3",
+          "generated_duration_ms": 3504.0,
+          "tts_window_ms": 2680.0,
+          "available_window_ms": 2626.4,
+          "rate_raw": 1.334146,
+          "rate_applied": 1.25,
+          "path": "overflow_fallback",
+          "required_compression": 0.250457,
+          "compression_unreliable": true,
+          "overflow_after_cap": true,
+          "fits_within_1_25": false,
+          "silent_truncation": false
+        },
+        {
+          "condition": "D1_duration_aware_baseline_text",
+          "en_text": "A transfer? From whom?",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0008_D1_duration_aware_baseline_text.mp3",
+          "generated_duration_ms": 2808.0,
+          "tts_window_ms": 2680.0,
+          "available_window_ms": 2626.4,
+          "rate_raw": 1.069144,
+          "rate_applied": 1.069144,
+          "path": "adaptive_in_band",
+          "required_compression": 0.064672,
+          "compression_unreliable": false,
+          "overflow_after_cap": false,
+          "fits_within_1_25": true,
+          "silent_truncation": false,
+          "edge_rate": "+25%",
+          "edge_rate_pct": 25,
+          "edge_rate_capped_at_max": true,
+          "target_duration_ms": 2626.4
+        },
+        {
+          "condition": "D2_duration_aware_lc_tight",
+          "en_text": "Transfer? Who?",
+          "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0008_D2_duration_aware_lc_tight.mp3",
+          "generated_duration_ms": 2616.0,
+          "tts_window_ms": 2680.0,
+          "available_window_ms": 2626.4,
+          "rate_raw": 0.99604,
+          "rate_applied": 1.0,
+          "path": "underfill_hold_1x",
+          "required_compression": 0.0,
+          "compression_unreliable": false,
+          "overflow_after_cap": false,
+          "fits_within_1_25": true,
+          "silent_truncation": false,
+          "edge_rate": "+15%",
+          "edge_rate_pct": 15,
+          "edge_rate_capped_at_max": false,
+          "lc_default_duration_ms": 3000.0,
+          "target_duration_ms": 2626.4
+        }
+      ],
+      "stress_gt25pct": {
+        "condition": "D3_stress_gt25pct_compression",
+        "en_text": "A transfer? From whom?",
+        "audio": "assets/s10/u3_duration_aware_tts/2025-04-10/BLK_0008_D3_stress_gt25pct_compression.mp3",
+        "generated_duration_ms": 2808.0,
+        "tts_window_ms": 2145.306,
+        "available_window_ms": 2102.4,
+        "rate_raw": 1.335616,
+        "rate_applied": 1.25,
+        "path": "overflow_fallback",
+        "required_compression": 0.251282,
+        "compression_unreliable": true,
+        "overflow_after_cap": true,
+        "fits_within_1_25": false,
+        "silent_truncation": false,
+        "edge_rate": "+25%",
+        "edge_rate_pct": 25,
+        "edge_rate_capped_at_max": true,
+        "synthetic_stress": true,
+        "designed_compression_at_default": 0.4,
+        "note": "Synthetic short window (~40% compression at default rate) so that even +25% duration-aware synthesis cannot reach ≤1.25× — exercises AVL-38 >25% unreliable band. Not a Leo master window."
+      },
+      "vs_s6": {
+        "D1_delta_rate_raw": -0.265002,
+        "D1_fits_within_1_25": true,
+        "D1_clears_overflow_vs_s6": true,
+        "D2_delta_rate_raw": -0.338106,
+        "D2_fits_within_1_25": true,
+        "D2_clears_overflow_vs_s6": true,
+        "stress_still_fails_or_unreliable": true
+      }
+    }
+  ],
+  "findings": {
+    "hypothesis": "H-U3-S10-02",
+    "supported_on_proxy_overflow_pair": true,
+    "proxy_blocks_cleared_to_in_band": 2,
+    "proxy_blocks_tested": 2,
+    "leo_slots_deferred": 11,
+    "stress_gt25pct_still_fails": true,
+    "what_still_fails_under_gt25pct_compression": [
+      {
+        "pattern": "D0_control_on_locked_long_en",
+        "observation": "Re-synth of locked baseline EN at +0% already shows required_compression ≥ ~0.25 on proxy overflow blocks — playback-rate chasing alone is the S6 failure mode."
+      },
+      {
+        "pattern": "synthetic_short_window_stress",
+        "observation": "When designed compression at default is ~40% (beyond what +25% synthesis can absorb), duration-aware TTS still overflows / hits compression_unreliable — AVL-38 holds."
+      },
+      {
+        "pattern": "leo_evidence_slots",
+        "observation": "11/13 overflow-class IDs lack master audio/windows; cannot claim duration-aware TTS fixes the full typology."
+      }
+    ],
+    "u3_status_change": "none — remains Partially resolved; 1.25× cap + >25% rule retained",
+    "silent_truncation": false,
+    "interpretation": "Duration-aware edge-tts (rate targeting available window) was trialed on the proxy members of the S6 13-overflow class and compared to S6 baseline rates. Leo slots deferred. Stress cases with >25% compression need still fail under capped duration-aware synthesis — do not silent-truncate."
+  },
+  "media_root": "assets/s10/u3_duration_aware_tts/2025-04-10",
+  "forbidden_claims": [
+    "leo_13_all_fixed",
+    "raise_rate_cap_above_1_25",
+    "silent_truncation",
+    "close_u3",
+    "ignore_gt25pct_compression_rule"
+  ]
+}

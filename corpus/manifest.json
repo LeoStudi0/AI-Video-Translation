@@ -125,5 +125,7 @@
   "selected_u2_embeddings_dialect_trial": "corpus/u2_continuity/u2_embeddings_dialect_trial_2025-04-08.json",
   "selected_u2_embeddings_dialect_trial_id": "u2_embeddings_dialect_trial_2025-04-08",
   "selected_u3_length_constrained_translation": "corpus/u3_continuity/u3_length_constrained_translation_2025-04-09.json",
-  "selected_u3_length_constrained_translation_id": "u3_length_constrained_translation_2025-04-09"
+  "selected_u3_length_constrained_translation_id": "u3_length_constrained_translation_2025-04-09",
+  "selected_u3_duration_aware_tts_13_overflow": "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_2025-04-10.json",
+  "selected_u3_duration_aware_tts_13_overflow_id": "u3_duration_aware_tts_13_overflow_2025-04-10"
 }
