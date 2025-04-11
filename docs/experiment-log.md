@@ -65,3 +65,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-04-08 | S10 | AVL-57 | Test speaker reference embeddings and dialect prompts | Complete: A0–A3 vs v4 gold; dialect prompt ΔCER −0.84; refs fix BLK_0007; HITL gates retained; U2 Partial. Owner: Marie-Philippe. |
 | 2025-04-09 | S10 | AVL-58 | Apply length-constrained translation from window budgets | Complete: per-block char budgets; lc_tight EN for BLK_0007/0008 in-band (Δrate −0.19–0.27); linguistic review; locked script unchanged. Owner: Marie-Philippe. |
 | 2025-04-10 | S10 | AVL-59 | Duration-aware TTS trial on 13-overflow class | Complete: D1/D2 clear proxy BLK_0007/0008 vs S6; 11 Leo slots deferred; >25% stress still fails; no silent truncation. Owner: Emil. |
+| 2025-04-11 | S10 | AVL-60 | Confirm 1.0x-1.25x cap unless new listening revises | Reconfirmed: band 1.0×–1.25× retained; no new listening study; U2/U3 continuity notes updated. Owner: Olivier. |

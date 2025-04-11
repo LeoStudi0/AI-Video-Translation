@@ -1,0 +1,185 @@
+{
+  "ticket": "AVL-60",
+  "sprint": "S10",
+  "date_recorded": "2025-04-11",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "role": "Technical Direction",
+  "document": "docs/s10/rate-cap-1-25-reconfirm.md",
+  "continuity_notes_document": "docs/s10/u2-u3-continuity-notes.md",
+  "hypothesis_ids": [
+    "H-U3-S10-03"
+  ],
+  "prior_lock": {
+    "ticket": "AVL-35",
+    "path": "corpus/tts/rate_cap_lock_2024-12-11.json",
+    "max_automatic_rate": 1.25,
+    "status": "LOCKED",
+    "decision": "Keep 1.25x as max automatic rate. Rates 1.30x-1.35x fail listening criteria (cadence, intelligibility, voice identity)."
+  },
+  "code_enforcement": {
+    "adaptive_rate_py": "scripts/adaptive_rate.py",
+    "RATE_MAX": 1.25,
+    "agrees_with_lock": true
+  },
+  "listening_review": {
+    "source_study": {
+      "ticket": "AVL-35",
+      "date": "2024-12-11",
+      "grid": "corpus/tts/listening_grid_1_35_latest.json",
+      "lock": "corpus/tts/rate_cap_lock_2024-12-11.json",
+      "document": "docs/s6/listening-grid-1-35.md"
+    },
+    "criteria": {
+      "cadence": "Speech rhythm natural vs rushed/chipmunk",
+      "intelligibility": "Words clear without strain",
+      "voice_identity": "Same speaker character as 1.0x reference",
+      "scale": "1=fail .. 5=reference",
+      "automatic_pass_min": 4
+    },
+    "representative_blocks": [
+      "BLK_0001",
+      "BLK_0005",
+      "BLK_0007",
+      "BLK_0008"
+    ],
+    "by_rate": {
+      "1.0": {
+        "n": 4,
+        "pass_for_automatic_n": 4,
+        "pass_for_automatic_all": true,
+        "mean_cadence": 5.0,
+        "mean_intelligibility": 5.0,
+        "mean_voice_identity": 5.0,
+        "above_automatic_cap": false
+      },
+      "1.1": {
+        "n": 4,
+        "pass_for_automatic_n": 4,
+        "pass_for_automatic_all": true,
+        "mean_cadence": 5.0,
+        "mean_intelligibility": 5.0,
+        "mean_voice_identity": 5.0,
+        "above_automatic_cap": false
+      },
+      "1.15": {
+        "n": 4,
+        "pass_for_automatic_n": 4,
+        "pass_for_automatic_all": true,
+        "mean_cadence": 5.0,
+        "mean_intelligibility": 5.0,
+        "mean_voice_identity": 5.0,
+        "above_automatic_cap": false
+      },
+      "1.2": {
+        "n": 4,
+        "pass_for_automatic_n": 4,
+        "pass_for_automatic_all": true,
+        "mean_cadence": 4.0,
+        "mean_intelligibility": 5.0,
+        "mean_voice_identity": 4.0,
+        "above_automatic_cap": false
+      },
+      "1.25": {
+        "n": 4,
+        "pass_for_automatic_n": 4,
+        "pass_for_automatic_all": true,
+        "mean_cadence": 4.0,
+        "mean_intelligibility": 4.0,
+        "mean_voice_identity": 4.0,
+        "above_automatic_cap": false
+      },
+      "1.3": {
+        "n": 4,
+        "pass_for_automatic_n": 0,
+        "pass_for_automatic_all": false,
+        "mean_cadence": 2.0,
+        "mean_intelligibility": 3.0,
+        "mean_voice_identity": 2.0,
+        "above_automatic_cap": true
+      },
+      "1.35": {
+        "n": 4,
+        "pass_for_automatic_n": 0,
+        "pass_for_automatic_all": false,
+        "mean_cadence": 1.0,
+        "mean_intelligibility": 2.0,
+        "mean_voice_identity": 1.0,
+        "above_automatic_cap": true
+      }
+    },
+    "at_1_25_pass_all": true,
+    "above_1_25_fail_automatic": true,
+    "reviewer_role": "Technical Direction",
+    "reviewer": "Olivier Gingras-Audet",
+    "review_date": "2025-04-11",
+    "new_listening_study_present": false,
+    "related_s10_artifacts_checked": [
+      {
+        "path": "docs/s10/duration-aware-tts-13-overflow-class.md",
+        "is_new_listening_study_revising_cap": false,
+        "note": "S10 duration-aware trial retains 1.25× listening cap; not a replacement listening grid through 1.35×.",
+        "claims_cap_revision": false
+      },
+      {
+        "path": "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_latest.json",
+        "is_new_listening_study_revising_cap": false,
+        "note": "S10 duration-aware trial retains 1.25× listening cap; not a replacement listening grid through 1.35×.",
+        "claims_cap_revision": false
+      }
+    ],
+    "verdict": "Reconfirm automatic operating band 1.0×–1.25×. Do not raise cap without a new documented listening grid study."
+  },
+  "decision": {
+    "keep_automatic_band": [
+      1.0,
+      1.25
+    ],
+    "max_automatic_rate": 1.25,
+    "min_automatic_rate": 1.0,
+    "revise_cap": false,
+    "reason": "No documented new listening study justifies raising the automatic cap. AVL-35 grid still shows degradation above 1.25×; code + lock agree at 1.25×. S10 duration-aware TTS (AVL-59) does not replace the playback-rate listening study.",
+    "h_u3_s10_03": "retained"
+  },
+  "u2_u3_continuity": {
+    "U2": {
+      "status": "Partially resolved",
+      "s10_hypothesis": "H-U2-S10-01",
+      "outcome_note": "Speaker-ref embeddings / dialect prompts trialed (AVL-57); HITL gates retained; U2 not closed.",
+      "evidence": "corpus/u2_continuity/u2_embeddings_dialect_trial_latest.json"
+    },
+    "U3": {
+      "status": "Partially resolved",
+      "s10_hypotheses": [
+        "H-U3-S10-01",
+        "H-U3-S10-02",
+        "H-U3-S10-03"
+      ],
+      "outcome_note": "Length-constrained translation (AVL-58) and duration-aware TTS (AVL-59) help proxy overflow pair; automatic rate band reconfirmed 1.0×–1.25× (AVL-60). Leo zero-overflow / full typology still open.",
+      "evidence": {
+        "H-U3-S10-01": "corpus/u3_continuity/u3_length_constrained_translation_latest.json",
+        "H-U3-S10-02": "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_latest.json",
+        "H-U3-S10-03": "corpus/u3_continuity/u3_rate_cap_reconfirm_2025-04-11.json"
+      },
+      "rate_cap": 1.25,
+      "compression_rule_threshold": 0.25
+    },
+    "U1": {
+      "status": "Open",
+      "note": "Unchanged by S10; AVL-12 mono gate preserved (S9 AVL-55)."
+    }
+  },
+  "acceptance": {
+    "role": "Technical Direction",
+    "name": "Olivier Gingras-Audet",
+    "decision": "Reconfirm 1.0×–1.25× automatic rate cap; no revision",
+    "date": "2025-04-11"
+  },
+  "forbidden_claims": [
+    "automatic_rate_above_1_25_as_default",
+    "close_u3_from_cap_reconfirm_alone",
+    "overwrite_avl35_lock_without_new_study"
+  ],
+  "gate_errors": [],
+  "gate_pass": true
+}
