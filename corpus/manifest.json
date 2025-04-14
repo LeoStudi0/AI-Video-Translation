@@ -129,5 +129,7 @@
   "selected_u3_duration_aware_tts_13_overflow": "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_2025-04-10.json",
   "selected_u3_duration_aware_tts_13_overflow_id": "u3_duration_aware_tts_13_overflow_2025-04-10",
   "selected_u3_rate_cap_reconfirm": "corpus/u3_continuity/u3_rate_cap_reconfirm_2025-04-11.json",
-  "selected_u3_rate_cap_reconfirm_id": "u3_rate_cap_reconfirm_2025-04-11"
+  "selected_u3_rate_cap_reconfirm_id": "u3_rate_cap_reconfirm_2025-04-11",
+  "selected_u2_u3_continuity_report": "corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json",
+  "selected_u2_u3_continuity_report_id": "u2_u3_continuity_report_2025-04-14"
 }

@@ -104,10 +104,11 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-54 best prior + dialogue-conditioned re-run](docs/s9/best-prior-dialogue-conditioned-rerun.md) — 2025-03-13 (Emil)
 - [AVL-55 U1 continuity status update](docs/s9/u1-continuity-status-update.md) — 2025-03-14 (Olivier)
 
-## Sprint 10 (in progress — local)
+## Sprint 10 (complete — local)
 
 - [AVL-56 S9 U1 continuity bug triage](docs/s10/s9-u1-continuity-bug-triage.md) — 2025-04-07 (Emil)
 - [AVL-57 speaker embeddings + dialect prompts](docs/s10/speaker-embeddings-dialect-prompts.md) — 2025-04-08 (Marie-Philippe)
 - [AVL-58 length-constrained translation from window budgets](docs/s10/length-constrained-translation-window-budgets.md) — 2025-04-09 (Marie-Philippe)
 - [AVL-59 duration-aware TTS on 13-overflow class](docs/s10/duration-aware-tts-13-overflow-class.md) — 2025-04-10 (Emil)
 - [AVL-60 rate cap 1.0×–1.25× reconfirm + U2/U3 notes](docs/s10/rate-cap-1-25-reconfirm.md) — 2025-04-11 (Olivier)
+- [AVL-61 U2/U3 continuity report vs S4/S6](docs/s10/u2-u3-continuity-report.md) — 2025-04-14 (Marie-Philippe)

@@ -1,0 +1,96 @@
+{
+  "ticket": "AVL-61",
+  "sprint": "S10",
+  "date_recorded": "2025-04-14",
+  "owner": "Marie-Philippe Poulin Samson",
+  "gitea_user": "marie-philippe",
+  "document": "docs/s10/u2-u3-continuity-report.md",
+  "hypothesis_ids": [
+    "H-U2-S10-01",
+    "H-U3-S10-01",
+    "H-U3-S10-02",
+    "H-U3-S10-03"
+  ],
+  "u1_status": "Open",
+  "u2_status": "Partially resolved",
+  "u3_status": "Partially resolved",
+  "u2_status_previous": "Partially resolved",
+  "u3_status_previous": "Partially resolved",
+  "stronger_closure_granted": false,
+  "s4_corpus_method_reaffirmed": true,
+  "s6_overflow_typology_reaffirmed": true,
+  "rate_band_min": 1.0,
+  "rate_band_max": 1.25,
+  "avl12_rewrite_forbidden": true,
+  "baselines": {
+    "s4_gate": "docs/s4/corpus-pack-evidence-gate.md",
+    "s4_method": "HITL corpus pack + selected version before bulk TTS",
+    "s6_gate": "docs/s6/timing-pack-evidence-gate.md",
+    "s6_overflow_log": "docs/s6/block-rate-log-13-overflow.md",
+    "s6_typology": "251 within / 13 overflow at max 1.25x"
+  },
+  "hypothesis_outcomes": {
+    "H-U2-S10-01": {
+      "supported_as": "aid_under_s4_method",
+      "hitl_retained": true,
+      "evidence": "docs/s10/speaker-embeddings-dialect-prompts.md",
+      "metrics": "corpus/u2_continuity/u2_embeddings_dialect_trial_2025-04-08.json"
+    },
+    "H-U3-S10-01": {
+      "supported_on": "proxy",
+      "evidence": "docs/s10/length-constrained-translation-window-budgets.md",
+      "metrics": "corpus/u3_continuity/u3_length_constrained_translation_2025-04-09.json"
+    },
+    "H-U3-S10-02": {
+      "supported_as": "partial_vs_s6_typology",
+      "proxy_overflow_cleared": 2,
+      "leo_slots_deferred": 11,
+      "evidence": "docs/s10/duration-aware-tts-13-overflow-class.md",
+      "metrics": "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_2025-04-10.json"
+    },
+    "H-U3-S10-03": {
+      "decision": "retain_1_25_cap",
+      "evidence": "docs/s10/rate-cap-1-25-reconfirm.md",
+      "metrics": "corpus/u3_continuity/u3_rate_cap_reconfirm_2025-04-11.json"
+    }
+  },
+  "vs_s4": {
+    "selected_corpus_gate": "aligned",
+    "hitl_retained": true,
+    "u2_closed": false,
+    "verdict": "extends_s4_method_does_not_supersede"
+  },
+  "vs_s6": {
+    "typology_reaffirmed": true,
+    "rate_cap_reaffirmed": true,
+    "silent_truncation": false,
+    "proxy_pair_improved": true,
+    "leo_residual_open": true,
+    "verdict": "reaffirms_typology_partial_retained"
+  },
+  "evidence_tickets": [
+    "AVL-56",
+    "AVL-57",
+    "AVL-58",
+    "AVL-59",
+    "AVL-60",
+    "AVL-61"
+  ],
+  "forbidden_claims": [
+    "close_u2_from_s10_alone",
+    "close_u3_from_s10_alone",
+    "leo_270_automation",
+    "leo_10_speaker_automation",
+    "zero_residual_leo_13_overflow",
+    "raise_automatic_rate_above_1_25",
+    "rewrite_avl12",
+    "close_u1",
+    "silent_truncation"
+  ],
+  "acceptance": {
+    "role": "Linguistic Review",
+    "name": "Marie-Philippe Poulin Samson",
+    "decision": "Record U2/U3 Partial continuity vs S4/S6; no Closed",
+    "date": "2025-04-14"
+  }
+}

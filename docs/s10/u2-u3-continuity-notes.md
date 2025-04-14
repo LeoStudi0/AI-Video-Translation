@@ -62,10 +62,23 @@ Update **U2/U3 continuity notes** after S10 trials, including reconfirmation of 
 |------|------|----------|------|
 | Technical Direction | Olivier Gingras-Audet | **Record** U2/U3 Partial continuity; rate cap retained | 2025-04-11 |
 
+## Formal exit report (AVL-61)
+
+Period notes above are superseded for **S10 exit** by the continuity report vs S4/S6 baselines:
+
+| Artifact | Path |
+|----------|------|
+| Continuity report | `docs/s10/u2-u3-continuity-report.md` |
+| Snapshot | `corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json` |
+| Verify | `python scripts/check_u2_u3_continuity_status.py` |
+
+Status after AVL-61: U2/U3 remain **Partially resolved** (no Closed).
+
 ## Record location
 
 | Artifact | Path |
 |----------|------|
 | This note | `docs/s10/u2-u3-continuity-notes.md` |
+| Continuity report (AVL-61) | `docs/s10/u2-u3-continuity-report.md` |
 | Rate-cap reconfirm | `docs/s10/rate-cap-1-25-reconfirm.md` |
 | S7 period board (prior) | `docs/s7/uncertainty-board-period-status.md` |
