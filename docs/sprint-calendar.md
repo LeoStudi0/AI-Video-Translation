@@ -130,3 +130,9 @@
 | AVL-59 | 2025-04-10 |
 | AVL-60 | 2025-04-11 |
 | AVL-61 | 2025-04-14 |
+
+## Close-out card dates (within 5 May–30 Jun 2025)
+
+| Ticket | Date used |
+|--------|-----------|
+| AVL-62 | 2025-05-05 |

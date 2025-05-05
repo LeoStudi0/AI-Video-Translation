@@ -100,6 +100,12 @@ def main() -> int:
         {"id": "REPO-24", "label": "Best prior / dlg-cond rerun metrics", **status_for(ROOT / "corpus" / "u1_continuity" / "u1_best_prior_dlg_cond_rerun_latest.json")},
         {"id": "REPO-25", "label": "S10 U2/U3 continuity readiness gate", **status_for(ROOT / "scripts" / "check_u2_u3_continuity_ready.py")},
         {"id": "REPO-26", "label": "S9 U1 continuity bug triage (AVL-56)", **status_for(ROOT / "docs" / "s10" / "s9-u1-continuity-bug-triage.md")},
+        {"id": "REPO-27", "label": "U2/U3 continuity report (AVL-61)", **status_for(ROOT / "docs" / "s10" / "u2-u3-continuity-report.md")},
+        {"id": "REPO-28", "label": "U2/U3 continuity status gate", **status_for(ROOT / "scripts" / "check_u2_u3_continuity_status.py")},
+        {"id": "REPO-29", "label": "U2/U3 continuity report JSON", **status_for(ROOT / "corpus" / "u2_continuity" / "u2_u3_continuity_report_latest.json")},
+        {"id": "REPO-30", "label": "Close-out freeze bug triage (AVL-62)", **status_for(ROOT / "docs" / "closeout" / "remaining-open-bugs-triage.md")},
+        {"id": "REPO-31", "label": "Freeze readiness gate", **status_for(ROOT / "scripts" / "check_freeze_ready.py")},
+        {"id": "REPO-32", "label": "Freeze bug disposition JSON", **status_for(ROOT / "corpus" / "closeout" / "freeze_bug_disposition_latest.json")},
     ]
     # annotate Gitea
     for it in repo_items:

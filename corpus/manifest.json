@@ -131,5 +131,7 @@
   "selected_u3_rate_cap_reconfirm": "corpus/u3_continuity/u3_rate_cap_reconfirm_2025-04-11.json",
   "selected_u3_rate_cap_reconfirm_id": "u3_rate_cap_reconfirm_2025-04-11",
   "selected_u2_u3_continuity_report": "corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json",
-  "selected_u2_u3_continuity_report_id": "u2_u3_continuity_report_2025-04-14"
+  "selected_u2_u3_continuity_report_id": "u2_u3_continuity_report_2025-04-14",
+  "selected_freeze_bug_disposition": "corpus/closeout/freeze_bug_disposition_2025-05-05.json",
+  "selected_freeze_bug_disposition_id": "freeze_bug_disposition_2025-05-05"
 }

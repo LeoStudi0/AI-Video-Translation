@@ -77,6 +77,12 @@ TICKET_META: dict[str, dict] = {
     "AVL-54": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/best-prior-dialogue-conditioned-rerun.md", "corpus/u1_continuity/u1_best_prior_dlg_cond_rerun_2025-03-13.json", "scripts/rerun_u1_best_prior_dlg_conditioned.py"]},
     "AVL-55": {"sprint": "S9", "ts": [], "artifacts": ["docs/s9/u1-continuity-status-update.md", "corpus/u1_continuity/u1_status_update_2025-03-14.json", "scripts/check_u1_continuity_status.py"]},
     "AVL-56": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/s9-u1-continuity-bug-triage.md", "scripts/check_u2_u3_continuity_ready.py"]},
+    "AVL-57": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/speaker-embeddings-dialect-prompts.md", "corpus/u2_continuity/u2_embeddings_dialect_trial_2025-04-08.json"]},
+    "AVL-58": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/length-constrained-translation-window-budgets.md", "corpus/u3_continuity/u3_length_constrained_translation_2025-04-09.json"]},
+    "AVL-59": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/duration-aware-tts-13-overflow-class.md", "corpus/u3_continuity/u3_duration_aware_tts_13_overflow_2025-04-10.json"]},
+    "AVL-60": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/rate-cap-1-25-reconfirm.md", "corpus/u3_continuity/u3_rate_cap_reconfirm_2025-04-11.json"]},
+    "AVL-61": {"sprint": "S10", "ts": [], "artifacts": ["docs/s10/u2-u3-continuity-report.md", "corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json", "scripts/check_u2_u3_continuity_status.py"]},
+    "AVL-62": {"sprint": "Close-out", "ts": [], "artifacts": ["docs/closeout/remaining-open-bugs-triage.md", "corpus/closeout/freeze_bug_disposition_2025-05-05.json", "scripts/check_freeze_ready.py"]},
 }
 
 KEY_SCRIPTS = [
@@ -106,9 +112,15 @@ KEY_SCRIPTS = [
     "scripts/check_u1_continuity_ready.py",
     "scripts/check_u1_continuity_status.py",
     "scripts/check_u2_u3_continuity_ready.py",
+    "scripts/check_u2_u3_continuity_status.py",
+    "scripts/check_freeze_ready.py",
     "scripts/prepare_u1_continuity_masters.py",
     "scripts/compare_u1_stereo_stems_vs_mono.py",
     "scripts/rerun_u1_best_prior_dlg_conditioned.py",
+    "scripts/trial_u2_embeddings_dialect_prompts.py",
+    "scripts/apply_length_constrained_translation.py",
+    "scripts/trial_duration_aware_tts_13_overflow.py",
+    "scripts/reconfirm_rate_cap_1_25.py",
     "scripts/evidence_io.py",
 ]
 

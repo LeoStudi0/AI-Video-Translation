@@ -1,0 +1,191 @@
+{
+  "ticket": "AVL-62",
+  "sprint": "Close-out",
+  "date_recorded": "2025-05-05",
+  "owner": "Emilie",
+  "gitea_user": "emilie-leo-studio",
+  "document": "docs/closeout/remaining-open-bugs-triage.md",
+  "critical_showstopper_unresolved": false,
+  "td_waiver_required": false,
+  "td_waiver_note": "N/A — no Critical or Show-stopper remains open at freeze entry. Prior Blockers Fixed in sprint triage; AVL-62 freeze Blockers Fixed.",
+  "freeze_ready": true,
+  "bugs": [
+    {
+      "id": "BUG-FRZ-01",
+      "title": "[FRZ] No freeze readiness gate for Critical/Show-stopper Bugs",
+      "severity": "blocker",
+      "state": "fixed",
+      "youtrack_type": "Bug",
+      "origin": "AVL-62"
+    },
+    {
+      "id": "BUG-FRZ-02",
+      "title": "[FRZ] S10 continuity exit missing from Gitea/checklist/path confirmation",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug",
+      "origin": "AVL-62"
+    },
+    {
+      "id": "BUG-FRZ-03",
+      "title": "[FRZ] README/sprint calendar missing Close-out card dates",
+      "severity": "medium",
+      "state": "fixed",
+      "youtrack_type": "Bug",
+      "origin": "AVL-62"
+    },
+    {
+      "id": "BUG-FRZ-04",
+      "title": "[FRZ] Historical Deferred Bugs lacked freeze disposition",
+      "severity": "high",
+      "state": "fixed",
+      "youtrack_type": "Bug",
+      "origin": "AVL-62"
+    },
+    {
+      "id": "BUG-FRZ-05",
+      "title": "[FRZ] ASR-10 / check_asr_paths seed language stale vs S4 corpus",
+      "severity": "low",
+      "state": "closed_superseded",
+      "youtrack_type": "Bug",
+      "origin": "AVL-62",
+      "supersedes": [
+        "BUG-ASR-10",
+        "BUG-CORP-05"
+      ]
+    },
+    {
+      "id": "BUG-SEP-06",
+      "title": "[SEP] Mono WAV cannot drive centre-channel tests",
+      "severity": "low",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-14",
+      "rationale": "design constraint; stereo MP4 path documented"
+    },
+    {
+      "id": "BUG-SEP-08",
+      "title": "[SEP] Large media gitignored; vault sync not automated",
+      "severity": "low",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-14",
+      "rationale": "vault process outside repo"
+    },
+    {
+      "id": "BUG-ASR-07",
+      "title": "[ASR] VTT input not supported",
+      "severity": "low",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-20",
+      "rationale": "convert to SRT first"
+    },
+    {
+      "id": "BUG-ASR-08",
+      "title": "[ASR] OpenAI gpt-4o-transcribe-diarize blocked (no paid key)",
+      "severity": "process",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-20",
+      "rationale": "local substitute primary"
+    },
+    {
+      "id": "BUG-ASR-09",
+      "title": "[ASR] AVL-16 comparison summary not drift-comparable as one file",
+      "severity": "low",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-20",
+      "rationale": "use per-clip JSON"
+    },
+    {
+      "id": "BUG-ASR-10",
+      "title": "[ASR] Proxy != Leo master; v1 corpus not seeded",
+      "severity": "gate_risk",
+      "state": "closed_superseded",
+      "youtrack_type": "Bug",
+      "origin": "AVL-20",
+      "rationale": "v1 seeded in S4"
+    },
+    {
+      "id": "BUG-CORP-05",
+      "title": "[CORP] check_asr_paths stale vs S4 artifacts",
+      "severity": "low",
+      "state": "closed_superseded",
+      "youtrack_type": "Bug",
+      "origin": "AVL-27",
+      "rationale": "superseded by check_corpus_paths"
+    },
+    {
+      "id": "BUG-CORP-07",
+      "title": "[CORP] Proxy != 270 Leo blocks / 10 speakers",
+      "severity": "gate_risk",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-27",
+      "rationale": "U2 Partial; pack scoped proxy"
+    },
+    {
+      "id": "BUG-TTS-06",
+      "title": "[TTS] OpenAI tts-1-hd path blocked (no paid key)",
+      "severity": "process",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-33",
+      "rationale": "edge-tts substitute remains"
+    },
+    {
+      "id": "BUG-TIME-07",
+      "title": "[TIME] Listening/overflow residual open on Leo master",
+      "severity": "gate_risk",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-33",
+      "rationale": "U3 Partial; keep overflow flags"
+    },
+    {
+      "id": "BUG-ASM-05",
+      "title": "[ASM] Abrupt hard joins on ~0 ms picture gaps",
+      "severity": "medium",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-45",
+      "rationale": "polish; does not block freeze"
+    },
+    {
+      "id": "BUG-EVD-06",
+      "title": "[EVD] Abrupt joins / overflow spill from prior QC",
+      "severity": "deferred",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-51",
+      "rationale": "not evidence-index blocker"
+    },
+    {
+      "id": "BUG-U1C-14",
+      "title": "[U1C] assets/s9 gitignored (vault sync)",
+      "severity": "low",
+      "state": "formally_deferred",
+      "youtrack_type": "Bug",
+      "origin": "AVL-56",
+      "rationale": "rebuild scripts; vault sync manual"
+    }
+  ],
+  "summary": {
+    "total": 18,
+    "fixed": 4,
+    "closed_superseded": 3,
+    "formally_deferred": 11
+  },
+  "verify": {
+    "check_u2_u3_continuity_status": "scripts/check_u2_u3_continuity_status.py",
+    "check_freeze_ready": "scripts/check_freeze_ready.py"
+  },
+  "acceptance": {
+    "role": "QA / Operations",
+    "name": "Emilie",
+    "decision": "Close or formally defer all open Bugs; freeze ready; no Critical/Show-stopper without TD waiver",
+    "date": "2025-05-05"
+  }
+}

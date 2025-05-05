@@ -314,6 +314,55 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/s10/s9-u1-continuity-bug-triage.md"],
     },
+    # --- Close-out freeze (AVL-62) ---
+    {
+        "id": "FRZ-01",
+        "category": "closeout_freeze",
+        "label": "U2/U3 continuity report (AVL-61)",
+        "path": "docs/s10/u2-u3-continuity-report.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/u2_continuity/u2_u3_continuity_report_latest.json"],
+    },
+    {
+        "id": "FRZ-02",
+        "category": "closeout_freeze",
+        "label": "U2/U3 continuity status gate",
+        "path": "scripts/check_u2_u3_continuity_status.py",
+        "media": False,
+        "evidence_index_refs": ["docs/s10/u2-u3-continuity-report.md"],
+    },
+    {
+        "id": "FRZ-03",
+        "category": "closeout_freeze",
+        "label": "U2/U3 continuity report JSON",
+        "path": "corpus/u2_continuity/u2_u3_continuity_report_latest.json",
+        "media": False,
+        "evidence_index_refs": ["docs/s10/u2-u3-continuity-report.md"],
+    },
+    {
+        "id": "FRZ-04",
+        "category": "closeout_freeze",
+        "label": "Close-out remaining open bugs triage",
+        "path": "docs/closeout/remaining-open-bugs-triage.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/freeze_bug_disposition_latest.json"],
+    },
+    {
+        "id": "FRZ-05",
+        "category": "closeout_freeze",
+        "label": "Freeze readiness gate",
+        "path": "scripts/check_freeze_ready.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/remaining-open-bugs-triage.md"],
+    },
+    {
+        "id": "FRZ-06",
+        "category": "closeout_freeze",
+        "label": "Freeze bug disposition snapshot",
+        "path": "corpus/closeout/freeze_bug_disposition_latest.json",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/freeze-bugs.json"],
+    },
 ]
 
 

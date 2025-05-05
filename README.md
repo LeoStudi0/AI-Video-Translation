@@ -112,3 +112,7 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-59 duration-aware TTS on 13-overflow class](docs/s10/duration-aware-tts-13-overflow-class.md) — 2025-04-10 (Emil)
 - [AVL-60 rate cap 1.0×–1.25× reconfirm + U2/U3 notes](docs/s10/rate-cap-1-25-reconfirm.md) — 2025-04-11 (Olivier)
 - [AVL-61 U2/U3 continuity report vs S4/S6](docs/s10/u2-u3-continuity-report.md) — 2025-04-14 (Marie-Philippe)
+
+## Close-out (in progress — local)
+
+- [AVL-62 remaining open bugs before freeze](docs/closeout/remaining-open-bugs-triage.md) — 2025-05-05 (Emilie)

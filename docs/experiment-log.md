@@ -2,7 +2,7 @@
 
 Project key: **AVL**  
 Repo: https://gitea.personalsoftware.space/leo-studio/ai-video  
-Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025; S9 = 10–21 Mar 2025; S10 = 7–18 Apr 2025
+Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 2024; S3 = 23 Sep–4 Oct 2024; S4 = 21 Oct–1 Nov 2024; S5 = 18–29 Nov 2024; S6 = 9–20 Dec 2024; S7 = 13–24 Jan 2025; S8 = 10–21 Feb 2025; S9 = 10–21 Mar 2025; S10 = 7–18 Apr 2025; Close-out = 5 May–30 Jun 2025
 
 | Date recorded | Sprint | Ticket | Summary | Result |
 |---------------|--------|--------|---------|--------|
@@ -67,3 +67,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-04-10 | S10 | AVL-59 | Duration-aware TTS trial on 13-overflow class | Complete: D1/D2 clear proxy BLK_0007/0008 vs S6; 11 Leo slots deferred; >25% stress still fails; no silent truncation. Owner: Emil. |
 | 2025-04-11 | S10 | AVL-60 | Confirm 1.0x-1.25x cap unless new listening revises | Reconfirmed: band 1.0×–1.25× retained; no new listening study; U2/U3 continuity notes updated. Owner: Olivier. |
 | 2025-04-14 | S10 | AVL-61 | Write U2 U3 continuity report vs S4 S6 baselines | Recorded: U2/U3 remain Partial; S4 corpus method + S6 13-overflow reaffirmed; no Closed. Owner: Marie-Philippe. |
+| 2025-05-05 | Close-out | AVL-62 | Triage and fix remaining open bugs before freeze | Complete: all Bugs Closed or formally Deferred; freeze gate; no Critical/Show-stopper without TD waiver. Owner: Emilie. |
