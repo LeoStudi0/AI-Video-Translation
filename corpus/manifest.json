@@ -101,7 +101,7 @@
   "assembly_package_archived": true,
   "assembly_package_date": "2025-01-20",
   "selected_project_docs_checklist": "corpus/evidence/project_docs_checklist_latest.json",
-  "selected_project_docs_checklist_id": "project_docs_checklist_2025-02-11",
+  "selected_project_docs_checklist_id": "project_docs_checklist_2025-05-06",
   "selected_assumptions_register_sweep": "corpus/evidence/assumptions_register_sweep_2025-02-12.json",
   "selected_assumptions_register_sweep_id": "assumptions_register_sweep_2025-02-12",
   "selected_gitea_commit_artifact_index": "corpus/evidence/gitea_commit_artifact_index_latest.json",
@@ -133,5 +133,7 @@
   "selected_u2_u3_continuity_report": "corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json",
   "selected_u2_u3_continuity_report_id": "u2_u3_continuity_report_2025-04-14",
   "selected_freeze_bug_disposition": "corpus/closeout/freeze_bug_disposition_2025-05-05.json",
-  "selected_freeze_bug_disposition_id": "freeze_bug_disposition_2025-05-05"
+  "selected_freeze_bug_disposition_id": "freeze_bug_disposition_2025-05-05",
+  "selected_final_docs_checklist_signoff": "corpus/closeout/final_docs_checklist_signoff_2025-05-06.json",
+  "selected_final_docs_checklist_signoff_id": "final_docs_checklist_signoff_2025-05-06"
 }

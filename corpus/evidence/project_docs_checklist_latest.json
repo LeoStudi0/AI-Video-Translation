@@ -1,14 +1,16 @@
 {
-  "checklist_id": "project_docs_checklist_2025-02-11",
-  "ticket": "AVL-46",
-  "sprint": "S8",
-  "date_recorded": "2025-02-11",
+  "checklist_id": "project_docs_checklist_2025-05-06",
+  "ticket": "AVL-63",
+  "sprint": "Close-out",
+  "date_recorded": "2025-05-06",
   "owner": "Daphne Messier",
   "gitea_user": "daphne-leo-studio",
   "role": "compliance / records",
-  "document": "docs/s8/project-documentation-checklist.md",
-  "purpose": "Index project documentation checklist: repo, transcripts/SRT, speaker table, rate/overflow log, separation samples, rejected-tool register.",
-  "scope": "proxy_practice_trail_plus_indexed_paths",
+  "document": "docs/closeout/final-documentation-checklist-signoff.md",
+  "prior_checklist": "docs/s8/project-documentation-checklist.md",
+  "prior_checklist_ticket": "AVL-46",
+  "purpose": "Final Present/Missing/Location pass for all required evidence paths; Daphne signs checklist complete.",
+  "scope": "proxy_practice_trail_plus_indexed_paths_through_s10_and_freeze",
   "sections": [
     {
       "section": "repo_project_records",
@@ -194,11 +196,53 @@
           "path": "docs/s10/s9-u1-continuity-bug-triage.md",
           "status": "Present",
           "location": "docs/s10/s9-u1-continuity-bug-triage.md"
+        },
+        {
+          "id": "REPO-27",
+          "label": "U2/U3 continuity report (AVL-61)",
+          "path": "docs/s10/u2-u3-continuity-report.md",
+          "status": "Present",
+          "location": "docs/s10/u2-u3-continuity-report.md"
+        },
+        {
+          "id": "REPO-28",
+          "label": "U2/U3 continuity status gate",
+          "path": "scripts/check_u2_u3_continuity_status.py",
+          "status": "Present",
+          "location": "scripts/check_u2_u3_continuity_status.py"
+        },
+        {
+          "id": "REPO-29",
+          "label": "U2/U3 continuity report JSON",
+          "path": "corpus/u2_continuity/u2_u3_continuity_report_latest.json",
+          "status": "Present",
+          "location": "corpus/u2_continuity/u2_u3_continuity_report_latest.json"
+        },
+        {
+          "id": "REPO-30",
+          "label": "Close-out freeze bug triage (AVL-62)",
+          "path": "docs/closeout/remaining-open-bugs-triage.md",
+          "status": "Present",
+          "location": "docs/closeout/remaining-open-bugs-triage.md"
+        },
+        {
+          "id": "REPO-31",
+          "label": "Freeze readiness gate",
+          "path": "scripts/check_freeze_ready.py",
+          "status": "Present",
+          "location": "scripts/check_freeze_ready.py"
+        },
+        {
+          "id": "REPO-32",
+          "label": "Freeze bug disposition JSON",
+          "path": "corpus/closeout/freeze_bug_disposition_latest.json",
+          "status": "Present",
+          "location": "corpus/closeout/freeze_bug_disposition_latest.json"
         }
       ],
       "counts": {
-        "total": 26,
-        "present": 26,
+        "total": 32,
+        "present": 32,
         "missing": 0
       }
     },
@@ -684,11 +728,19 @@
     }
   ],
   "summary": {
-    "items_total": 85,
-    "present": 85,
+    "items_total": 91,
+    "present": 91,
     "missing": 0,
     "all_required_present": true,
     "run_date_iso": "2026-07-24",
-    "card_date": "2025-02-11"
+    "card_date": "2025-05-06"
+  },
+  "sign_off": {
+    "role": "Compliance / records",
+    "name": "Daphne Messier",
+    "decision": "Complete",
+    "checklist_complete": true,
+    "date": "2025-05-06",
+    "statement": "Checklist complete — 91/91 Present; 0 Missing."
   }
 }

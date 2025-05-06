@@ -363,6 +363,30 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/closeout/freeze-bugs.json"],
     },
+    {
+        "id": "FRZ-07",
+        "category": "closeout_freeze",
+        "label": "Final documentation checklist sign-off (AVL-63)",
+        "path": "docs/closeout/final-documentation-checklist-signoff.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/final_docs_checklist_signoff_latest.json"],
+    },
+    {
+        "id": "FRZ-08",
+        "category": "closeout_freeze",
+        "label": "Final docs checklist sign-off gate",
+        "path": "scripts/check_final_docs_checklist_signoff.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/final-documentation-checklist-signoff.md"],
+    },
+    {
+        "id": "FRZ-09",
+        "category": "closeout_freeze",
+        "label": "Final docs checklist sign-off JSON",
+        "path": "corpus/closeout/final_docs_checklist_signoff_latest.json",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/final-documentation-checklist-signoff.md"],
+    },
 ]
 
 
