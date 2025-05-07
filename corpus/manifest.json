@@ -135,5 +135,8 @@
   "selected_freeze_bug_disposition": "corpus/closeout/freeze_bug_disposition_2025-05-05.json",
   "selected_freeze_bug_disposition_id": "freeze_bug_disposition_2025-05-05",
   "selected_final_docs_checklist_signoff": "corpus/closeout/final_docs_checklist_signoff_2025-05-06.json",
-  "selected_final_docs_checklist_signoff_id": "final_docs_checklist_signoff_2025-05-06"
+  "selected_final_docs_checklist_signoff_id": "final_docs_checklist_signoff_2025-05-06",
+  "selected_fy_pipeline_release": "corpus/closeout/fy_pipeline_release_2025-05-07.json",
+  "selected_fy_pipeline_release_id": "fy_pipeline_release_2025-05-07",
+  "fy_pipeline_release_tag": "fy2024-2025-pipeline-v1.0"
 }

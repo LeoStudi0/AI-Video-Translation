@@ -117,3 +117,4 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 
 - [AVL-62 remaining open bugs before freeze](docs/closeout/remaining-open-bugs-triage.md) — 2025-05-05 (Emilie)
 - [AVL-63 final documentation checklist sign-off](docs/closeout/final-documentation-checklist-signoff.md) — 2025-05-06 (Daphne)
+- [AVL-64 FY pipeline Gitea tag release](docs/closeout/fy-pipeline-gitea-release.md) — 2025-05-07 (Emil)

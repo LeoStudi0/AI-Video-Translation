@@ -387,6 +387,22 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/closeout/final-documentation-checklist-signoff.md"],
     },
+    {
+        "id": "FRZ-10",
+        "category": "closeout_freeze",
+        "label": "FY pipeline Gitea release (AVL-64)",
+        "path": "docs/closeout/fy-pipeline-gitea-release.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/fy_pipeline_release_latest.json"],
+    },
+    {
+        "id": "FRZ-11",
+        "category": "closeout_freeze",
+        "label": "FY pipeline release tag gate",
+        "path": "scripts/check_fy_pipeline_release.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/fy-pipeline-gitea-release.md"],
+    },
 ]
 
 

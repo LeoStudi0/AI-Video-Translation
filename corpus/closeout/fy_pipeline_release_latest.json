@@ -1,0 +1,326 @@
+{
+  "ticket": "AVL-64",
+  "sprint": "Close-out",
+  "date_recorded": "2025-05-07",
+  "owner": "Emil Karachun",
+  "gitea_user": "emil-leo-studio",
+  "document": "docs/closeout/fy-pipeline-gitea-release.md",
+  "purpose": "Tag/release pipeline scripts and configs used during the FY project span; record tag name in evidence index.",
+  "gitea": {
+    "repo_url": "https://gitea.personalsoftware.space/leo-studio/ai-video",
+    "clone_https": "https://gitea.personalsoftware.space/leo-studio/ai-video.git",
+    "tag_name": "fy2024-2025-pipeline-v1.0",
+    "tag_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/releases/tag/fy2024-2025-pipeline-v1.0",
+    "tag_commit_url": "https://gitea.personalsoftware.space/leo-studio/ai-video/src/tag/fy2024-2025-pipeline-v1.0",
+    "annotated": true
+  },
+  "release": {
+    "tag": "fy2024-2025-pipeline-v1.0",
+    "tag_sha": "4eb6f517c16c2b2be20e2c5a957af11608837f8b",
+    "tag_short_sha": "4eb6f51",
+    "head_at_tag_create": "4eb6f517c16c2b2be20e2c5a957af11608837f8b",
+    "head_short_sha": "4eb6f51",
+    "head_subject": "AVL-63 Final documentation checklist sign-off.",
+    "tag_create_meta": {
+      "created": true,
+      "already_existed": false,
+      "tag": "fy2024-2025-pipeline-v1.0",
+      "tag_sha": "4eb6f517c16c2b2be20e2c5a957af11608837f8b",
+      "matches_head": true
+    },
+    "project_span": "2024-07-01 .. 2025-06-30",
+    "scope": "pipeline_scripts_and_configs_proxy_practice"
+  },
+  "pipeline_scripts": [
+    {
+      "path": "scripts/adaptive_rate.py",
+      "present": true
+    },
+    {
+      "path": "scripts/apply_length_constrained_translation.py",
+      "present": true
+    },
+    {
+      "path": "scripts/archive_assembly_lineage_qc.py",
+      "present": true
+    },
+    {
+      "path": "scripts/asr_srt_tools.py",
+      "present": true
+    },
+    {
+      "path": "scripts/assemble_alternate_track.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_block_rate_log.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_corpus_v2_language.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_corpus_v3_speakers.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_corpus_v4_timing.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_en_script_srt.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_fr_srt_v1_v2.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_project_docs_checklist.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_speaker_table_270.py",
+      "present": true
+    },
+    {
+      "path": "scripts/build_speaker_voice_map.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_adaptive_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_asr_paths.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_assembly_package.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_assembly_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_corpus_paths.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_evidence_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_final_docs_checklist_signoff.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_freeze_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_fy_pipeline_release.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_separation_paths.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_timing_pack.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_tts_gate.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_u1_continuity_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_u1_continuity_status.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_u2_u3_continuity_ready.py",
+      "present": true
+    },
+    {
+      "path": "scripts/check_u2_u3_continuity_status.py",
+      "present": true
+    },
+    {
+      "path": "scripts/compare_u1_stereo_stems_vs_mono.py",
+      "present": true
+    },
+    {
+      "path": "scripts/confirm_required_artifacts.py",
+      "present": true
+    },
+    {
+      "path": "scripts/create_fy_pipeline_release_tag.py",
+      "present": true
+    },
+    {
+      "path": "scripts/env_loader.py",
+      "present": true
+    },
+    {
+      "path": "scripts/evidence_io.py",
+      "present": true
+    },
+    {
+      "path": "scripts/export_asr_review.py",
+      "present": true
+    },
+    {
+      "path": "scripts/generate_tts_clips.py",
+      "present": true
+    },
+    {
+      "path": "scripts/index_gitea_commits_artifacts.py",
+      "present": true
+    },
+    {
+      "path": "scripts/listening_grid_1_35.py",
+      "present": true
+    },
+    {
+      "path": "scripts/measure_timing_overflow.py",
+      "present": true
+    },
+    {
+      "path": "scripts/prepare_u1_continuity_masters.py",
+      "present": true
+    },
+    {
+      "path": "scripts/reconfirm_rate_cap_1_25.py",
+      "present": true
+    },
+    {
+      "path": "scripts/rerun_u1_best_prior_dlg_conditioned.py",
+      "present": true
+    },
+    {
+      "path": "scripts/resolve_voice.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_demucs_htdemucs.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_gpt4o_transcribe_diarize.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_s2_recon_ffmpeg.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_uvr_mdx.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_whisper_large_v3_comparison.py",
+      "present": true
+    },
+    {
+      "path": "scripts/run_whisper_local_primary.py",
+      "present": true
+    },
+    {
+      "path": "scripts/separation_orchestrate.py",
+      "present": true
+    },
+    {
+      "path": "scripts/system_qc_assembly.py",
+      "present": true
+    },
+    {
+      "path": "scripts/test_overflow_fallbacks.py",
+      "present": true
+    },
+    {
+      "path": "scripts/trial_duration_aware_tts_13_overflow.py",
+      "present": true
+    },
+    {
+      "path": "scripts/trial_u2_embeddings_dialect_prompts.py",
+      "present": true
+    }
+  ],
+  "pipeline_configs": [
+    {
+      "path": ".env.example",
+      "present": true
+    },
+    {
+      "path": "requirements-asr.txt",
+      "present": true
+    },
+    {
+      "path": "requirements-separation.txt",
+      "present": true
+    },
+    {
+      "path": "corpus/manifest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/TTS_RULE_LOCK.md",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/TIMING_COMPRESSION_RULE.md",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/speaker_voice_map_latest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/voice_lookup_latest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/rate_cap_lock_latest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/adaptive_rates_latest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/block_rate_log_264_latest.json",
+      "present": true
+    },
+    {
+      "path": "corpus/tts/accepted_overflow_13_latest.json",
+      "present": true
+    }
+  ],
+  "summary": {
+    "scripts_total": 55,
+    "scripts_present": 55,
+    "configs_total": 12,
+    "configs_present": 12,
+    "missing_paths": [],
+    "tag_recorded": true
+  },
+  "push_note": "After committing AVL-64 docs, push tag with: git push origin fy2024-2025-pipeline-v1.0",
+  "honesty": {
+    "proxy_not_leo_master": true,
+    "tag_points_at_avl63_exit_before_avl64_docs_commit": true,
+    "avl64_docs_may_land_in_later_commit": true
+  },
+  "acceptance": {
+    "role": "AI Developer",
+    "name": "Emil Karachun",
+    "decision": "Record FY pipeline tag fy2024-2025-pipeline-v1.0 in evidence index",
+    "date": "2025-05-07"
+  }
+}

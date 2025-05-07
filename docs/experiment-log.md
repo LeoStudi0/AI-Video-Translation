@@ -69,3 +69,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-04-14 | S10 | AVL-61 | Write U2 U3 continuity report vs S4 S6 baselines | Recorded: U2/U3 remain Partial; S4 corpus method + S6 13-overflow reaffirmed; no Closed. Owner: Marie-Philippe. |
 | 2025-05-05 | Close-out | AVL-62 | Triage and fix remaining open bugs before freeze | Complete: all Bugs Closed or formally Deferred; freeze gate; no Critical/Show-stopper without TD waiver. Owner: Emilie. |
 | 2025-05-06 | Close-out | AVL-63 | Final documentation checklist sign-off | Complete: Present/Missing/Location pass; Daphne signs checklist complete. Owner: Daphne. |
+| 2025-05-07 | Close-out | AVL-64 | Gitea tag release of pipeline scripts used in FY | Complete: tag fy2024-2025-pipeline-v1.0; recorded in evidence index. Owner: Emil. |
