@@ -1,0 +1,276 @@
+{
+  "sheet_id": "assumptions_register_final_2025-05-08",
+  "ticket": "AVL-65",
+  "sprint": "Close-out",
+  "date_recorded": "2025-05-08",
+  "owner": "Daphne Messier",
+  "gitea_user": "daphne-leo-studio",
+  "role": "compliance / records",
+  "document": "docs/closeout/assumptions-register-status-sheet-final.md",
+  "prior_sweep": "docs/s8/assumptions-register-sweep.md",
+  "prior_sweep_ticket": "AVL-47",
+  "final": true,
+  "stored_with_closeout_pack": true,
+  "status_vocabulary": [
+    "Validated",
+    "Revised",
+    "Removed",
+    "Still working"
+  ],
+  "rule": "Placeholders remain labeled; unvalidated values are not final; no status flips vs AVL-47 without new locked evidence",
+  "summary": {
+    "Validated": 9,
+    "Revised": 4,
+    "Removed": 0,
+    "Still working": 5,
+    "total": 18
+  },
+  "delta_vs_avl47": {
+    "status_flips": 0,
+    "counts_unchanged_vs_enumerated_rows": true,
+    "s8_header_count_correction": "S8 header said 8/5; enumerated rows were 9/4; final uses 9/4/0/5",
+    "evidence_refreshed": [
+      "A-01",
+      "A-04",
+      "A-05",
+      "A-07",
+      "A-09",
+      "A-10",
+      "A-12",
+      "A-13",
+      "A-15",
+      "A-18"
+    ]
+  },
+  "items": [
+    {
+      "id": "A-01",
+      "status": "Revised",
+      "summary": "Stem/OTS usable-bed hypothesis falsified; alternate-track delivery locked; U1 Open preserved",
+      "placeholder": false,
+      "cite_as_final": false,
+      "evidence": [
+        "AVL-5",
+        "AVL-6",
+        "AVL-9",
+        "AVL-10",
+        "AVL-12",
+        "AVL-13",
+        "AVL-55"
+      ]
+    },
+    {
+      "id": "A-02",
+      "status": "Still working",
+      "summary": "Residual ~-18 dB / music ~3 dB listening aids not locked as formal thresholds",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": [
+        "AVL-10"
+      ]
+    },
+    {
+      "id": "A-03",
+      "status": "Validated",
+      "summary": "Whisper large-v3 comparison baseline executed (mixed quality outcome)",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Validated that comparison exists; not that large-v3 is always better",
+      "evidence": [
+        "AVL-16"
+      ]
+    },
+    {
+      "id": "A-04",
+      "status": "Still working",
+      "summary": "ASR correction-rate % figures remain working placeholders; S10 aids do not finalize Leo %",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": [
+        "docs/s3/quebecois-asr-error-taxonomy.md",
+        "AVL-57"
+      ]
+    },
+    {
+      "id": "A-05",
+      "status": "Still working",
+      "summary": "Leo-scale speaker correction counts unvalidated; proxy v3 process exists; HITL retained",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": [
+        "AVL-22",
+        "AVL-57",
+        "AVL-61"
+      ]
+    },
+    {
+      "id": "A-06",
+      "status": "Validated",
+      "summary": "Timing/boundary correction before TTS windows required and done (v4)",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-23",
+        "AVL-26"
+      ]
+    },
+    {
+      "id": "A-07",
+      "status": "Revised",
+      "summary": "Do not cite 89/264; use proxy 2/8 initial and 251/13 post-adaptive log",
+      "placeholder": false,
+      "cite_as_final": false,
+      "superseded_by": "251 within / 13 accepted overflow (AVL-37); proxy initial overflow 2/8 (AVL-32)",
+      "evidence": [
+        "AVL-32",
+        "AVL-37",
+        "AVL-61"
+      ]
+    },
+    {
+      "id": "A-08",
+      "status": "Still working",
+      "summary": "150 ms / 5% timing tolerance not locked; QC uses other warn thresholds",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": [
+        "AVL-41"
+      ]
+    },
+    {
+      "id": "A-09",
+      "status": "Validated",
+      "summary": "Degrade above 1.25x; max automatic rate 1.25x locked and reconfirmed",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-35",
+        "AVL-60"
+      ]
+    },
+    {
+      "id": "A-10",
+      "status": "Validated",
+      "summary": "Unresolved overflow characteristics documented; S10 continuity reaffirmed",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-36",
+        "AVL-37",
+        "AVL-41",
+        "AVL-59",
+        "AVL-61"
+      ]
+    },
+    {
+      "id": "A-11",
+      "status": "Revised",
+      "summary": "Cite I01-I09 (9 iterations), not ~12",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Revised count = 9 structured iterations",
+      "evidence": [
+        "AVL-11"
+      ]
+    },
+    {
+      "id": "A-12",
+      "status": "Validated",
+      "summary": "Python/FFmpeg orchestration scripts present across pipeline; FY tag recorded",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "scripts/",
+        "AVL-64"
+      ]
+    },
+    {
+      "id": "A-13",
+      "status": "Validated",
+      "summary": "Four corpus iteration purposes v1-v4 locked in pack; S10 method reaffirmed",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-21",
+        "AVL-22",
+        "AVL-23",
+        "AVL-26",
+        "AVL-61"
+      ]
+    },
+    {
+      "id": "A-14",
+      "status": "Revised",
+      "summary": "Safety margin is 2% of window, not fixed 100 ms",
+      "placeholder": false,
+      "cite_as_final": true,
+      "cite_note": "Cite adaptive_rate_v1 formula",
+      "evidence": [
+        "AVL-34"
+      ]
+    },
+    {
+      "id": "A-15",
+      "status": "Validated",
+      "summary": "Overflow fallback path tested; length-constrained + duration-aware continuity",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-36",
+        "AVL-58",
+        "AVL-59"
+      ]
+    },
+    {
+      "id": "A-16",
+      "status": "Validated",
+      "summary": "Voice map MELINA/FEMALE/MALE/SOURCE profiles locked",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-30"
+      ]
+    },
+    {
+      "id": "A-17",
+      "status": "Still working",
+      "summary": "Personnel/costing % placeholders until timesheet reconstruction",
+      "placeholder": true,
+      "cite_as_final": false,
+      "evidence": [
+        "Sprint Plan / Costing placeholders"
+      ]
+    },
+    {
+      "id": "A-18",
+      "status": "Validated",
+      "summary": ">25% required compression makes rate adaptation unreliable; S10 stress reaffirmed",
+      "placeholder": false,
+      "cite_as_final": true,
+      "evidence": [
+        "AVL-38",
+        "AVL-59"
+      ]
+    }
+  ],
+  "forbidden_citations": [
+    "A-07 as 89/264",
+    "A-11 as ~12 iterations",
+    "A-14 as fixed 100 ms safety",
+    "A-01 as successful French-bed replace",
+    "any Still working row as freeze-ready fact"
+  ],
+  "closeout_pack_links": [
+    "docs/closeout/remaining-open-bugs-triage.md",
+    "docs/closeout/final-documentation-checklist-signoff.md",
+    "docs/closeout/fy-pipeline-gitea-release.md",
+    "docs/closeout/assumptions-register-status-sheet-final.md"
+  ],
+  "acceptance": {
+    "role": "Compliance / records",
+    "name": "Daphne Messier",
+    "decision": "Final",
+    "date": "2025-05-08",
+    "statement": "A-01..A-18 status sheet complete; stored with close-out pack"
+  }
+}

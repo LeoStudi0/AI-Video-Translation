@@ -403,6 +403,22 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/closeout/fy-pipeline-gitea-release.md"],
     },
+    {
+        "id": "FRZ-12",
+        "category": "closeout_freeze",
+        "label": "Assumptions Register A-xx final (AVL-65)",
+        "path": "docs/closeout/assumptions-register-status-sheet-final.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/assumptions_register_final_latest.json"],
+    },
+    {
+        "id": "FRZ-13",
+        "category": "closeout_freeze",
+        "label": "Assumptions Register final gate",
+        "path": "scripts/check_assumptions_register_final.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/assumptions-register-status-sheet-final.md"],
+    },
 ]
 
 

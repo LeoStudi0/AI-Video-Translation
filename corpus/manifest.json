@@ -138,5 +138,7 @@
   "selected_final_docs_checklist_signoff_id": "final_docs_checklist_signoff_2025-05-06",
   "selected_fy_pipeline_release": "corpus/closeout/fy_pipeline_release_2025-05-07.json",
   "selected_fy_pipeline_release_id": "fy_pipeline_release_2025-05-07",
-  "fy_pipeline_release_tag": "fy2024-2025-pipeline-v1.0"
+  "fy_pipeline_release_tag": "fy2024-2025-pipeline-v1.0",
+  "selected_assumptions_register_final": "corpus\\closeout\\assumptions_register_final_2025-05-08.json",
+  "selected_assumptions_register_final_id": "assumptions_register_final_2025-05-08"
 }

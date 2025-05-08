@@ -70,3 +70,4 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2025-05-05 | Close-out | AVL-62 | Triage and fix remaining open bugs before freeze | Complete: all Bugs Closed or formally Deferred; freeze gate; no Critical/Show-stopper without TD waiver. Owner: Emilie. |
 | 2025-05-06 | Close-out | AVL-63 | Final documentation checklist sign-off | Complete: Present/Missing/Location pass; Daphne signs checklist complete. Owner: Daphne. |
 | 2025-05-07 | Close-out | AVL-64 | Gitea tag release of pipeline scripts used in FY | Complete: tag fy2024-2025-pipeline-v1.0; recorded in evidence index. Owner: Emil. |
+| 2025-05-08 | Close-out | AVL-65 | Assumptions validation status sheet A-xx final | Final: A-01..A-18 Validated/Revised/Removed/Still working; stored with close-out pack. Owner: Daphne. |
