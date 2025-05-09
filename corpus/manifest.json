@@ -140,5 +140,7 @@
   "selected_fy_pipeline_release_id": "fy_pipeline_release_2025-05-07",
   "fy_pipeline_release_tag": "fy2024-2025-pipeline-v1.0",
   "selected_assumptions_register_final": "corpus\\closeout\\assumptions_register_final_2025-05-08.json",
-  "selected_assumptions_register_final_id": "assumptions_register_final_2025-05-08"
+  "selected_assumptions_register_final_id": "assumptions_register_final_2025-05-08",
+  "selected_uncertainty_board_final": "corpus\\closeout\\uncertainty_board_final_2025-05-09.json",
+  "selected_uncertainty_board_final_id": "uncertainty_board_final_2025-05-09"
 }

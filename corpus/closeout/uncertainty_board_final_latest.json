@@ -1,0 +1,50 @@
+{
+  "ticket": "AVL-66",
+  "sprint": "Close-out",
+  "date_recorded": "2025-05-09",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "role": "Technical Direction",
+  "document": "docs/closeout/uncertainty-board-final-freeze.md",
+  "prior_board": "docs/s7/uncertainty-board-period-status.md",
+  "prior_board_ticket": "AVL-43",
+  "frozen": true,
+  "end_of_span": true,
+  "board": {
+    "U1": "Open",
+    "U2": "Partially resolved",
+    "U3": "Partially resolved"
+  },
+  "u1_updated_with_s9_evidence": true,
+  "u1_partial_granted": false,
+  "any_uncertainty_closed": false,
+  "avl12_rewrite_forbidden": true,
+  "delivery": {
+    "U1": "english_alternate_track_over_original_french_mix",
+    "U2": "HITL_corpus_pack_plus_linguistic_gates",
+    "U3": "adaptive_1_0_to_1_25_with_overflow_path"
+  },
+  "continuity_report_links": {
+    "U1": "docs/s9/u1-continuity-status-update.md",
+    "U1_snapshot": "corpus/u1_continuity/u1_status_update_2025-03-14.json",
+    "U2_U3": "docs/s10/u2-u3-continuity-report.md",
+    "U2_U3_snapshot": "corpus/u2_continuity/u2_u3_continuity_report_2025-04-14.json",
+    "U2_U3_notes": "docs/s10/u2-u3-continuity-notes.md"
+  },
+  "hypothesis_outcomes": {
+    "H-U1-S9-01": "not_supported",
+    "H-U1-S9-02": "not_supported",
+    "H-U1-S9-03": "retain_Open",
+    "H-U2-S10-01": "supported_as_aid",
+    "H-U3-S10-01": "supported_on_proxy",
+    "H-U3-S10-02": "partial_vs_s6_typology",
+    "H-U3-S10-03": "retain_1_25_cap"
+  },
+  "character_generation": "out_of_scope",
+  "acceptance": {
+    "role": "Technical Direction",
+    "name": "Olivier Gingras-Audet",
+    "decision": "Freeze end-of-span: U1 Open; U2 Partial; U3 Partial + continuity links",
+    "date": "2025-05-09"
+  }
+}

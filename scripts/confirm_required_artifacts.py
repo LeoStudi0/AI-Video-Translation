@@ -419,6 +419,22 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/closeout/assumptions-register-status-sheet-final.md"],
     },
+    {
+        "id": "FRZ-14",
+        "category": "closeout_freeze",
+        "label": "Final uncertainty board freeze (AVL-66)",
+        "path": "docs/closeout/uncertainty-board-final-freeze.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/uncertainty_board_final_latest.json"],
+    },
+    {
+        "id": "FRZ-15",
+        "category": "closeout_freeze",
+        "label": "Final uncertainty board gate",
+        "path": "scripts/check_uncertainty_board_final.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/uncertainty-board-final-freeze.md"],
+    },
 ]
 
 
