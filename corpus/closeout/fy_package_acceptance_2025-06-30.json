@@ -1,0 +1,101 @@
+{
+  "package_id": "fy_package_acceptance_2025-06-30",
+  "ticket": "AVL-67",
+  "sprint": "Close-out",
+  "date_recorded": "2025-06-30",
+  "owner": "Olivier Gingras-Audet",
+  "gitea_user": "olivier-leo-studio",
+  "role": "Technical Direction",
+  "decision": "Accepted",
+  "gate_id": "G6",
+  "gate_name": "G6 Final — Close-out / Sprint Close",
+  "sprint_close": true,
+  "span_start": "2024-07-01",
+  "span_end": "2025-06-30",
+  "document": "docs/closeout/fy-package-acceptance-g6.md",
+  "prior_track_a": "docs/s8/track-a-package-acceptance.md",
+  "prior_track_a_package_id": "track_a_evidence_pack_s0_s7_2025-02-17",
+  "scope": "proxy_practice_plus_evidence_aligned_logs",
+  "pillars": {
+    "evidence_pack": {
+      "track_a_accepted": true,
+      "track_a_ticket": "AVL-50",
+      "continuity_tickets": [
+        "AVL-55",
+        "AVL-61"
+      ],
+      "closeout_tickets": [
+        "AVL-62",
+        "AVL-63",
+        "AVL-64",
+        "AVL-65",
+        "AVL-66"
+      ],
+      "pointers": {
+        "track_a": "docs/s8/track-a-package-acceptance.md",
+        "u1_continuity": "docs/s9/u1-continuity-status-update.md",
+        "u2_u3_continuity": "docs/s10/u2-u3-continuity-report.md"
+      }
+    },
+    "assembly": {
+      "package_id": "assembly_lineage_qc_package_2025-01-20",
+      "delivery": "english_alternate_track_over_original_french_mix",
+      "leo_17_17_claimed": false,
+      "tickets": [
+        "AVL-40",
+        "AVL-41",
+        "AVL-44"
+      ],
+      "pointer": "docs/s7/assembly-lineage-qc-archive.md"
+    },
+    "uncertainty_board": {
+      "freeze_ticket": "AVL-66",
+      "pointer": "docs/closeout/uncertainty-board-final-freeze.md",
+      "statuses": {
+        "U1": "Open",
+        "U2": "Partially resolved",
+        "U3": "Partially resolved"
+      }
+    },
+    "checklist": {
+      "ticket": "AVL-63",
+      "signed_by": "Daphne Messier",
+      "decision": "Complete",
+      "present": 91,
+      "missing": 0,
+      "pointer": "docs/closeout/final-documentation-checklist-signoff.md"
+    }
+  },
+  "supporting_closeout": {
+    "freeze_bugs": "AVL-62",
+    "fy_pipeline_tag": "fy2024-2025-pipeline-v1.0",
+    "assumptions_final": "AVL-65"
+  },
+  "preconditions_verified": {
+    "check_evidence_ready": "pass",
+    "check_freeze_ready": "pass",
+    "check_final_docs_checklist_signoff": "pass",
+    "check_assumptions_register_final": "pass",
+    "check_uncertainty_board_final": "pass"
+  },
+  "forbidden_claims": [
+    "labour_savings",
+    "u1_closed",
+    "u2_closed",
+    "u3_closed",
+    "clean_french_bed_replace",
+    "leo_master_zero_overflow",
+    "full_270x10_automation",
+    "rewrite_avl12",
+    "rewrite_track_a"
+  ],
+  "signature": {
+    "role": "Technical Direction",
+    "name": "Olivier Gingras-Audet",
+    "decision": "Accepted",
+    "gate": "G6",
+    "sprint_close": true,
+    "date": "2025-06-30",
+    "statement": "Accept FY package for span ending 30 Jun 2025; signed Sprint Close / GATE G6"
+  }
+}

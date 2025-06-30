@@ -87,6 +87,7 @@ TICKET_META: dict[str, dict] = {
     "AVL-64": {"sprint": "Close-out", "ts": [], "artifacts": ["docs/closeout/fy-pipeline-gitea-release.md", "corpus/closeout/fy_pipeline_release_2025-05-07.json", "scripts/create_fy_pipeline_release_tag.py"]},
     "AVL-65": {"sprint": "Close-out", "ts": [], "artifacts": ["docs/closeout/assumptions-register-status-sheet-final.md", "corpus/closeout/assumptions_register_final_2025-05-08.json", "scripts/check_assumptions_register_final.py"]},
     "AVL-66": {"sprint": "Close-out", "ts": [], "artifacts": ["docs/closeout/uncertainty-board-final-freeze.md", "corpus/closeout/uncertainty_board_final_2025-05-09.json", "scripts/check_uncertainty_board_final.py"]},
+    "AVL-67": {"sprint": "Close-out", "ts": [], "artifacts": ["docs/closeout/fy-package-acceptance-g6.md", "corpus/closeout/fy_package_acceptance_2025-06-30.json", "scripts/check_fy_package_g6_acceptance.py"]},
 }
 
 KEY_SCRIPTS = [
@@ -123,6 +124,7 @@ KEY_SCRIPTS = [
     "scripts/check_fy_pipeline_release.py",
     "scripts/check_assumptions_register_final.py",
     "scripts/check_uncertainty_board_final.py",
+    "scripts/check_fy_package_g6_acceptance.py",
     "scripts/prepare_u1_continuity_masters.py",
     "scripts/compare_u1_stereo_stems_vs_mono.py",
     "scripts/rerun_u1_best_prior_dlg_conditioned.py",

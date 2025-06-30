@@ -142,5 +142,9 @@
   "selected_assumptions_register_final": "corpus\\closeout\\assumptions_register_final_2025-05-08.json",
   "selected_assumptions_register_final_id": "assumptions_register_final_2025-05-08",
   "selected_uncertainty_board_final": "corpus\\closeout\\uncertainty_board_final_2025-05-09.json",
-  "selected_uncertainty_board_final_id": "uncertainty_board_final_2025-05-09"
+  "selected_uncertainty_board_final_id": "uncertainty_board_final_2025-05-09",
+  "selected_fy_package_acceptance": "corpus\\closeout\\fy_package_acceptance_2025-06-30.json",
+  "selected_fy_package_acceptance_id": "fy_package_acceptance_2025-06-30",
+  "gate_g6_accepted": true,
+  "gate_g6_date": "2025-06-30"
 }

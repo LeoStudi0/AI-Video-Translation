@@ -113,10 +113,11 @@ assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
 - [AVL-60 rate cap 1.0×–1.25× reconfirm + U2/U3 notes](docs/s10/rate-cap-1-25-reconfirm.md) — 2025-04-11 (Olivier)
 - [AVL-61 U2/U3 continuity report vs S4/S6](docs/s10/u2-u3-continuity-report.md) — 2025-04-14 (Marie-Philippe)
 
-## Close-out (in progress — local)
+## Close-out (complete — local)
 
 - [AVL-62 remaining open bugs before freeze](docs/closeout/remaining-open-bugs-triage.md) — 2025-05-05 (Emilie)
 - [AVL-63 final documentation checklist sign-off](docs/closeout/final-documentation-checklist-signoff.md) — 2025-05-06 (Daphne)
 - [AVL-64 FY pipeline Gitea tag release](docs/closeout/fy-pipeline-gitea-release.md) — 2025-05-07 (Emil)
 - [AVL-65 Assumptions Register A-xx final](docs/closeout/assumptions-register-status-sheet-final.md) — 2025-05-08 (Daphne)
 - [AVL-66 final uncertainty board freeze](docs/closeout/uncertainty-board-final-freeze.md) — 2025-05-09 (Olivier)
+- [AVL-67 FY package acceptance GATE G6](docs/closeout/fy-package-acceptance-g6.md) — 2025-06-30 (Olivier)

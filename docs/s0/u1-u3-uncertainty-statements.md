@@ -64,6 +64,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 
 **S8 Evidence Gate (AVL-50, 2025-02-17):** Technical Direction (Olivier) **accepted** Track A core experiment evidence pack `track_a_evidence_pack_s0_s7_2025-02-17` for S0–S7 outcomes (separation decision, corpus, timing, assembly). Working statuses **unchanged**: U1 Open / U2 Partial / U3 Partial. See `docs/s8/track-a-package-acceptance.md`.
 
+**GATE G6 / Sprint Close (AVL-67, 2025-06-30):** Technical Direction (Olivier) **accepted** the full FY package `fy_package_acceptance_2025-06-30` for span ending 30 Jun 2025 (evidence pack, assembly, uncertainty board freeze, final checklist). Working statuses **unchanged**: U1 Open / U2 Partial / U3 Partial. See `docs/closeout/fy-package-acceptance-g6.md`.
+
 ---
 
 ## Prioritization
@@ -73,6 +75,8 @@ Write and agree the three technological uncertainties. Confirm character generat
 **Continuity (after S7 board):** S9 → U1 hypotheses; S10 → U2/U3 hypotheses (board AVL-43).
 
 **Track A acceptance (AVL-50):** S0–S7 evidence pack accepted; S9/S10 must not rewrite accepted Track A negative/partial findings.
+
+**FY GATE G6 (AVL-67):** Sprint Close signed; does not close U1/U2/U3 or rewrite AVL-12 / Track A.
 
 ## Technical Direction acceptance
 

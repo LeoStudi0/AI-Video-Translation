@@ -435,6 +435,22 @@ REQUIRED: list[dict] = [
         "media": False,
         "evidence_index_refs": ["docs/closeout/uncertainty-board-final-freeze.md"],
     },
+    {
+        "id": "FRZ-16",
+        "category": "closeout_freeze",
+        "label": "FY package GATE G6 acceptance (AVL-67)",
+        "path": "docs/closeout/fy-package-acceptance-g6.md",
+        "media": False,
+        "evidence_index_refs": ["corpus/closeout/fy_package_acceptance_latest.json"],
+    },
+    {
+        "id": "FRZ-17",
+        "category": "closeout_freeze",
+        "label": "GATE G6 acceptance gate",
+        "path": "scripts/check_fy_package_g6_acceptance.py",
+        "media": False,
+        "evidence_index_refs": ["docs/closeout/fy-package-acceptance-g6.md"],
+    },
 ]
 
 
