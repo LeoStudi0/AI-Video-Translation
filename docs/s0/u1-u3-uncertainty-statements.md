@@ -2,10 +2,10 @@
 
 **YouTrack:** AVL-3  
 **Sprint:** S0 - OTS Baseline (1–12 Jul 2024)  
-**Date recorded:** 2024-07-08  
-**Owner:** Emil Karachun (draft)  
-**Technical Direction:** Olivier Gingras-Audet (acceptance)  
-**Status:** Draft complete — pending Technical Direction acceptance in YouTrack
+**Date recorded:** 2024-07-08 (timesheet spent day; see `docs/closeout/AI-Video-Report.csv`)  
+**Owner:** Olivier Gingras-Audet (timesheet)  
+**Draft commit author:** Emil Karachun (git subject AVL-3, author date 2024-07-07)  
+**Status:** Complete — statements recorded; U1 Open / U2–U3 Partial / character gen out of scope
 
 ## Purpose
 

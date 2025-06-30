@@ -1,123 +1,69 @@
-# AI-Driven Video Translation & Dubbing Pipeline (AVL)
+# AI-Driven Video Translation & Dubbing (AVL)
 
-Leo Studio experimental pipeline: French → English alternate-track dubbing (proxy practice media until Leo master is available).
+Leo Studio experimental pipeline for **French → English** documentary-style localization: transcription/diarization support, human-in-the-loop corpus correction, per-block TTS with adaptive timing, and **English alternate-track** assembly over the original French mix.
 
-- **YouTrack:** AVL  
-- **S0 window:** 1–12 Jul 2024  
-- **Primary development:** Emil Karachun  
-- **Calendar:** [docs/sprint-calendar.md](docs/sprint-calendar.md)
+**Period:** 1 July 2024 – 30 June 2025  
+**Repository:** [leo-studio/ai-video](https://gitea.personalsoftware.space/leo-studio/ai-video)  
+**Tracker:** YouTrack project **AVL**
 
-## Repo layout
+## What this project is
 
-```text
-docs/s0/        Sprint 0 evidence notes
-docs/s1/        Sprint 1 separation notes
-docs/s2/        Sprint 2 reconstruction notes
-assets/source/  Proxy media (gitignored)
-assets/s0/ots/  OTS overlay samples (gitignored)
-assets/s1/clips/ Separation clip set (gitignored)
-assets/s2/recon/ Centre-channel / EQ / gate outputs (gitignored)
+A custom multi-stage pipeline built because off-the-shelf overlay/dubbing tools failed on mixed mono French documentary audio (Québécois speech, multi-speaker needs, timing fit). Work was practiced and evidenced primarily on **proxy media**, with Leo-scale (~270-block / ~17 min) structures kept as **scaffolds** where the master was not fully automated in FY.
+
+## FY outcomes (honest)
+
+| Area | Status |
+|------|--------|
+| Source separation (U1) | **Open** — no acceptable auto dialogue removal without bed damage |
+| ASR / diarization / corpus (U2) | **Partially resolved** — method + HITL corpus path; not full automation |
+| TTS timing fit (U3) | **Partially resolved** — adaptive 1.0×–1.25× method; overflow flagged (no silent truncation) |
+| Delivery path | English **alternate track** over retained French mix |
+| Character generation | **Out of scope** for this FY |
+
+### Providers actually executed vs planned
+
+| Tier | Technology | FY fact |
+|------|------------|---------|
+| **Actually executed** | `faster-whisper` (local) | Primary ASR/diarize on proxy |
+| **Actually executed** | `edge-tts` | TTS clips + lineage (OpenAI voice tags recorded as planned IDs) |
+| **Planned / blocked** | `gpt-4o-transcribe-diarize` | Not run (no paid key) — do not cite ~254 segments as Confirmed |
+| **Planned / blocked** | OpenAI `tts-1-hd` (nova/sage/echo) | Not run — do not cite 264 `tts-1-hd` clips as Confirmed |
+
+Authority for this split: FY Test Report and evidence under `docs/` + `corpus/`.
+
+## Quick start
+
+```bash
+# From the ai-video repo root
+python scripts/run_project_tour.py
 ```
 
-## Sprint 0 (complete — local)
+Demo assembly (proxy):  
+`assets/s7/assembly/alternate_track_2025-01-14/proxy_en_alternate_over_fr_2025-01-14.mp4`
 
-- [AVL-1 source characterization](docs/s0/source-audio-characterization.md) — 2024-07-01
-- [AVL-2 OTS overlay dual-language failure](docs/s0/ots-overlay-dual-language-failure.md) — 2024-07-05
-- [AVL-3 U1–U3 uncertainty statements](docs/s0/u1-u3-uncertainty-statements.md) — 2024-07-08 (pending Olivier acceptance)
+## Repository layout
 
-## Sprint 1 (complete — local)
+```text
+docs/           Experiment notes, gates, close-out pack
+corpus/         Versioned ASR/SRT/TTS/assembly machine evidence
+scripts/        Pipeline, gates, and report builders
+assets/         Media (often gitignored) — clips, separation, TTS, assembly
+```
 
-- [AVL-4 separation clip set](docs/s1/separation-clip-set.md) — 2024-07-29
-- [AVL-5 Demucs htdemucs vocal attenuation](docs/s1/demucs-htdemucs-vocal-attenuation.md) — 2024-07-30
-- [AVL-6 UVR/MDX-Net vocal isolation](docs/s1/uvr-mdx-vocal-isolation.md) — 2024-07-31
-- [AVL-7 separation orchestration + A/B exports](docs/s1/separation-orchestration-ab.md) — 2024-08-01
-- [AVL-8 separation failure-mode library](docs/s1/separation-failure-mode-library.md) — 2024-08-05
+## Key documents
 
-## Sprint 2 (in progress — local)
+| Document | Role |
+|----------|------|
+| [docs/closeout/fy-package-acceptance-g6.md](docs/closeout/fy-package-acceptance-g6.md) | GATE G6 / FY package acceptance |
+| [docs/closeout/AVL_FY_Test_Report_v1.0.docx](docs/closeout/AVL_FY_Test_Report_v1.0.docx) | Formal test report (proxy honesty) |
+| [docs/closeout/AI-Video-Report.csv](docs/closeout/AI-Video-Report.csv) | YouTrack spent-time timesheet |
+| [docs/closeout/provider-model-claim-reconciliation.md](docs/closeout/provider-model-claim-reconciliation.md) | Executed vs Planned vs Confirmed rules |
+| [docs/sprint-calendar.md](docs/sprint-calendar.md) | Sprint windows + card dates |
+| [docs/experiment-log.md](docs/experiment-log.md) | Ticket-level experiment log |
+| [docs/s2/u1-decision-alternate-track.md](docs/s2/u1-decision-alternate-track.md) | U1 alternate-track decision |
 
-- [AVL-9 centre-channel EQ gate recombine](docs/s2/centre-channel-eq-gate-recombine.md) — 2024-08-26
-- [AVL-10 bed damage vs residual French](docs/s2/bed-damage-vs-residual-french.md) — 2024-08-28 (Emmanuel)
-- [AVL-11 separation iteration log](docs/s2/separation-iteration-log.md) — 2024-09-01 (Daphne)
-- [AVL-12 U1 decision alternate-track](docs/s2/u1-decision-alternate-track.md) — 2024-09-03 (Olivier)
-- [AVL-13 Separation pack evidence gate](docs/s2/separation-pack-evidence-gate.md) — 2024-09-05 (Daphne)
+Package planning docs (parent folder): Project Plan, Sprint Plan, Test Plan, BRD Draft — must follow the same Executed / Planned / Confirmed split as the Test Report.
 
-## Sprint 3 (complete — local)
+## Team (FY)
 
-- [AVL-14 S1-S2 separation bug triage](docs/s3/s1-s2-separation-bug-triage.md) — 2024-09-23 (Emil)
-- [AVL-15 primary ASR/diarize (free local substitute)](docs/s3/gpt4o-transcribe-diarize-primary-pass.md) — 2024-09-24 (Emil)
-- [AVL-16 Whisper large-v3 clip comparison](docs/s3/whisper-large-v3-comparison.md) — 2024-09-26 (Emil)
-- [AVL-17 Québécois ASR error taxonomy](docs/s3/quebecois-asr-error-taxonomy.md) — 2024-09-30 (Marie-Philippe)
-- [AVL-18 ASR/SRT parse drift review exports](docs/s3/asr-srt-parse-drift-exports.md) — 2024-10-02 (Emil)
-
-## Sprint 4 (complete — local)
-
-- [AVL-19 corpus iteration plan v1–v4](docs/s4/corpus-iteration-plan.md) — 2024-10-03 (Marie-Philippe)
-- [AVL-20 S3 ASR bug triage](docs/s4/s3-asr-bug-triage.md) — 2024-10-21 (Emil)
-- [AVL-21 transcript iteration 2 language](docs/s4/transcript-iteration-2-language.md) — 2024-10-22 (Marie-Philippe)
-- [AVL-22 transcript iteration 3 speakers](docs/s4/transcript-iteration-3-speakers.md) — 2024-10-23 (Marie-Philippe)
-- [AVL-23 transcript iteration 4 timing](docs/s4/transcript-iteration-4-timing.md) — 2024-10-24 (Emmanuel)
-- [AVL-24 French SRT v1 and v2](docs/s4/french-srt-v1-v2.md) — 2024-10-25 (Emil)
-- [AVL-25 speaker table 270 / 10 speakers](docs/s4/speaker-table-270.md) — 2024-10-28 (Marie-Philippe)
-- [AVL-26 Corpus pack evidence gate + TTS lock](docs/s4/corpus-pack-evidence-gate.md) — 2024-10-30 (Olivier)
-
-## Sprint 5 (complete — local)
-
-- [AVL-27 S4 corpus bug triage](docs/s5/s4-corpus-bug-triage.md) — 2024-11-18 (Emil)
-- [AVL-28 English script + EN SRT 269](docs/s5/english-script-srt-269.md) — 2024-11-19 (Marie-Philippe)
-- [AVL-29 Linguistic Reviewer EN sign-off](docs/s5/linguistic-reviewer-en-signoff.md) — 2024-11-20 (Marie-Philippe)
-- [AVL-30 speaker-to-voice mapping](docs/s5/speaker-voice-mapping.md) — 2024-11-21 (Emil)
-- [AVL-31 TTS clips + 264 lineage](docs/s5/tts-clips-lineage-264.md) — 2024-11-22 (Emil)
-- [AVL-32 initial timing overflow](docs/s5/timing-overflow-initial.md) — 2024-11-25 (Emil)
-
-## Sprint 6 (complete — local)
-
-- [AVL-33 S5 TTS bug triage](docs/s6/s5-tts-bug-triage.md) — 2024-12-09 (Emil)
-- [AVL-34 adaptive rate 1.0–1.25](docs/s6/adaptive-rate-algorithm.md) — 2024-12-10 (Emil)
-- [AVL-35 listening grid 1.35x / rate cap](docs/s6/listening-grid-1-35.md) — 2024-12-11 (Emil)
-- [AVL-36 overflow fallback tests](docs/s6/overflow-fallback-tests.md) — 2024-12-12 (Marie-Philippe)
-- [AVL-37 block rate log 13 overflow](docs/s6/block-rate-log-13-overflow.md) — 2024-12-13 (Emil)
-- [AVL-38 Timing pack evidence gate + U3](docs/s6/timing-pack-evidence-gate.md) — 2024-12-16 (Daphne)
-
-## Sprint 7 (complete — local)
-
-- [AVL-39 S6 timing bug triage](docs/s7/s6-timing-bug-triage.md) — 2025-01-13 (Emil)
-- [AVL-40 EN alternate track assembly](docs/s7/alternate-track-assembly.md) — 2025-01-14 (Emmanuel)
-- [AVL-41 system-only QC](docs/s7/system-qc-assembly.md) — 2025-01-15 (Emilie)
-- [AVL-42 Advancements 1–3 knowledge freeze](docs/s7/advancements-1-3-knowledge-freeze.md) — 2025-01-16 (Olivier)
-- [AVL-43 uncertainty board period status](docs/s7/uncertainty-board-period-status.md) — 2025-01-17 (Olivier)
-- [AVL-44 assembly lineage QC archive](docs/s7/assembly-lineage-qc-archive.md) — 2025-01-20 (Emmanuel)
-
-## Sprint 8 (complete — local)
-
-- [AVL-45 S7 assembly bug triage](docs/s8/s7-assembly-bug-triage.md) — 2025-02-10 (Emmanuel)
-- [AVL-46 project documentation checklist](docs/s8/project-documentation-checklist.md) — 2025-02-11 (Daphne)
-- [AVL-47 Assumptions Register sweep](docs/s8/assumptions-register-sweep.md) — 2025-02-12 (Marie-Philippe)
-- [AVL-48 Gitea commit / artifact index](docs/s8/gitea-commit-artifact-index.md) — 2025-02-13 (Daphne)
-- [AVL-49 required artifacts path confirmation](docs/s8/required-artifacts-path-confirmation.md) — 2025-02-14 (Emmanuel)
-- [AVL-50 Track A package acceptance](docs/s8/track-a-package-acceptance.md) — 2025-02-17 (Olivier)
-
-## Sprint 9 (complete — local)
-
-- [AVL-51 S8 evidence bug triage](docs/s9/s8-evidence-bug-triage.md) — 2025-03-10 (Daphne)
-- [AVL-52 U1 higher-quality test masters](docs/s9/u1-higher-quality-test-masters.md) — 2025-03-11 (Olivier)
-- [AVL-53 stereo/stems vs mono baseline](docs/s9/stereo-stems-vs-mono-baseline.md) — 2025-03-12 (Emil)
-- [AVL-54 best prior + dialogue-conditioned re-run](docs/s9/best-prior-dialogue-conditioned-rerun.md) — 2025-03-13 (Emil)
-- [AVL-55 U1 continuity status update](docs/s9/u1-continuity-status-update.md) — 2025-03-14 (Olivier)
-
-## Sprint 10 (complete — local)
-
-- [AVL-56 S9 U1 continuity bug triage](docs/s10/s9-u1-continuity-bug-triage.md) — 2025-04-07 (Emil)
-- [AVL-57 speaker embeddings + dialect prompts](docs/s10/speaker-embeddings-dialect-prompts.md) — 2025-04-08 (Marie-Philippe)
-- [AVL-58 length-constrained translation from window budgets](docs/s10/length-constrained-translation-window-budgets.md) — 2025-04-09 (Marie-Philippe)
-- [AVL-59 duration-aware TTS on 13-overflow class](docs/s10/duration-aware-tts-13-overflow-class.md) — 2025-04-10 (Emil)
-- [AVL-60 rate cap 1.0×–1.25× reconfirm + U2/U3 notes](docs/s10/rate-cap-1-25-reconfirm.md) — 2025-04-11 (Olivier)
-- [AVL-61 U2/U3 continuity report vs S4/S6](docs/s10/u2-u3-continuity-report.md) — 2025-04-14 (Marie-Philippe)
-
-## Close-out (complete — local)
-
-- [AVL-62 remaining open bugs before freeze](docs/closeout/remaining-open-bugs-triage.md) — 2025-05-05 (Emilie)
-- [AVL-63 final documentation checklist sign-off](docs/closeout/final-documentation-checklist-signoff.md) — 2025-05-06 (Daphne)
-- [AVL-64 FY pipeline Gitea tag release](docs/closeout/fy-pipeline-gitea-release.md) — 2025-05-07 (Emil)
-- [AVL-65 Assumptions Register A-xx final](docs/closeout/assumptions-register-status-sheet-final.md) — 2025-05-08 (Daphne)
-- [AVL-66 final uncertainty board freeze](docs/closeout/uncertainty-board-final-freeze.md) — 2025-05-09 (Olivier)
-- [AVL-67 FY package acceptance GATE G6](docs/closeout/fy-package-acceptance-g6.md) — 2025-06-30 (Olivier)
+Olivier Gingras-Audet (Technical Direction) · Emil Karachun (AI Developer) · Marie-Philippe Poulin Samson (Linguistic) · Emmanuel Campeau (AV / assembly) · Daphne Messier (PM / records) · Emilie (QA / freeze)

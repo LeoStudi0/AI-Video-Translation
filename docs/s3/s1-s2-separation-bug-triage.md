@@ -2,8 +2,8 @@
 
 **YouTrack:** AVL-14  
 **Sprint:** S3 - ASR Diarization (23 Sep–4 Oct 2024)  
-**Date recorded:** 2024-09-23  
-**Owner:** Emil Karachun (`emil-leo-studio`)  
+**Date recorded:** 2024-09-23 (S3 sprint-start card date; **no spent hours** in `docs/closeout/AI-Video-Report.csv`)  
+**Owner:** Emil Karachun (`emil-leo-studio`) — evidence owner; ticket absent from timesheet export  
 **Status:** Complete — blockers fixed; remaining items deferred or filed as Bugs
 
 ## Purpose

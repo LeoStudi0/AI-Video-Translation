@@ -8,7 +8,7 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 |---------------|--------|--------|---------|--------|
 | 2024-07-01 | S0 | AVL-1 | Characterize source audio (proxy MP4) | Complete: ffprobe — AAC stereo 44.1 kHz ~60s; no stems. Not Leo mono 16 kHz master. |
 | 2024-07-05 | S0 | AVL-2 | Document OTS overlay dual-language failure (proxy) | Complete: EN TTS overlaid on FR bed; both audible. Samples in assets/s0/ots/. |
-| 2024-07-08 | S0 | AVL-3 | Draft U1-U3 uncertainty statements | Draft complete: U1 Open; U2/U3 Partial; character gen out of scope. Awaiting Olivier acceptance. |
+| 2024-07-08 | S0 | AVL-3 | Draft U1-U3 uncertainty statements | Complete (timesheet: Olivier, 24h on 2024-07-08): U1 Open; U2/U3 Partial; character gen out of scope. Owner: Olivier. |
 | 2024-07-29 | S1 | AVL-4 | Build representative separation clip set (proxy) | Complete: C1–C4 cut from 1 min proxy. WAV+MP4 in assets/s1/clips/. |
 | 2024-07-30 | S1 | AVL-5 | Test Demucs v4 htdemucs vocal attenuation (proxy) | Complete: htdemucs on C1–C4. Speech attenuated in no_vocals (~2% RMS) but bed unusable. Samples in assets/s1/demucs/htdemucs/. |
 | 2024-07-31 | S1 | AVL-6 | Test UVR/MDX-Net vocal isolation configs (proxy) | Complete: Inst_HQ_3 + Kim_Vocal_2 on C1–C4. Both rejected — bed destroyed or residual speech. Samples in assets/s1/uvr_mdx/. |
@@ -19,7 +19,7 @@ Calendar: S0 = 1–12 Jul 2024; S1 = 29 Jul–9 Aug 2024; S2 = 26 Aug–6 Sep 20
 | 2024-09-01 | S2 | AVL-11 | Consolidate structured separation iteration log | Complete: S1+S2 iteration index I01–I09 + rejected configs; Separation pack gate checklist. Owner: Daphne. |
 | 2024-09-03 | S2 | AVL-12 | U1 decision record alternate-track delivery path | Accepted by Olivier: no acceptable auto dialogue removal without bed damage; lock EN alternate track; U1 remains Open. |
 | 2024-09-05 | S2 | AVL-13 | Evidence Gate Separation pack index | Complete: exports E1–E10, rejected register R1–R6, decision paths indexed. Owner: Daphne. Gate Pass. |
-| 2024-09-23 | S3 | AVL-14 | Triage and fix bugs from S1-S2 separation work | Complete: Windows A/B concat + FFmpeg discovery fixed; path check + requirements added; Bugs listed for YouTrack. Owner: Emil. |
+| 2024-09-23 | S3 | AVL-14 | Triage and fix bugs from S1-S2 separation work | Complete (evidence): Windows A/B concat + FFmpeg discovery fixed; path check + requirements added; Bugs listed. Owner (docs): Emil. **Note:** no spent-time row in `AI-Video-Report.csv` (0h on 2024-09-23 for any ticket). |
 | 2024-09-24 | S3 | AVL-15 | Primary ASR/diarize pass (free local substitute) | Complete on proxy: faster-whisper/small + MFCC diarize → 7 segments / SPEAKER_00. OpenAI gpt-4o-transcribe-diarize blocked (no paid key). Owner: Emil. |
 | 2024-09-26 | S3 | AVL-16 | Whisper large-v3 comparison on C1–C4 | Complete: small vs large-v3 mean seq 0.82; C1 large-v3 title hallucination; WA-01–06 logged. Owner: Emil. |
 | 2024-09-30 | S3 | AVL-17 | Build Québécois ASR error taxonomy | Complete: EC-JV/CE/RS/OV/SM/SP/TD (+HA/OR); unsafe-for-TTS rationale; proxy OBS-01–08. Owner: Marie-Philippe. |

@@ -52,39 +52,43 @@ Full reverse map: `test_id_to_tickets` in the machine JSON.
 
 ## 2. Commit index by YouTrack (selected key artifacts)
 
-| Ticket | Date | Author | Short SHA | Primary stored paths |
-|--------|------|--------|-----------|----------------------|
-| AVL-2 | 2024-07-03 | Emil | `19efbf2` | `docs/s0/ots-overlay-dual-language-failure.md` |
-| AVL-3 | 2024-07-07 | Emil | `8cc2101` | `docs/s0/u1-u3-uncertainty-statements.md` |
-| AVL-4 | 2024-08-29* | Emil | `f47bced` | `assets/s1/clips/` |
-| AVL-5 | 2024-07-30 | Emil | `6c739be` | `assets/s1/demucs/htdemucs/` |
-| AVL-6 | 2024-07-31 | Emil | `e378528` | `assets/s1/uvr_mdx/` |
-| AVL-7 | 2024-08-01 | Emil | `eb56b17` | `scripts/separation_orchestrate.py` |
-| AVL-8 | 2024-08-05 | Emil | `f36a97c` | `docs/s1/separation-failure-mode-library.md` |
-| AVL-9 | 2024-08-26 | Emil | `08f8742` | `assets/s2/recon/` |
-| AVL-10 | 2024-08-28 | Emmanuel | `2710aa7` | `assets/s2/avl10_ab/` |
-| AVL-11 | 2024-09-01 | Daphne | `f17a86f` | `docs/s2/separation-iteration-log.md` |
-| AVL-12 | 2024-09-03 | Olivier | `fc26f9b` | `docs/s2/u1-decision-alternate-track.md` |
-| AVL-13 | 2024-09-05 | Daphne | `ffba1e9` | `docs/s2/separation-pack-evidence-gate.md` |
-| AVL-15 | 2024-09-24 | Emil | `190d75f` | `corpus/v1_raw_asr/` |
-| AVL-17 | 2024-09-30 | Marie-Philippe | `545ae73` | `docs/s3/quebecois-asr-error-taxonomy.md` |
-| AVL-23 | 2024-10-24 | Emmanuel | `c374a8b` | `corpus/v4_timing_boundary_correction/timing_windows.json` |
-| AVL-26 | 2024-10-30 | Olivier | `ed22912` | `docs/s4/corpus-pack-evidence-gate.md` |
-| AVL-29 | 2024-11-20 | Marie-Philippe | `b056bb6` | `corpus/en/linguistic_signoff_2024-11-20.json` |
-| AVL-31 | 2024-11-22 | Emil | `12b4abc` | `corpus/tts/clips_lineage_264_2024-11-22.json` |
-| AVL-34 | 2024-12-10 | Emil | `5ca10fc` | `scripts/adaptive_rate.py` |
-| AVL-37 | 2024-12-13 | Emil | `f92768f` | `corpus/tts/block_rate_log_264_latest.json` |
-| AVL-38 | 2024-12-16 | Daphne | `ca7d550` | `docs/s6/timing-pack-evidence-gate.md` |
-| AVL-40 | 2025-01-14 | Emmanuel | `515fbc7` | `assets/s7/assembly/alternate_track_2025-01-14/` |
-| AVL-41 | 2025-01-15 | Emilie | `ea5e753` | `corpus/assembly/system_qc_2025-01-15.json` |
-| AVL-44 | 2025-01-20 | Emmanuel | `ce7723e` | `corpus/assembly/assembly_lineage_qc_package_2025-01-20.json` |
-| AVL-46 | 2025-02-11 | Daphne | `aa8bd2f` | `docs/s8/project-documentation-checklist.md` |
-| AVL-47 | 2025-02-12 | Marie-Philippe | `40db523` | `docs/s8/assumptions-register-sweep.md` |
-| AVL-48 | 2025-02-13 | Daphne | *pending commit* | this document + machine JSON |
+**Date columns:** **Card / timesheet date** = spent day in `docs/closeout/AI-Video-Report.csv` (same as `docs/sprint-calendar.md`). **Git author date** = commit timestamp as recorded in git (may differ).
 
-\*Commit author date as recorded in git; card calendar date for AVL-4 remains S1 window in `docs/sprint-calendar.md`.
+| Ticket | Card / timesheet date | Git author date | Author | Short SHA | Primary stored paths |
+|--------|----------------------|-----------------|--------|-----------|----------------------|
+| AVL-2 | 2024-07-05 | 2024-07-03 | Emil | `19efbf2` | `docs/s0/ots-overlay-dual-language-failure.md` |
+| AVL-3 | 2024-07-08 | 2024-07-07 | Emil (commit) / Olivier (timesheet) | `8cc2101` | `docs/s0/u1-u3-uncertainty-statements.md` |
+| AVL-4 | 2024-07-29 | 2024-08-29 | Emil | `f47bced` | `assets/s1/clips/` |
+| AVL-5 | 2024-07-30 | 2024-07-30 | Emil | `6c739be` | `assets/s1/demucs/htdemucs/` |
+| AVL-6 | 2024-07-31 | 2024-07-31 | Emil | `e378528` | `assets/s1/uvr_mdx/` |
+| AVL-7 | 2024-08-01 | 2024-08-01 | Emil | `eb56b17` | `scripts/separation_orchestrate.py` |
+| AVL-8 | 2024-08-05 | 2024-08-05 | Emil | `f36a97c` | `docs/s1/separation-failure-mode-library.md` |
+| AVL-9 | 2024-08-26 | 2024-08-26 | Emil | `08f8742` | `assets/s2/recon/` |
+| AVL-10 | 2024-08-28 | 2024-08-28 | Emmanuel | `2710aa7` | `assets/s2/avl10_ab/` |
+| AVL-11 | 2024-09-01 | 2024-09-01 | Daphne | `f17a86f` | `docs/s2/separation-iteration-log.md` |
+| AVL-12 | 2024-09-03 | 2024-09-03 | Olivier | `fc26f9b` | `docs/s2/u1-decision-alternate-track.md` |
+| AVL-13 | 2024-09-05 | 2024-09-05 | Daphne | `ffba1e9` | `docs/s2/separation-pack-evidence-gate.md` |
+| AVL-14 | 2024-09-23† | — | Emil (docs) | — | `docs/s3/s1-s2-separation-bug-triage.md` |
+| AVL-15 | 2024-09-24 | 2024-09-24 | Emil | `190d75f` | `corpus/v1_raw_asr/` |
+| AVL-17 | 2024-09-30 | 2024-09-30 | Marie-Philippe | `545ae73` | `docs/s3/quebecois-asr-error-taxonomy.md` |
+| AVL-23 | 2024-10-24 | 2024-10-24 | Emmanuel | `c374a8b` | `corpus/v4_timing_boundary_correction/timing_windows.json` |
+| AVL-26 | 2024-10-30 | 2024-10-30 | Olivier | `ed22912` | `docs/s4/corpus-pack-evidence-gate.md` |
+| AVL-29 | 2024-11-20 | 2024-11-20 | Marie-Philippe | `b056bb6` | `corpus/en/linguistic_signoff_2024-11-20.json` |
+| AVL-31 | 2024-11-22 | 2024-11-22 | Emil | `12b4abc` | `corpus/tts/clips_lineage_264_2024-11-22.json` |
+| AVL-34 | 2024-12-10 | 2024-12-10 | Emil | `5ca10fc` | `scripts/adaptive_rate.py` |
+| AVL-37 | 2024-12-13 | 2024-12-13 | Emil | `f92768f` | `corpus/tts/block_rate_log_264_latest.json` |
+| AVL-38 | 2024-12-16 | 2024-12-16 | Daphne | `ca7d550` | `docs/s6/timing-pack-evidence-gate.md` |
+| AVL-40 | 2025-01-14 | 2025-01-14 | Emmanuel | `515fbc7` | `assets/s7/assembly/alternate_track_2025-01-14/` |
+| AVL-41 | 2025-01-15 | 2025-01-15 | Emilie | `ea5e753` | `corpus/assembly/system_qc_2025-01-15.json` |
+| AVL-44 | 2025-01-20 | 2025-01-20 | Emmanuel | `ce7723e` | `corpus/assembly/assembly_lineage_qc_package_2025-01-20.json` |
+| AVL-46 | 2025-02-11 | 2025-02-11 | Daphne | `aa8bd2f` | `docs/s8/project-documentation-checklist.md` |
+| AVL-47 | 2025-02-12 | 2025-02-12 | Marie-Philippe | `40db523` | `docs/s8/assumptions-register-sweep.md` |
+| AVL-48 | 2025-02-13 | 2025-02-13 | Daphne | *pending commit* | this document + machine JSON |
 
-**Complete AVL-2…AVL-47 SHA list:** see `entries[]` in the machine JSON (46 commits found; AVL-48 pending).
+†**AVL-14:** no spent-time row in `AI-Video-Report.csv`; card date is S3 sprint-start planning date only.  
+\*AVL-4 git author date (2024-08-29) differs from timesheet/card date (2024-07-29); both retained — do not rewrite git history.
+
+**Complete AVL-2…AVL-47 SHA list:** see `entries[]` in the machine JSON (46 commits found; AVL-48 pending). Machine JSON `commit.date` fields remain **git author dates** (immutable S8 freeze); use this table for timesheet-aligned card dates.
 
 **Note:** AVL-1 has no discrete `AVL-1` subject commit in this clone log at index time.
 

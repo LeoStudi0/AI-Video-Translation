@@ -1,5 +1,9 @@
 # AVL sprint calendar (authoritative)
 
+**Hours / spent-day authority:** `docs/closeout/AI-Video-Report.csv` (YouTrack timesheet export).  
+Each **Date used** below is the day that ticket has spent time in that CSV (single spent day per ticket).  
+**Exception:** **AVL-14** appears in this calendar and experiment evidence but has **no spent-time row** in the CSV — see [timesheet date consistency](closeout/timesheet-date-consistency.md).
+
 | Sprint | Name | Start | End |
 |--------|------|-------|-----|
 | S0 | OTS Baseline | 1 Jul 2024 | 12 Jul 2024 |
@@ -53,6 +57,8 @@
 | AVL-17 | 2024-09-30 |
 | AVL-18 | 2024-10-02 |
 | AVL-19 | 2024-10-03 |
+
+> **AVL-14:** evidence/card date 2024-09-23 retained for S3 sequencing; **no spent-time row** in `AI-Video-Report.csv` (0 h project-wide that day).
 
 ## S4 card dates (within 21 Oct–1 Nov 2024)
 
